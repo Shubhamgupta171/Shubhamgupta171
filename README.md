@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Home Insurance Costs: What the Data Say | Breaking USA News](https://medium.com/@sumbalabbas45/home-insurance-costs-what-the-data-say-breaking-usa-news-021e1ea46d0b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why ChatGPT Quotes Some Websites and Ignores Yours](https://medium.com/@ZafarSEO/why-chatgpt-quotes-some-websites-and-ignores-yours-6d9d8dd12091?source=rss------artificial_intelligence-5)**
-> 🔹 **[Retiring the Night Shift: How We Turned 40 People Converting Spreadsheets into an Event Pipelin...](https://medium.com/@ankitgupta.work/retiring-the-night-shift-how-we-turned-40-people-converting-spreadsheets-into-an-event-pipeline-909fe553123f?source=rss------system_design-5)**
-> 🔹 **[SEO vs. GEO: Understanding the Difference Between Traditional Search and AI Search](https://medium.com/@hexalearnsolutions/seo-vs-geo-understanding-the-difference-between-traditional-search-and-ai-search-ec83af3bdb9e?source=rss------artificial_intelligence-5)**
-> 🔹 **[AthenaHQ vs Profound AI &lpar;Nov 2026&rpar;: 9-Model Agility vs Enterprise Telemetry](https://medium.com/@humanswith.ai/athenahq-vs-profound-ai-nov-2026-9-model-agility-vs-enterprise-telemetry-26ef3f946351?source=rss------artificial_intelligence-5)**
-> 🔹 **[why my assistant no longer asks google’s permission …4,399 emails, one popup storm, and what…](https://medium.com/@aigeek_56945/why-my-assistant-no-longer-asks-googles-permission-4-399-emails-one-popup-storm-and-what-0d5e49bfbbf9?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Should an AI Agent Ask Your Permission For? A Checklist Before You Give One Your Accounts](https://medium.com/@sandman_26591/what-should-an-ai-agent-ask-your-permission-for-a-checklist-before-you-give-one-your-accounts-5e00e18ce4f6?source=rss------artificial_intelligence-5)**
-> 🔹 **[BEYOND USEFULNESS](https://medium.com/@mahaboobarshadshaik/beyond-usefulness-a21fd6a6f793?source=rss------artificial_intelligence-5)**
+> 🔹 **[Looped Transformers: One Block, Many Laps](https://pub.towardsai.net/looped-transformers-one-block-many-laps-674556bc42f7?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Intelligence Between the Rooms](https://medium.com/@pendulum.universe.project/the-intelligence-between-the-rooms-495cde8dd450?source=rss------artificial_intelligence-5)**
+> 🔹 **[How Machines Learn to Create: A Guide to Generative Model Architectures](https://medium.com/@khushisanwal/how-machines-learn-to-create-a-guide-to-generative-model-architectures-c4dac05ec220?source=rss------artificial_intelligence-5)**
+> 🔹 **[Ten Years of Software Engineering Experience. Still Not Good Enough for an Interview.](https://medium.com/engineering-playbook/ten-years-of-software-engineering-experience-still-not-good-enough-for-an-interview-80088ad78b06?source=rss------artificial_intelligence-5)**
+> 🔹 **[Stop Babysitting Your AI: How Writers Can Teach Claude Once](https://highervista.medium.com/stop-babysitting-your-ai-how-writers-can-teach-claude-once-55363faa5f24?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Passed Every Test. My Staff Engineer Wrote One More](https://medium.com/engineering-playbook/the-ai-passed-every-test-my-staff-engineer-wrote-one-more-256c665d7c4f?source=rss------artificial_intelligence-5)**
+> 🔹 **[Claude Can Now Turn a Chat Into a Real Desktop App: How to Try It](https://medium.com/@aimadesimpleblog/claude-can-now-turn-a-chat-into-a-real-desktop-app-how-to-try-it-3684a3d60107?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Ran Opus 5.5 and GPT-6.1 Through the Same 50 Tasks. The Benchmarks Oversold the Gap.](https://towardsdev.com/i-ran-opus-5-5-and-gpt-6-1-through-the-same-50-tasks-the-benchmarks-oversold-the-gap-98911c97ab6c?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
