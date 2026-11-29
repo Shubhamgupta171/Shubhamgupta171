@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Will Power Grids and Debt Markets Cap AI Expansion in 2027?](https://medium.com/@tojvln/will-power-grids-and-debt-markets-cap-ai-expansion-in-2027-c760c4d90a35?source=rss------artificial_intelligence-5)**
-> 🔹 **[Agent Skills Explained: I Built One for Pi and a 100-Line Local Python Agent](https://medium.com/@rahulrpandey1105/agent-skills-explained-i-built-one-for-pi-and-a-100-line-local-python-agent-ea42426204f6?source=rss------artificial_intelligence-5)**
-> 🔹 **[This 27B Robot AI Can Follow a Motion Policy — or Write Code When It Needs to Adjust](https://medium.com/@Pop123/this-27b-robot-ai-can-follow-a-motion-policy-or-write-code-when-it-needs-to-adjust-f6244e9b173f?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Most Dangerous AI Code May Look Completely Normal](https://medium.com/skillstuff/the-most-dangerous-ai-code-may-look-completely-normal-3cb35f715837?source=rss------artificial_intelligence-5)**
-> 🔹 **[Standardizing Machine Comprehension in AI-Assisted Software Engineering](https://medium.com/@akash.gurnale/standardizing-machine-comprehension-in-ai-assisted-software-engineering-42821c8f4d1e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Whose Expertise Should an AI Agent Inherit?](https://medium.com/gptalk/whose-expertise-should-an-ai-agent-inherit-81b8e62cfbb6?source=rss------artificial_intelligence-5)**
-> 🔹 **[Inside the Embedding Engine: From Subword Tokens and Attention to High-Dimensional Vector Space...](https://medium.com/@subhashjugran/inside-the-embedding-engine-from-subword-tokens-and-attention-to-high-dimensional-vector-spaces-903fea17922e?source=rss------artificial_intelligence-5)**
-> 🔹 **[A 35B Model on 8GB of VRAM: The Bottleneck Wasn’t the GPU](https://medium.com/@8gblab/a-35b-model-on-8gb-of-vram-the-bottleneck-wasnt-the-gpu-f187ff0136fc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Beyond Technology: Accessibility and the Responsibility of Local Open Source Communities](https://wanleung.medium.com/beyond-technology-accessibility-and-the-responsibility-of-local-open-source-communities-b235fb01affc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Can Free and Local Models Replace a Frontier Model? I Tested It. Not Yet.](https://medium.com/@vinch1910/can-free-and-local-models-replace-a-frontier-model-i-tested-it-not-yet-f3d6e32e2f17?source=rss------artificial_intelligence-5)**
+> 🔹 **[Beyond Capitalism: When the Economy No Longer Needs Humans](https://medium.com/@bymidr/beyond-capitalism-when-the-economy-no-longer-needs-humans-77c09a577e50?source=rss------artificial_intelligence-5)**
+> 🔹 **[Commerce3C: When the Chat Is the Store, Who Protects the Buyer? &lpar;Chapter 4 of 4&rpar;](https://digitalcommercecapsule.medium.com/commerce3c-when-the-chat-is-the-store-who-protects-the-buyer-chapter-4-of-4-e31fba52b299?source=rss------artificial_intelligence-5)**
+> 🔹 **[GNOME.Asia Summit 2026：從技術可及性，到本地開源社群的責任](https://wanleung.medium.com/gnome-asia-summit-2026-%E5%BE%9E%E6%8A%80%E8%A1%93%E5%8F%AF%E5%8F%8A%E6%80%A7-%E5%88%B0%E6%9C%AC%E5%9C%B0%E9%96%8B%E6%BA%90%E7%A4%BE%E7%BE%A4%E7%9A%84%E8%B2%AC%E4%BB%BB-303c80a0f4af?source=rss------artificial_intelligence-5)**
+> 🔹 **[My Best Engineer Was Miserable After We Introduced AI.Our Average Developers Had Never Been Hap...](https://medium.com/codeelevation/my-best-engineer-was-miserable-after-we-introduced-ai-our-average-developers-had-never-been-happier-d461645788ca?source=rss------artificial_intelligence-5)**
+> 🔹 **[What MCP servers can do beyond tool calls](https://medium.com/@srinathprasanna/what-mcp-servers-can-do-beyond-tool-calls-92c96179144b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Kara Kutu Demolardan Üretim Sınıfı Karar Zekâsına: İnsan Onaylı Çok Ajanlı &lpar;Multi-Agent&rpar; Sistem...](https://medium.com/@kartalderinmail/kara-kutu-demolardan-%C3%BCretim-s%C4%B1n%C4%B1f%C4%B1-karar-zek%C3%A2s%C4%B1na-i%CC%87nsan-onayl%C4%B1-%C3%A7ok-ajanl%C4%B1-multi-agent-sistem-aa8ab2059a41?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
