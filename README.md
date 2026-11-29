@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Looped Transformers: One Block, Many Laps](https://pub.towardsai.net/looped-transformers-one-block-many-laps-674556bc42f7?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Intelligence Between the Rooms](https://medium.com/@pendulum.universe.project/the-intelligence-between-the-rooms-495cde8dd450?source=rss------artificial_intelligence-5)**
-> 🔹 **[How Machines Learn to Create: A Guide to Generative Model Architectures](https://medium.com/@khushisanwal/how-machines-learn-to-create-a-guide-to-generative-model-architectures-c4dac05ec220?source=rss------artificial_intelligence-5)**
-> 🔹 **[Ten Years of Software Engineering Experience. Still Not Good Enough for an Interview.](https://medium.com/engineering-playbook/ten-years-of-software-engineering-experience-still-not-good-enough-for-an-interview-80088ad78b06?source=rss------artificial_intelligence-5)**
-> 🔹 **[Stop Babysitting Your AI: How Writers Can Teach Claude Once](https://highervista.medium.com/stop-babysitting-your-ai-how-writers-can-teach-claude-once-55363faa5f24?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Passed Every Test. My Staff Engineer Wrote One More](https://medium.com/engineering-playbook/the-ai-passed-every-test-my-staff-engineer-wrote-one-more-256c665d7c4f?source=rss------artificial_intelligence-5)**
-> 🔹 **[Claude Can Now Turn a Chat Into a Real Desktop App: How to Try It](https://medium.com/@aimadesimpleblog/claude-can-now-turn-a-chat-into-a-real-desktop-app-how-to-try-it-3684a3d60107?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Ran Opus 5.5 and GPT-6.1 Through the Same 50 Tasks. The Benchmarks Oversold the Gap.](https://towardsdev.com/i-ran-opus-5-5-and-gpt-6-1-through-the-same-50-tasks-the-benchmarks-oversold-the-gap-98911c97ab6c?source=rss------artificial_intelligence-5)**
+> 🔹 **[Will Power Grids and Debt Markets Cap AI Expansion in 2027?](https://medium.com/@tojvln/will-power-grids-and-debt-markets-cap-ai-expansion-in-2027-c760c4d90a35?source=rss------artificial_intelligence-5)**
+> 🔹 **[Agent Skills Explained: I Built One for Pi and a 100-Line Local Python Agent](https://medium.com/@rahulrpandey1105/agent-skills-explained-i-built-one-for-pi-and-a-100-line-local-python-agent-ea42426204f6?source=rss------artificial_intelligence-5)**
+> 🔹 **[This 27B Robot AI Can Follow a Motion Policy — or Write Code When It Needs to Adjust](https://medium.com/@Pop123/this-27b-robot-ai-can-follow-a-motion-policy-or-write-code-when-it-needs-to-adjust-f6244e9b173f?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Most Dangerous AI Code May Look Completely Normal](https://medium.com/skillstuff/the-most-dangerous-ai-code-may-look-completely-normal-3cb35f715837?source=rss------artificial_intelligence-5)**
+> 🔹 **[Standardizing Machine Comprehension in AI-Assisted Software Engineering](https://medium.com/@akash.gurnale/standardizing-machine-comprehension-in-ai-assisted-software-engineering-42821c8f4d1e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Whose Expertise Should an AI Agent Inherit?](https://medium.com/gptalk/whose-expertise-should-an-ai-agent-inherit-81b8e62cfbb6?source=rss------artificial_intelligence-5)**
+> 🔹 **[Inside the Embedding Engine: From Subword Tokens and Attention to High-Dimensional Vector Space...](https://medium.com/@subhashjugran/inside-the-embedding-engine-from-subword-tokens-and-attention-to-high-dimensional-vector-spaces-903fea17922e?source=rss------artificial_intelligence-5)**
+> 🔹 **[A 35B Model on 8GB of VRAM: The Bottleneck Wasn’t the GPU](https://medium.com/@8gblab/a-35b-model-on-8gb-of-vram-the-bottleneck-wasnt-the-gpu-f187ff0136fc?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
