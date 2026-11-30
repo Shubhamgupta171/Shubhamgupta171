@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Beyond Technology: Accessibility and the Responsibility of Local Open Source Communities](https://wanleung.medium.com/beyond-technology-accessibility-and-the-responsibility-of-local-open-source-communities-b235fb01affc?source=rss------artificial_intelligence-5)**
-> 🔹 **[Can Free and Local Models Replace a Frontier Model? I Tested It. Not Yet.](https://medium.com/@vinch1910/can-free-and-local-models-replace-a-frontier-model-i-tested-it-not-yet-f3d6e32e2f17?source=rss------artificial_intelligence-5)**
-> 🔹 **[Beyond Capitalism: When the Economy No Longer Needs Humans](https://medium.com/@bymidr/beyond-capitalism-when-the-economy-no-longer-needs-humans-77c09a577e50?source=rss------artificial_intelligence-5)**
-> 🔹 **[Commerce3C: When the Chat Is the Store, Who Protects the Buyer? &lpar;Chapter 4 of 4&rpar;](https://digitalcommercecapsule.medium.com/commerce3c-when-the-chat-is-the-store-who-protects-the-buyer-chapter-4-of-4-e31fba52b299?source=rss------artificial_intelligence-5)**
-> 🔹 **[GNOME.Asia Summit 2026：從技術可及性，到本地開源社群的責任](https://wanleung.medium.com/gnome-asia-summit-2026-%E5%BE%9E%E6%8A%80%E8%A1%93%E5%8F%AF%E5%8F%8A%E6%80%A7-%E5%88%B0%E6%9C%AC%E5%9C%B0%E9%96%8B%E6%BA%90%E7%A4%BE%E7%BE%A4%E7%9A%84%E8%B2%AC%E4%BB%BB-303c80a0f4af?source=rss------artificial_intelligence-5)**
-> 🔹 **[My Best Engineer Was Miserable After We Introduced AI.Our Average Developers Had Never Been Hap...](https://medium.com/codeelevation/my-best-engineer-was-miserable-after-we-introduced-ai-our-average-developers-had-never-been-happier-d461645788ca?source=rss------artificial_intelligence-5)**
-> 🔹 **[What MCP servers can do beyond tool calls](https://medium.com/@srinathprasanna/what-mcp-servers-can-do-beyond-tool-calls-92c96179144b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Kara Kutu Demolardan Üretim Sınıfı Karar Zekâsına: İnsan Onaylı Çok Ajanlı &lpar;Multi-Agent&rpar; Sistem...](https://medium.com/@kartalderinmail/kara-kutu-demolardan-%C3%BCretim-s%C4%B1n%C4%B1f%C4%B1-karar-zek%C3%A2s%C4%B1na-i%CC%87nsan-onayl%C4%B1-%C3%A7ok-ajanl%C4%B1-multi-agent-sistem-aa8ab2059a41?source=rss------artificial_intelligence-5)**
+> 🔹 **[FDE vs. Solutions Engineer vs. Solutions Architect: Who Owns What After the Deal Closes](https://medium.com/@khayyam.h/fde-vs-solutions-engineer-vs-solutions-architect-who-owns-what-after-the-deal-closes-d66e599aab98?source=rss------system_design-5)**
+> 🔹 **[FastAPI Server-Sent Events: Streaming Updates in 5 Steps](https://medium.com/@yogeshkrishnanseeniraj/fastapi-server-sent-events-streaming-updates-in-5-steps-33d60217bc01?source=rss------backend_development-5)**
+> 🔹 **[Sharding and partitioning: what to do when one database is not enough](https://fenaravindhan.medium.com/sharding-and-partitioning-what-to-do-when-one-database-is-not-enough-4205f71cfbd7?source=rss------system_design-5)**
+> 🔹 **[Nonparametric Memory: RETRO, kNN-LM, and Moving Knowledge Out of the Model](https://medium.com/@izzetcansorna/nonparametric-memory-retro-knn-lm-and-moving-knowledge-out-of-the-model-337e6c977893?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Next AI Failure Won’t Be a Model Failure. It Will Be a Business Failure.](https://medium.com/@rakshithag/the-next-ai-failure-wont-be-a-model-failure-it-will-be-a-business-failure-446b12c23fd6?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Technical Spirit…](https://richardschutte.medium.com/the-technical-spirit-1ef9b5363a5f?source=rss------artificial_intelligence-5)**
+> 🔹 **[A practical method for choosing an image API by visual outcome](https://medium.com/@fenshen_28652/a-practical-method-for-choosing-an-image-api-by-visual-outcome-7c54d4d4b7f4?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Companion Privacy: What Not to Share Before You Start Chatting](https://medium.com/@talkiemate/ai-companion-privacy-what-not-to-share-before-you-start-chatting-7d796b77f583?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
