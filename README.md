@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[FDE vs. Solutions Engineer vs. Solutions Architect: Who Owns What After the Deal Closes](https://medium.com/@khayyam.h/fde-vs-solutions-engineer-vs-solutions-architect-who-owns-what-after-the-deal-closes-d66e599aab98?source=rss------system_design-5)**
-> 🔹 **[FastAPI Server-Sent Events: Streaming Updates in 5 Steps](https://medium.com/@yogeshkrishnanseeniraj/fastapi-server-sent-events-streaming-updates-in-5-steps-33d60217bc01?source=rss------backend_development-5)**
-> 🔹 **[Sharding and partitioning: what to do when one database is not enough](https://fenaravindhan.medium.com/sharding-and-partitioning-what-to-do-when-one-database-is-not-enough-4205f71cfbd7?source=rss------system_design-5)**
-> 🔹 **[Nonparametric Memory: RETRO, kNN-LM, and Moving Knowledge Out of the Model](https://medium.com/@izzetcansorna/nonparametric-memory-retro-knn-lm-and-moving-knowledge-out-of-the-model-337e6c977893?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Next AI Failure Won’t Be a Model Failure. It Will Be a Business Failure.](https://medium.com/@rakshithag/the-next-ai-failure-wont-be-a-model-failure-it-will-be-a-business-failure-446b12c23fd6?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Technical Spirit…](https://richardschutte.medium.com/the-technical-spirit-1ef9b5363a5f?source=rss------artificial_intelligence-5)**
-> 🔹 **[A practical method for choosing an image API by visual outcome](https://medium.com/@fenshen_28652/a-practical-method-for-choosing-an-image-api-by-visual-outcome-7c54d4d4b7f4?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Companion Privacy: What Not to Share Before You Start Chatting](https://medium.com/@talkiemate/ai-companion-privacy-what-not-to-share-before-you-start-chatting-7d796b77f583?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI, Cryptographic Breakthroughs, and the Security of RIGOR: OpuHash and Ed25519](https://medium.com/@rigorchain/ai-cryptographic-breakthroughs-and-the-security-of-rigor-opuhash-and-ed25519-63866af96ae4?source=rss------artificial_intelligence-5)**
+> 🔹 **[Ask Yada LIVE!! 30 November 2026](https://medium.com/@sernas986/ask-yada-live-30-november-2026-3a1caca8f5fd?source=rss------artificial_intelligence-5)**
+> 🔹 **[Data Structures and Algorithms in Python #4: Linked List](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-4-linked-list-99f333c6e5ab?source=rss------data_structures-5)**
+> 🔹 **[The Future of iOS Development: What Developers Should Prepare for in 2027](https://khatzie.medium.com/the-future-of-ios-development-what-developers-should-prepare-for-in-2027-235ad72f623a?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI 是你的助手，還是你的對手？答案取決於你有多少想做的事](https://cjsowork.medium.com/ai-%E6%98%AF%E4%BD%A0%E7%9A%84%E5%8A%A9%E6%89%8B-%E9%82%84%E6%98%AF%E4%BD%A0%E7%9A%84%E5%B0%8D%E6%89%8B-%E7%AD%94%E6%A1%88%E5%8F%96%E6%B1%BA%E6%96%BC%E4%BD%A0%E6%9C%89%E5%A4%9A%E5%B0%91%E6%83%B3%E5%81%9A%E7%9A%84%E4%BA%8B-b2921f43c39a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Part : 28 — AI Deployment &amp; LLMOps: The First Week After Launch](https://medium.com/@ys.yogendra22/part-28-ai-deployment-llmops-the-first-week-after-launch-4053c9ede7e0?source=rss------artificial_intelligence-5)**
+> 🔹 **[Securing Agentic Execution: Isolation and Accountable Runtime Operations](https://medium.com/@shawdaimarie/securing-agentic-execution-isolation-and-accountable-runtime-operations-eabd7784fbb1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Cyber Monday’s Fake Stores Are Built by AI. Here’s How to Spot One.](https://medium.com/@Stayhuman/cyber-mondays-fake-stores-are-built-by-ai-here-s-how-to-spot-one-9237562e313a?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
