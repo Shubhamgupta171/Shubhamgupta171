@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[AI, Cryptographic Breakthroughs, and the Security of RIGOR: OpuHash and Ed25519](https://medium.com/@rigorchain/ai-cryptographic-breakthroughs-and-the-security-of-rigor-opuhash-and-ed25519-63866af96ae4?source=rss------artificial_intelligence-5)**
-> 🔹 **[Ask Yada LIVE!! 30 November 2026](https://medium.com/@sernas986/ask-yada-live-30-november-2026-3a1caca8f5fd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Data Structures and Algorithms in Python #4: Linked List](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-4-linked-list-99f333c6e5ab?source=rss------data_structures-5)**
-> 🔹 **[The Future of iOS Development: What Developers Should Prepare for in 2027](https://khatzie.medium.com/the-future-of-ios-development-what-developers-should-prepare-for-in-2027-235ad72f623a?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI 是你的助手，還是你的對手？答案取決於你有多少想做的事](https://cjsowork.medium.com/ai-%E6%98%AF%E4%BD%A0%E7%9A%84%E5%8A%A9%E6%89%8B-%E9%82%84%E6%98%AF%E4%BD%A0%E7%9A%84%E5%B0%8D%E6%89%8B-%E7%AD%94%E6%A1%88%E5%8F%96%E6%B1%BA%E6%96%BC%E4%BD%A0%E6%9C%89%E5%A4%9A%E5%B0%91%E6%83%B3%E5%81%9A%E7%9A%84%E4%BA%8B-b2921f43c39a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Part : 28 — AI Deployment &amp; LLMOps: The First Week After Launch](https://medium.com/@ys.yogendra22/part-28-ai-deployment-llmops-the-first-week-after-launch-4053c9ede7e0?source=rss------artificial_intelligence-5)**
-> 🔹 **[Securing Agentic Execution: Isolation and Accountable Runtime Operations](https://medium.com/@shawdaimarie/securing-agentic-execution-isolation-and-accountable-runtime-operations-eabd7784fbb1?source=rss------artificial_intelligence-5)**
-> 🔹 **[Cyber Monday’s Fake Stores Are Built by AI. Here’s How to Spot One.](https://medium.com/@Stayhuman/cyber-mondays-fake-stores-are-built-by-ai-here-s-how-to-spot-one-9237562e313a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Frontend vs Backend Development: Which Career Path Should You Choose?](https://medium.com/@sharpenertech7/frontend-vs-backend-development-which-career-path-should-you-choose-c409a1413781?source=rss------backend_development-5)**
+> 🔹 **[Cafe Racer: Brand Identity &amp; Design System Case Study](https://medium.com/@erink.hall/cafe-racer-brand-identity-design-system-case-study-4920e285838c?source=rss------system_design-5)**
+> 🔹 **[How Vector Databases Actually Find the “Closest” Meaning in Milliseconds](https://medium.com/@itsamanyadav/how-vector-databases-actually-find-the-closest-meaning-in-milliseconds-073d105f0722?source=rss------system_design-5)**
+> 🔹 **[TECH DEBT! Are we far from it?](https://medium.com/@ankursaran_59645/tech-debt-are-we-far-from-it-86b8d2215ca2?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Hidden Cost of Using AI: What Every Internet User Should Know in 2026](https://medium.com/@romik4846/the-hidden-cost-of-using-ai-what-every-internet-user-should-know-in-2026-0dd4c236da37?source=rss------artificial_intelligence-5)**
+> 🔹 **[Mencoba Live Reloading pada Golang dengan Air](https://andruwizz.medium.com/mencoba-live-reloading-pada-golang-dengan-air-bdf8f7345e78?source=rss------backend_development-5)**
+> 🔹 **[My Kids Think the AI Knows Everything. I’m Teaching Them It Doesn’t.](https://medium.com/@aimuse917/my-kids-think-the-ai-knows-everything-im-teaching-them-it-doesn-t-356d05decc13?source=rss------artificial_intelligence-5)**
+> 🔹 **[Everything Is Probably Fine](https://medium.com/ai-ai-oh/everything-is-probably-fine-fb6a721e34ae?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
