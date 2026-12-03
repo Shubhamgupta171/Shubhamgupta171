@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Frontend vs Backend Development: Which Career Path Should You Choose?](https://medium.com/@sharpenertech7/frontend-vs-backend-development-which-career-path-should-you-choose-c409a1413781?source=rss------backend_development-5)**
-> 🔹 **[Cafe Racer: Brand Identity &amp; Design System Case Study](https://medium.com/@erink.hall/cafe-racer-brand-identity-design-system-case-study-4920e285838c?source=rss------system_design-5)**
-> 🔹 **[How Vector Databases Actually Find the “Closest” Meaning in Milliseconds](https://medium.com/@itsamanyadav/how-vector-databases-actually-find-the-closest-meaning-in-milliseconds-073d105f0722?source=rss------system_design-5)**
-> 🔹 **[TECH DEBT! Are we far from it?](https://medium.com/@ankursaran_59645/tech-debt-are-we-far-from-it-86b8d2215ca2?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Hidden Cost of Using AI: What Every Internet User Should Know in 2026](https://medium.com/@romik4846/the-hidden-cost-of-using-ai-what-every-internet-user-should-know-in-2026-0dd4c236da37?source=rss------artificial_intelligence-5)**
-> 🔹 **[Mencoba Live Reloading pada Golang dengan Air](https://andruwizz.medium.com/mencoba-live-reloading-pada-golang-dengan-air-bdf8f7345e78?source=rss------backend_development-5)**
-> 🔹 **[My Kids Think the AI Knows Everything. I’m Teaching Them It Doesn’t.](https://medium.com/@aimuse917/my-kids-think-the-ai-knows-everything-im-teaching-them-it-doesn-t-356d05decc13?source=rss------artificial_intelligence-5)**
-> 🔹 **[Everything Is Probably Fine](https://medium.com/ai-ai-oh/everything-is-probably-fine-fb6a721e34ae?source=rss------artificial_intelligence-5)**
+> 🔹 **[This Free OpenAI Course Made Me 80% Better at Using AI.](https://medium.com/write-a-catalyst/this-free-openai-course-made-me-80-better-at-using-ai-85ebc863e05d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Introducing LilyOffice: A Free Office Suite for Windows and Mac](https://medium.com/@chiang/introducing-lilyoffice-a-free-office-suite-for-windows-and-mac-7a17dfb67ece?source=rss------artificial_intelligence-5)**
+> 🔹 **[Codex 429 Too Many Requests With Usage Left? What to Check](https://medium.com/@to.soniaakhter/codex-429-too-many-requests-with-usage-left-what-to-check-07829972b1e3?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Student Who Learned the Value of One More Try](https://medium.com/@sarkarpranta45/the-student-who-learned-the-value-of-one-more-try-99d6df39cc0e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Agentic MDR: 5 Questions to Ask Before You Let AI Contain Threats](https://medium.com/@harisabbasi9242/agentic-mdr-5-questions-to-ask-before-you-let-ai-contain-threats-e61af6695fb4?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Org Design Question — Who Owns AI Inside a Company?](https://medium.com/@charan.panthangi/the-org-design-question-who-owns-ai-inside-a-company-c3aaa32c6e95?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Story of ChatGPT — What Happened Before The Tweet](https://medium.com/activated-thinker/the-story-of-chatgpt-what-happened-before-the-tweet-df1cd83f65d7?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Made It Easier to Ask. Someone Still Has to Answer.](https://medium.com/activated-thinker/ai-made-it-easier-to-ask-someone-still-has-to-answer-1cdb35e29776?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
