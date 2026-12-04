@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[This Free OpenAI Course Made Me 80% Better at Using AI.](https://medium.com/write-a-catalyst/this-free-openai-course-made-me-80-better-at-using-ai-85ebc863e05d?source=rss------artificial_intelligence-5)**
-> 🔹 **[Introducing LilyOffice: A Free Office Suite for Windows and Mac](https://medium.com/@chiang/introducing-lilyoffice-a-free-office-suite-for-windows-and-mac-7a17dfb67ece?source=rss------artificial_intelligence-5)**
-> 🔹 **[Codex 429 Too Many Requests With Usage Left? What to Check](https://medium.com/@to.soniaakhter/codex-429-too-many-requests-with-usage-left-what-to-check-07829972b1e3?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Student Who Learned the Value of One More Try](https://medium.com/@sarkarpranta45/the-student-who-learned-the-value-of-one-more-try-99d6df39cc0e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Agentic MDR: 5 Questions to Ask Before You Let AI Contain Threats](https://medium.com/@harisabbasi9242/agentic-mdr-5-questions-to-ask-before-you-let-ai-contain-threats-e61af6695fb4?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Org Design Question — Who Owns AI Inside a Company?](https://medium.com/@charan.panthangi/the-org-design-question-who-owns-ai-inside-a-company-c3aaa32c6e95?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Story of ChatGPT — What Happened Before The Tweet](https://medium.com/activated-thinker/the-story-of-chatgpt-what-happened-before-the-tweet-df1cd83f65d7?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Made It Easier to Ask. Someone Still Has to Answer.](https://medium.com/activated-thinker/ai-made-it-easier-to-ask-someone-still-has-to-answer-1cdb35e29776?source=rss------artificial_intelligence-5)**
+> 🔹 **[Escaping the &quot;large language molasses&quot; of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/)**
+> 🔹 **[5 Mistakes Developers Make When Building a Nutrition Analysis API | CortX by Fitshield](https://medium.com/@fitshieldsocial/5-mistakes-developers-make-when-building-a-nutrition-analysis-api-cortx-by-fitshield-077a73a30056?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Agents Made Email Spoofing Cheap: Check Your Domain](https://devaland.medium.com/ai-agents-made-email-spoofing-cheap-check-your-domain-b23c95094851?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI Experiment Needs an Owner Before It Needs a Developer](https://medium.com/@Innovify/your-ai-experiment-needs-an-owner-before-it-needs-a-developer-b50a7322aa77?source=rss------artificial_intelligence-5)**
+> 🔹 **[Amazon Just Gave Away a Trillion-Parameter AI. You Still Can’t Run It.](https://medium.com/postmcp-ai/amazon-just-gave-away-a-trillion-parameter-ai-you-still-cant-run-it-a43b712344ab?source=rss------artificial_intelligence-5)**
+> 🔹 **[Love in the Age of the Singularity](https://medium.com/@constantine.karnacevych/love-in-the-age-of-the-singularity-814ce41e69da?source=rss------artificial_intelligence-5)**
+> 🔹 **[Data Preprocessing Made Simple: Encoding and Feature Scaling](https://medium.com/@thestephen07/data-preprocessing-made-simple-encoding-and-feature-scaling-4add95e70a4b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Tesla’s Most Important Launch This Month Wasn’t a Car. It Was a Grey Box You’ll Never See.](https://medium.com/technology-hits/teslas-most-important-launch-this-month-wasn-t-a-car-it-was-a-grey-box-you-ll-never-see-d98815456e96?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
