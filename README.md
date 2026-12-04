@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Escaping the &quot;large language molasses&quot; of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/)**
-> 🔹 **[5 Mistakes Developers Make When Building a Nutrition Analysis API | CortX by Fitshield](https://medium.com/@fitshieldsocial/5-mistakes-developers-make-when-building-a-nutrition-analysis-api-cortx-by-fitshield-077a73a30056?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Agents Made Email Spoofing Cheap: Check Your Domain](https://devaland.medium.com/ai-agents-made-email-spoofing-cheap-check-your-domain-b23c95094851?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your AI Experiment Needs an Owner Before It Needs a Developer](https://medium.com/@Innovify/your-ai-experiment-needs-an-owner-before-it-needs-a-developer-b50a7322aa77?source=rss------artificial_intelligence-5)**
-> 🔹 **[Amazon Just Gave Away a Trillion-Parameter AI. You Still Can’t Run It.](https://medium.com/postmcp-ai/amazon-just-gave-away-a-trillion-parameter-ai-you-still-cant-run-it-a43b712344ab?source=rss------artificial_intelligence-5)**
-> 🔹 **[Love in the Age of the Singularity](https://medium.com/@constantine.karnacevych/love-in-the-age-of-the-singularity-814ce41e69da?source=rss------artificial_intelligence-5)**
-> 🔹 **[Data Preprocessing Made Simple: Encoding and Feature Scaling](https://medium.com/@thestephen07/data-preprocessing-made-simple-encoding-and-feature-scaling-4add95e70a4b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Tesla’s Most Important Launch This Month Wasn’t a Car. It Was a Grey Box You’ll Never See.](https://medium.com/technology-hits/teslas-most-important-launch-this-month-wasn-t-a-car-it-was-a-grey-box-you-ll-never-see-d98815456e96?source=rss------artificial_intelligence-5)**
+> 🔹 **[The price of convenience: why taking repetitive work out of the agent can help you](https://medium.com/@pedru.finops/the-price-of-convenience-why-taking-repetitive-work-out-of-the-agent-can-help-you-97a4fbb337a0?source=rss------artificial_intelligence-5)**
+> 🔹 **[There Is Nothing More Practical Than a Good Theory &lpar;A Monograph&rpar;](https://medium.com/@vrakitine/there-is-nothing-more-practical-than-a-good-theory-a-monograph-b03218ff56ec?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Are AI Skills? Claude Skills Explained Simply](https://youraiskill.medium.com/what-are-ai-skills-claude-skills-explained-simply-9e92f3deb2ac?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Moonshot Is A Confession](https://medium.com/@VoltedgeDigital/the-moonshot-is-a-confession-d8123f38cb18?source=rss------artificial_intelligence-5)**
+> 🔹 **[La música secreta de los candados digitales](https://medium.com/@rodmontoto/la-m%C3%BAsica-secreta-de-los-candados-digitales-6d2108c8f756?source=rss------artificial_intelligence-5)**
+> 🔹 **[We will Soon Become People of the Universe](https://medium.com/@claudiudbmedias/we-will-soon-become-people-of-the-universe-832c1309939c?source=rss------artificial_intelligence-5)**
+> 🔹 **[OpenAI’s AI Agents Solve a Major Math Problem, But Can’t Explain Their Own Work](https://medium.com/@virtualguild.ai/openais-ai-agents-solve-a-major-math-problem-but-can-t-explain-their-own-work-f8b9dca06120?source=rss------artificial_intelligence-5)**
+> 🔹 **[The $600-Billion Assumes A Building](https://medium.com/@VoltedgeDigital/the-600-billion-assumes-a-building-09facaa855df?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
