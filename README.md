@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[The price of convenience: why taking repetitive work out of the agent can help you](https://medium.com/@pedru.finops/the-price-of-convenience-why-taking-repetitive-work-out-of-the-agent-can-help-you-97a4fbb337a0?source=rss------artificial_intelligence-5)**
-> 🔹 **[There Is Nothing More Practical Than a Good Theory &lpar;A Monograph&rpar;](https://medium.com/@vrakitine/there-is-nothing-more-practical-than-a-good-theory-a-monograph-b03218ff56ec?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Are AI Skills? Claude Skills Explained Simply](https://youraiskill.medium.com/what-are-ai-skills-claude-skills-explained-simply-9e92f3deb2ac?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Moonshot Is A Confession](https://medium.com/@VoltedgeDigital/the-moonshot-is-a-confession-d8123f38cb18?source=rss------artificial_intelligence-5)**
-> 🔹 **[La música secreta de los candados digitales](https://medium.com/@rodmontoto/la-m%C3%BAsica-secreta-de-los-candados-digitales-6d2108c8f756?source=rss------artificial_intelligence-5)**
-> 🔹 **[We will Soon Become People of the Universe](https://medium.com/@claudiudbmedias/we-will-soon-become-people-of-the-universe-832c1309939c?source=rss------artificial_intelligence-5)**
-> 🔹 **[OpenAI’s AI Agents Solve a Major Math Problem, But Can’t Explain Their Own Work](https://medium.com/@virtualguild.ai/openais-ai-agents-solve-a-major-math-problem-but-can-t-explain-their-own-work-f8b9dca06120?source=rss------artificial_intelligence-5)**
-> 🔹 **[The $600-Billion Assumes A Building](https://medium.com/@VoltedgeDigital/the-600-billion-assumes-a-building-09facaa855df?source=rss------artificial_intelligence-5)**
+> 🔹 **[A practical method for keeping game characters recognizable across languages](https://medium.com/@fujythng/a-practical-method-for-keeping-game-characters-recognizable-across-languages-ab0f0dfd1911?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Is AI Image Metadata and How Can You Manage It?](https://medium.com/@listings.saas/what-is-ai-image-metadata-and-how-can-you-manage-it-03d3db6d8df9?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI Didn’t Get Dumber. It Lost the Context.](https://medium.com/ai-engineering-simplified/your-ai-didnt-get-dumber-it-lost-the-context-a8d2d394c583?source=rss------artificial_intelligence-5)**
+> 🔹 **[How OpenAI Measures Alignment: Static Evals, Production Monitoring and Adversarial Auditing](https://medium.com/@techsayan01/how-openai-measures-alignment-static-evals-production-monitoring-and-adversarial-auditing-b04d1ebd4068?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Start Freelancing with AI: A Practical Guide for Beginners](https://medium.com/@shaikthasleem/how-to-start-freelancing-with-ai-a-practical-guide-for-beginners-9ee2ae3a04fe?source=rss------artificial_intelligence-5)**
+> 🔹 **[Harness Engineering — Test Harness vs Agent Harness: Harness Engineering Explained Through Test...](https://levelup.gitconnected.com/harness-engineering-test-harness-vs-agent-harness-harness-engineering-explained-through-testing-db7fe554e7a6?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Stop Buying a New MacBook Every Few Years](https://medium.com/@simpleandkind788/how-to-stop-buying-a-new-macbook-every-few-years-b8803f84551e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Predictive Analytics and Machine Learning: What to Expect From a Business Analytics Course in…](https://medium.com/@boston.mahanta/predictive-analytics-and-machine-learning-what-to-expect-from-a-business-analytics-course-in-fbd4e7297f2b?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
