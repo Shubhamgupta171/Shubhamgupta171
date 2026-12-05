@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[A practical method for keeping game characters recognizable across languages](https://medium.com/@fujythng/a-practical-method-for-keeping-game-characters-recognizable-across-languages-ab0f0dfd1911?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Is AI Image Metadata and How Can You Manage It?](https://medium.com/@listings.saas/what-is-ai-image-metadata-and-how-can-you-manage-it-03d3db6d8df9?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your AI Didn’t Get Dumber. It Lost the Context.](https://medium.com/ai-engineering-simplified/your-ai-didnt-get-dumber-it-lost-the-context-a8d2d394c583?source=rss------artificial_intelligence-5)**
-> 🔹 **[How OpenAI Measures Alignment: Static Evals, Production Monitoring and Adversarial Auditing](https://medium.com/@techsayan01/how-openai-measures-alignment-static-evals-production-monitoring-and-adversarial-auditing-b04d1ebd4068?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Start Freelancing with AI: A Practical Guide for Beginners](https://medium.com/@shaikthasleem/how-to-start-freelancing-with-ai-a-practical-guide-for-beginners-9ee2ae3a04fe?source=rss------artificial_intelligence-5)**
-> 🔹 **[Harness Engineering — Test Harness vs Agent Harness: Harness Engineering Explained Through Test...](https://levelup.gitconnected.com/harness-engineering-test-harness-vs-agent-harness-harness-engineering-explained-through-testing-db7fe554e7a6?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Stop Buying a New MacBook Every Few Years](https://medium.com/@simpleandkind788/how-to-stop-buying-a-new-macbook-every-few-years-b8803f84551e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Predictive Analytics and Machine Learning: What to Expect From a Business Analytics Course in…](https://medium.com/@boston.mahanta/predictive-analytics-and-machine-learning-what-to-expect-from-a-business-analytics-course-in-fbd4e7297f2b?source=rss------artificial_intelligence-5)**
+> 🔹 **[HikariPool-1 - Connection is not available, request timed out after 30000ms: The 6 Real Causes](https://medium.com/engineering-playbook/hikaripool-1-connection-is-not-available-request-timed-out-after-30000ms-the-6-real-causes-a99d0db32c49?source=rss------backend_development-5)**
+> 🔹 **[The Money That Vanished: Database Transactions for People Who Ship](https://medium.com/@amirmemona6/the-money-that-vanished-database-transactions-for-people-who-ship-7c66f6497820?source=rss------backend_development-5)**
+> 🔹 **[Should I be an AI meat proxy?](https://medium.com/design-bootcamp/should-i-be-an-ai-meat-proxy-fa893893a525?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Have Used Claude for 17 Months. I Am Optimistic, Nostalgic and Afraid.](https://drdivyanshgupta.medium.com/i-have-used-claude-for-17-months-i-am-optimistic-nostalgic-and-afraid-5eebe0bfff3b?source=rss------artificial_intelligence-5)**
+> 🔹 **[21 ChatGPT Prompts for Freelancers in 2026: Client Proposals, Pricing, Emails, and Payments](https://medium.com/@thehumanmode/21-chatgpt-prompts-for-freelancers-in-2026-client-proposals-pricing-emails-and-payments-8a66fdea4b2f?source=rss------artificial_intelligence-5)**
+> 🔹 **[You Have AI Help You Think Until You Cannot Think Anymore](https://medium.com/@andreas.huebnerh/you-have-ai-help-you-think-until-you-cannot-think-anymore-9da06054d6c4?source=rss------artificial_intelligence-5)**
+> 🔹 **[Video as Code: Why Developers Are Pairing AI Agents with Remotion and HyperFrames](https://medium.com/@grbulegoda/video-as-code-why-developers-are-pairing-ai-agents-with-remotion-and-hyperframes-ab7eaa952c58?source=rss------artificial_intelligence-5)**
+> 🔹 **[Artificial Intelligence Is Changing the Way We Think, Create, and Work](https://medium.com/@asifa27/artificial-intelligence-is-changing-the-way-we-think-create-and-work-58abb7d2deca?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
