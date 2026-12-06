@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[HikariPool-1 - Connection is not available, request timed out after 30000ms: The 6 Real Causes](https://medium.com/engineering-playbook/hikaripool-1-connection-is-not-available-request-timed-out-after-30000ms-the-6-real-causes-a99d0db32c49?source=rss------backend_development-5)**
-> 🔹 **[The Money That Vanished: Database Transactions for People Who Ship](https://medium.com/@amirmemona6/the-money-that-vanished-database-transactions-for-people-who-ship-7c66f6497820?source=rss------backend_development-5)**
-> 🔹 **[Should I be an AI meat proxy?](https://medium.com/design-bootcamp/should-i-be-an-ai-meat-proxy-fa893893a525?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Have Used Claude for 17 Months. I Am Optimistic, Nostalgic and Afraid.](https://drdivyanshgupta.medium.com/i-have-used-claude-for-17-months-i-am-optimistic-nostalgic-and-afraid-5eebe0bfff3b?source=rss------artificial_intelligence-5)**
-> 🔹 **[21 ChatGPT Prompts for Freelancers in 2026: Client Proposals, Pricing, Emails, and Payments](https://medium.com/@thehumanmode/21-chatgpt-prompts-for-freelancers-in-2026-client-proposals-pricing-emails-and-payments-8a66fdea4b2f?source=rss------artificial_intelligence-5)**
-> 🔹 **[You Have AI Help You Think Until You Cannot Think Anymore](https://medium.com/@andreas.huebnerh/you-have-ai-help-you-think-until-you-cannot-think-anymore-9da06054d6c4?source=rss------artificial_intelligence-5)**
-> 🔹 **[Video as Code: Why Developers Are Pairing AI Agents with Remotion and HyperFrames](https://medium.com/@grbulegoda/video-as-code-why-developers-are-pairing-ai-agents-with-remotion-and-hyperframes-ab7eaa952c58?source=rss------artificial_intelligence-5)**
-> 🔹 **[Artificial Intelligence Is Changing the Way We Think, Create, and Work](https://medium.com/@asifa27/artificial-intelligence-is-changing-the-way-we-think-create-and-work-58abb7d2deca?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Opportunity Is Bigger Than Prompt Engineering](https://medium.com/codex/the-ai-opportunity-is-bigger-than-prompt-engineering-c299ab106d7e?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Choose an Online Background Noise Remover in 2026 &lpar;Without Destroying Your Voice&rpar;](https://medium.com/@pengyongbest/how-to-choose-an-online-background-noise-remover-in-2026-without-destroying-your-voice-14a28ecde724?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Found 59 Linux Kernel Bugs. Reporting Them Took Four Person-Months](https://medium.com/skillstuff/ai-found-59-linux-kernel-bugs-reporting-them-took-four-person-months-9c1f4e767ef5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Race Conditions: What Happens When Two Users Book the Same Slot?](https://abynxv.medium.com/race-conditions-what-happens-when-two-users-book-the-same-slot-2ba645cf7a49?source=rss------data_structures-5)**
+> 🔹 **[Game-Changing Free AI Tools Every Content Creator Needs in 2026](https://medium.com/@zeroanxiety78/game-changing-free-ai-tools-every-content-creator-needs-in-2026-fdcfe0f69470?source=rss------artificial_intelligence-5)**
+> 🔹 **[Check your contract before you launch it](https://medium.com/@smartsentinels/check-your-contract-before-you-launch-it-3f365ca16780?source=rss------artificial_intelligence-5)**
+> 🔹 **[What If AI Could Build a Digital Civilization That Evolves Without Humans Using Autonomous AI…](https://medium.com/@maneaditya478/what-if-ai-could-build-a-digital-civilization-that-evolves-without-humans-using-autonomous-ai-c7b92fc06bc2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Squash Merges Are Quietly Breaking Your Engineering Metrics](https://medium.com/@rishabhkochar58/squash-merges-are-quietly-breaking-your-engineering-metrics-700d1c2952b0?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
