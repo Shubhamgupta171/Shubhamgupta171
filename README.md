@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[The AI Opportunity Is Bigger Than Prompt Engineering](https://medium.com/codex/the-ai-opportunity-is-bigger-than-prompt-engineering-c299ab106d7e?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Choose an Online Background Noise Remover in 2026 &lpar;Without Destroying Your Voice&rpar;](https://medium.com/@pengyongbest/how-to-choose-an-online-background-noise-remover-in-2026-without-destroying-your-voice-14a28ecde724?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Found 59 Linux Kernel Bugs. Reporting Them Took Four Person-Months](https://medium.com/skillstuff/ai-found-59-linux-kernel-bugs-reporting-them-took-four-person-months-9c1f4e767ef5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Race Conditions: What Happens When Two Users Book the Same Slot?](https://abynxv.medium.com/race-conditions-what-happens-when-two-users-book-the-same-slot-2ba645cf7a49?source=rss------data_structures-5)**
-> 🔹 **[Game-Changing Free AI Tools Every Content Creator Needs in 2026](https://medium.com/@zeroanxiety78/game-changing-free-ai-tools-every-content-creator-needs-in-2026-fdcfe0f69470?source=rss------artificial_intelligence-5)**
-> 🔹 **[Check your contract before you launch it](https://medium.com/@smartsentinels/check-your-contract-before-you-launch-it-3f365ca16780?source=rss------artificial_intelligence-5)**
-> 🔹 **[What If AI Could Build a Digital Civilization That Evolves Without Humans Using Autonomous AI…](https://medium.com/@maneaditya478/what-if-ai-could-build-a-digital-civilization-that-evolves-without-humans-using-autonomous-ai-c7b92fc06bc2?source=rss------artificial_intelligence-5)**
-> 🔹 **[Squash Merges Are Quietly Breaking Your Engineering Metrics](https://medium.com/@rishabhkochar58/squash-merges-are-quietly-breaking-your-engineering-metrics-700d1c2952b0?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your p99 Dashboard Is Probably Lying: Averaged Percentiles, Histogram Bucket Error and the Load...](https://medium.com/engineering-playbook/your-p99-dashboard-is-probably-lying-averaged-percentiles-histogram-bucket-error-and-the-load-15a769d87400?source=rss------backend_development-5)**
+> 🔹 **[Java Concurrency Interview Questions Answered by Running the Code: Lost Updates, volatile, Hash...](https://medium.com/engineering-playbook/java-concurrency-interview-questions-answered-by-running-the-code-lost-updates-volatile-hashmap-1ea1dec638c3?source=rss------backend_development-5)**
+> 🔹 **[Connection Pool Sizing Measured: Why 2 Connections Beat 64 on a 2 Core Database, and What Pool...](https://medium.com/engineering-playbook/connection-pool-sizing-measured-why-2-connections-beat-64-on-a-2-core-database-and-what-pool-size-d38fa53e1802?source=rss------backend_development-5)**
+> 🔹 **[Reading EXPLAIN ANALYZE on a 3 Million Row Table: Eight Slow Queries, the Plan That Exposed Eac...](https://medium.com/engineering-playbook/reading-explain-analyze-on-a-3-million-row-table-eight-slow-queries-the-plan-that-exposed-each-1823b90124e6?source=rss------backend_development-5)**
+> 🔹 **[Git Disaster Recovery With Real Output: Undo a Hard Reset, Restore a Deleted Branch, Recover a…](https://medium.com/engineering-playbook/git-disaster-recovery-with-real-output-undo-a-hard-reset-restore-a-deleted-branch-recover-a-4184658a8d1c?source=rss------backend_development-5)**
+> 🔹 **[The Genealogy of Yesod](https://medium.com/@lenatatsumori/the-genealogy-of-yesod-21a958c6ecf3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Google DeepMind Flagged 1,109 Research Results as ‘Refuted.’ Are They?](https://medium.com/skillstuff/google-deepmind-flagged-1-109-research-results-as-refuted-are-they-7d63b7ea5d34?source=rss------artificial_intelligence-5)**
+> 🔹 **[Java Virtual Threads vs Thread Pools, Measured: 10,000 Blocking Calls in 189 ms, Zero Gain for...](https://medium.com/engineering-playbook/java-virtual-threads-vs-thread-pools-measured-10-000-blocking-calls-in-189-ms-zero-gain-for-cpu-ba4e9b935477?source=rss------backend_development-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
