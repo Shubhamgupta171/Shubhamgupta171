@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Your p99 Dashboard Is Probably Lying: Averaged Percentiles, Histogram Bucket Error and the Load...](https://medium.com/engineering-playbook/your-p99-dashboard-is-probably-lying-averaged-percentiles-histogram-bucket-error-and-the-load-15a769d87400?source=rss------backend_development-5)**
-> 🔹 **[Java Concurrency Interview Questions Answered by Running the Code: Lost Updates, volatile, Hash...](https://medium.com/engineering-playbook/java-concurrency-interview-questions-answered-by-running-the-code-lost-updates-volatile-hashmap-1ea1dec638c3?source=rss------backend_development-5)**
-> 🔹 **[Connection Pool Sizing Measured: Why 2 Connections Beat 64 on a 2 Core Database, and What Pool...](https://medium.com/engineering-playbook/connection-pool-sizing-measured-why-2-connections-beat-64-on-a-2-core-database-and-what-pool-size-d38fa53e1802?source=rss------backend_development-5)**
-> 🔹 **[Reading EXPLAIN ANALYZE on a 3 Million Row Table: Eight Slow Queries, the Plan That Exposed Eac...](https://medium.com/engineering-playbook/reading-explain-analyze-on-a-3-million-row-table-eight-slow-queries-the-plan-that-exposed-each-1823b90124e6?source=rss------backend_development-5)**
-> 🔹 **[Git Disaster Recovery With Real Output: Undo a Hard Reset, Restore a Deleted Branch, Recover a…](https://medium.com/engineering-playbook/git-disaster-recovery-with-real-output-undo-a-hard-reset-restore-a-deleted-branch-recover-a-4184658a8d1c?source=rss------backend_development-5)**
-> 🔹 **[The Genealogy of Yesod](https://medium.com/@lenatatsumori/the-genealogy-of-yesod-21a958c6ecf3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Google DeepMind Flagged 1,109 Research Results as ‘Refuted.’ Are They?](https://medium.com/skillstuff/google-deepmind-flagged-1-109-research-results-as-refuted-are-they-7d63b7ea5d34?source=rss------artificial_intelligence-5)**
-> 🔹 **[Java Virtual Threads vs Thread Pools, Measured: 10,000 Blocking Calls in 189 ms, Zero Gain for...](https://medium.com/engineering-playbook/java-virtual-threads-vs-thread-pools-measured-10-000-blocking-calls-in-189-ms-zero-gain-for-cpu-ba4e9b935477?source=rss------backend_development-5)**
+> 🔹 **[AI-Driven Vulnerability Discovery: How AI Helps Find Software Flaws](https://medium.com/@ishasonaria568/ai-driven-vulnerability-discovery-how-ai-helps-find-software-flaws-337bd48258a1?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Model Is the Easy Part: A Honest Guide to APIs for AI in Production](https://medium.com/data-science-collective/the-model-is-the-easy-part-a-honest-guide-to-apis-for-ai-in-production-67bffd385ff1?source=rss------artificial_intelligence-5)**
+> 🔹 **[From Parental Trust to Practical AI Safety Skills](https://medium.com/@jayscottkirklee/from-parental-trust-to-practical-ai-safety-skills-dea71b21a9fc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Not a Leash, a Dialogue: What Arguing with an AI Taught Me About Control](https://medium.com/truthseeker-journey-to-wisdom/not-a-leash-a-dialogue-what-arguing-with-an-ai-taught-me-about-control-30a9ce80301b?source=rss------artificial_intelligence-5)**
+> 🔹 **[The 5 Voice Settings That Quietly Ruin Your AI Voiceover](https://medium.com/@voiceslab763/the-5-voice-settings-that-quietly-ruin-your-ai-voiceover-e9ee69363bb5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Helping Children Build Character Alongside AI Skills](https://medium.com/@jayscottkirklee/helping-children-build-character-alongside-ai-skills-f3b7907ba634?source=rss------artificial_intelligence-5)**
+> 🔹 **[Building a Startup Is Now Free. That’s Exactly Why Yours Will Probably Die.](https://medium.com/@chinkajg/building-a-startup-is-now-free-thats-exactly-why-yours-will-probably-die-a90ecffd9481?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Knows Your Brand Name. That Does Not Mean It Links to You.](https://medium.com/@yilmazkavakcioglu/ai-knows-your-brand-name-that-does-not-mean-it-links-to-you-cf6ace710fe1?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
