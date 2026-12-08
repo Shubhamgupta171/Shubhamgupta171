@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Data Structures and Algorithms in Python #11: Merge Sort](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-11-merge-sort-0871ad4e7197?source=rss------data_structures-5)**
-> 🔹 **[How I Built an iPhone App Using AI With No Coding Experience](https://medium.com/@strongary.app/how-i-built-an-iphone-app-using-ai-with-no-coding-experience-a10a938e25db?source=rss------artificial_intelligence-5)**
-> 🔹 **[A Fake Photo Moved the Stock Market. Squinting Harder Won’t Save You.](https://medium.com/@egermain_47672/a-fake-photo-moved-the-stock-market-squinting-harder-wont-save-you-0daf7e50d7bc?source=rss------artificial_intelligence-5)**
-> 🔹 **[Event-Driven Agentic Architecture: Build the Log First, Then the Agents](https://medium.com/@roanmonteiro/event-driven-agentic-architecture-build-the-log-first-then-the-agents-68615caf9cc9?source=rss------artificial_intelligence-5)**
-> 🔹 **[Coding Agent Cost per Task: 20 Steps, $2.23 or $0.41](https://medium.com/@kamalsilva/coding-agent-cost-per-task-20-steps-2-23-or-0-41-a49dfa2b4a60?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AGI Announcement Won’t Matter. We’re Buying It One Feature at a Time.](https://medium.com/@york1000/the-agi-announcement-wont-matter-we-re-buying-it-one-feature-at-a-time-87c7d42f0c53?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI &amp; Tech Radar — Dec 7](https://medium.com/@roanmonteiro/ai-tech-radar-dec-7-c5f70f741e80?source=rss------artificial_intelligence-5)**
-> 🔹 **[Broadcom is worth $1.5 trillion and most people couldn’t say what it makes](https://therealjohndoe.medium.com/broadcom-is-worth-1-5-trillion-and-most-people-couldnt-say-what-it-makes-bbdb75af2e20?source=rss------artificial_intelligence-5)**
+> 🔹 **[90% of Spring Boot Developers Overlook These Hibernate Performance Traps](https://medium.com/@yornsopheaktra/90-of-spring-boot-developers-overlook-these-hibernate-performance-traps-4c2bac98cb36?source=rss------backend_development-5)**
+> 🔹 **[Add prepaid balance before a pay-as-you-go API rollout](https://medium.com/@m19120940249/add-prepaid-balance-before-a-pay-as-you-go-api-rollout-a4899e5b1e98?source=rss------artificial_intelligence-5)**
+> 🔹 **[The 5 Levels of Mastering Claude Code &lpar;and Where Most People Get Stuck&rpar;](https://medium.com/@nolancaldwell/the-5-levels-of-mastering-claude-code-and-where-most-people-get-stuck-750ef6d2b0cd?source=rss------artificial_intelligence-5)**
+> 🔹 **[Delegation is a design problem, not a prompt box](https://medium.com/@ut.designer/delegation-is-a-design-problem-not-a-prompt-box-ff58b1155f52?source=rss------artificial_intelligence-5)**
+> 🔹 **[How Do You Set Up An AI Productivity System Without Overcomplicating It?](https://medium.com/mind-clarity-hub/how-do-you-set-up-an-ai-productivity-system-without-overcomplicating-it-773e5a113e32?source=rss------artificial_intelligence-5)**
+> 🔹 **[MCP Is the “USB-C for AI” in 2026: How to Connect Claude, Gemini &amp; Autonomous Agents Directly t...](https://mak30597.medium.com/mcp-is-the-usb-c-for-ai-in-2026-how-to-connect-claude-gemini-autonomous-agents-directly-to-418dd7f5f2ce?source=rss------artificial_intelligence-5)**
+> 🔹 **[The last human skill AI hasn’t hijacked “Yet”](https://medium.com/@RitaMichaelAdegoke/the-last-human-skill-ai-hasnt-hijacked-yet-032d24f71c13?source=rss------artificial_intelligence-5)**
+> 🔹 **[Nano Banana 3 Deep Dive: Layer Separation, Precise Object Editing, 8K Upscaling, and Practical…](https://medium.com/@nathanli200011/nano-banana-3-deep-dive-layer-separation-precise-object-editing-8k-upscaling-and-practical-fd7765d56558?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
