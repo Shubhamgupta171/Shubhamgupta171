@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[AI-Driven Vulnerability Discovery: How AI Helps Find Software Flaws](https://medium.com/@ishasonaria568/ai-driven-vulnerability-discovery-how-ai-helps-find-software-flaws-337bd48258a1?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Model Is the Easy Part: A Honest Guide to APIs for AI in Production](https://medium.com/data-science-collective/the-model-is-the-easy-part-a-honest-guide-to-apis-for-ai-in-production-67bffd385ff1?source=rss------artificial_intelligence-5)**
-> 🔹 **[From Parental Trust to Practical AI Safety Skills](https://medium.com/@jayscottkirklee/from-parental-trust-to-practical-ai-safety-skills-dea71b21a9fc?source=rss------artificial_intelligence-5)**
-> 🔹 **[Not a Leash, a Dialogue: What Arguing with an AI Taught Me About Control](https://medium.com/truthseeker-journey-to-wisdom/not-a-leash-a-dialogue-what-arguing-with-an-ai-taught-me-about-control-30a9ce80301b?source=rss------artificial_intelligence-5)**
-> 🔹 **[The 5 Voice Settings That Quietly Ruin Your AI Voiceover](https://medium.com/@voiceslab763/the-5-voice-settings-that-quietly-ruin-your-ai-voiceover-e9ee69363bb5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Helping Children Build Character Alongside AI Skills](https://medium.com/@jayscottkirklee/helping-children-build-character-alongside-ai-skills-f3b7907ba634?source=rss------artificial_intelligence-5)**
-> 🔹 **[Building a Startup Is Now Free. That’s Exactly Why Yours Will Probably Die.](https://medium.com/@chinkajg/building-a-startup-is-now-free-thats-exactly-why-yours-will-probably-die-a90ecffd9481?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Knows Your Brand Name. That Does Not Mean It Links to You.](https://medium.com/@yilmazkavakcioglu/ai-knows-your-brand-name-that-does-not-mean-it-links-to-you-cf6ace710fe1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Data Structures and Algorithms in Python #11: Merge Sort](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-11-merge-sort-0871ad4e7197?source=rss------data_structures-5)**
+> 🔹 **[How I Built an iPhone App Using AI With No Coding Experience](https://medium.com/@strongary.app/how-i-built-an-iphone-app-using-ai-with-no-coding-experience-a10a938e25db?source=rss------artificial_intelligence-5)**
+> 🔹 **[A Fake Photo Moved the Stock Market. Squinting Harder Won’t Save You.](https://medium.com/@egermain_47672/a-fake-photo-moved-the-stock-market-squinting-harder-wont-save-you-0daf7e50d7bc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Event-Driven Agentic Architecture: Build the Log First, Then the Agents](https://medium.com/@roanmonteiro/event-driven-agentic-architecture-build-the-log-first-then-the-agents-68615caf9cc9?source=rss------artificial_intelligence-5)**
+> 🔹 **[Coding Agent Cost per Task: 20 Steps, $2.23 or $0.41](https://medium.com/@kamalsilva/coding-agent-cost-per-task-20-steps-2-23-or-0-41-a49dfa2b4a60?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AGI Announcement Won’t Matter. We’re Buying It One Feature at a Time.](https://medium.com/@york1000/the-agi-announcement-wont-matter-we-re-buying-it-one-feature-at-a-time-87c7d42f0c53?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI &amp; Tech Radar — Dec 7](https://medium.com/@roanmonteiro/ai-tech-radar-dec-7-c5f70f741e80?source=rss------artificial_intelligence-5)**
+> 🔹 **[Broadcom is worth $1.5 trillion and most people couldn’t say what it makes](https://therealjohndoe.medium.com/broadcom-is-worth-1-5-trillion-and-most-people-couldnt-say-what-it-makes-bbdb75af2e20?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
