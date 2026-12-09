@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[90% of Spring Boot Developers Overlook These Hibernate Performance Traps](https://medium.com/@yornsopheaktra/90-of-spring-boot-developers-overlook-these-hibernate-performance-traps-4c2bac98cb36?source=rss------backend_development-5)**
-> 🔹 **[Add prepaid balance before a pay-as-you-go API rollout](https://medium.com/@m19120940249/add-prepaid-balance-before-a-pay-as-you-go-api-rollout-a4899e5b1e98?source=rss------artificial_intelligence-5)**
-> 🔹 **[The 5 Levels of Mastering Claude Code &lpar;and Where Most People Get Stuck&rpar;](https://medium.com/@nolancaldwell/the-5-levels-of-mastering-claude-code-and-where-most-people-get-stuck-750ef6d2b0cd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Delegation is a design problem, not a prompt box](https://medium.com/@ut.designer/delegation-is-a-design-problem-not-a-prompt-box-ff58b1155f52?source=rss------artificial_intelligence-5)**
-> 🔹 **[How Do You Set Up An AI Productivity System Without Overcomplicating It?](https://medium.com/mind-clarity-hub/how-do-you-set-up-an-ai-productivity-system-without-overcomplicating-it-773e5a113e32?source=rss------artificial_intelligence-5)**
-> 🔹 **[MCP Is the “USB-C for AI” in 2026: How to Connect Claude, Gemini &amp; Autonomous Agents Directly t...](https://mak30597.medium.com/mcp-is-the-usb-c-for-ai-in-2026-how-to-connect-claude-gemini-autonomous-agents-directly-to-418dd7f5f2ce?source=rss------artificial_intelligence-5)**
-> 🔹 **[The last human skill AI hasn’t hijacked “Yet”](https://medium.com/@RitaMichaelAdegoke/the-last-human-skill-ai-hasnt-hijacked-yet-032d24f71c13?source=rss------artificial_intelligence-5)**
-> 🔹 **[Nano Banana 3 Deep Dive: Layer Separation, Precise Object Editing, 8K Upscaling, and Practical…](https://medium.com/@nathanli200011/nano-banana-3-deep-dive-layer-separation-precise-object-editing-8k-upscaling-and-practical-fd7765d56558?source=rss------artificial_intelligence-5)**
+> 🔹 **[Ten+ Years in QA: Stop Doubting Whether This Field Is Enough](https://medium.com/@roshant555/ten-years-in-qa-stop-doubting-whether-this-field-is-enough-e1cf6ae9a2fa?source=rss------artificial_intelligence-5)**
+> 🔹 **[Yapay Zekâ Çağında Asıl Mesele Teknoloji mi, Yoksa Onu Anlamlandırabilen İnsan mı?](https://medium.com/@info.seymanurkanat/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-as%C4%B1l-mesele-teknoloji-mi-yoksa-onu-anlamland%C4%B1rabilen-i%CC%87nsan-m%C4%B1-757485a274ff?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI-Generated App Looks Great. Now Try Shipping It.](https://medium.com/@lilmisslolu/your-ai-generated-app-looks-great-now-try-shipping-it-926ec21cad56?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Can Generate the Product. It Can’t Decide Which One to Build.](https://medium.com/@hardibrenner/ai-can-generate-the-product-it-cant-decide-which-one-to-build-e98ffe0f169b?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Fix Shipped in Four Days. Three Companies Were Breached a Month Later.](https://medium.com/@manadgertech/the-fix-shipped-in-four-days-three-companies-were-breached-a-month-later-59726f672975?source=rss------artificial_intelligence-5)**
+> 🔹 **[A Delivery Slot Is a Promise: What South African Grocers Need Behind the Checkout](https://medium.com/@contact_59909/a-delivery-slot-is-a-promise-what-south-african-grocers-need-behind-the-checkout-d6e72238af00?source=rss------artificial_intelligence-5)**
+> 🔹 **[Unicode Normalization: The Bug Most Developers Still Don’t See](https://medium.com/@psaibtech/unicode-normalization-the-bug-most-developers-still-dont-see-8d3458974e4f?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Build AI Agents in 2026: Step-by-Step Guide to Build, Deploy and Monetize Your First AI…](https://medium.com/@AuroraPicks.Co/how-to-build-ai-agents-in-2026-step-by-step-guide-to-build-deploy-and-monetize-your-first-ai-a025ecb26971?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
