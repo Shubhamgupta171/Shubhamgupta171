@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Ten+ Years in QA: Stop Doubting Whether This Field Is Enough](https://medium.com/@roshant555/ten-years-in-qa-stop-doubting-whether-this-field-is-enough-e1cf6ae9a2fa?source=rss------artificial_intelligence-5)**
-> 🔹 **[Yapay Zekâ Çağında Asıl Mesele Teknoloji mi, Yoksa Onu Anlamlandırabilen İnsan mı?](https://medium.com/@info.seymanurkanat/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-as%C4%B1l-mesele-teknoloji-mi-yoksa-onu-anlamland%C4%B1rabilen-i%CC%87nsan-m%C4%B1-757485a274ff?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your AI-Generated App Looks Great. Now Try Shipping It.](https://medium.com/@lilmisslolu/your-ai-generated-app-looks-great-now-try-shipping-it-926ec21cad56?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Can Generate the Product. It Can’t Decide Which One to Build.](https://medium.com/@hardibrenner/ai-can-generate-the-product-it-cant-decide-which-one-to-build-e98ffe0f169b?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Fix Shipped in Four Days. Three Companies Were Breached a Month Later.](https://medium.com/@manadgertech/the-fix-shipped-in-four-days-three-companies-were-breached-a-month-later-59726f672975?source=rss------artificial_intelligence-5)**
-> 🔹 **[A Delivery Slot Is a Promise: What South African Grocers Need Behind the Checkout](https://medium.com/@contact_59909/a-delivery-slot-is-a-promise-what-south-african-grocers-need-behind-the-checkout-d6e72238af00?source=rss------artificial_intelligence-5)**
-> 🔹 **[Unicode Normalization: The Bug Most Developers Still Don’t See](https://medium.com/@psaibtech/unicode-normalization-the-bug-most-developers-still-dont-see-8d3458974e4f?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Build AI Agents in 2026: Step-by-Step Guide to Build, Deploy and Monetize Your First AI…](https://medium.com/@AuroraPicks.Co/how-to-build-ai-agents-in-2026-step-by-step-guide-to-build-deploy-and-monetize-your-first-ai-a025ecb26971?source=rss------artificial_intelligence-5)**
+> 🔹 **[Preorder, Inorder or Level Order? Pick the Right Tree Traversal in Interviews](https://medium.com/@jashambaliya1/preorder-inorder-or-level-order-pick-the-right-tree-traversal-in-interviews-78f468380901?source=rss------data_structures-5)**
+> 🔹 **[Why EXPLAIN &lpar;ANALYZE&rpar; DELETE Breaks Read-Only AI Agents — Formally Verified in Pure Lean 4](https://medium.com/@aenugu.goutham/why-explain-analyze-delete-breaks-read-only-ai-agents-formally-verified-in-pure-lean-4-f738d1db3497?source=rss------artificial_intelligence-5)**
+> 🔹 **[Claude Code and Codex: Check a Handoff to See Whether Review Started](https://medium.com/@bonnyjames0830/claude-code-and-codex-check-a-handoff-to-see-whether-review-started-81fbb748a5cb?source=rss------artificial_intelligence-5)**
+> 🔹 **[How ChatGPT Actually Works: A Visual Guide to Large Language Models](https://medium.com/@sparshofficial75/how-chatgpt-actually-works-a-visual-guide-to-large-language-models-1c25c1d928f3?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Rare Adversary Is Gone](https://medium.com/@oniops/the-rare-adversary-is-gone-3625afaac0af?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Call Centers: What to Build, What to Buy, and What to Test](https://medium.com/@globalmarketing_39251/ai-call-centers-what-to-build-what-to-buy-and-what-to-test-86d8b05fd77e?source=rss------artificial_intelligence-5)**
+> 🔹 **[There Is No “No” in the World of LLMs](https://medium.com/@h.yura.a/there-is-no-no-in-the-world-of-llms-876a2c22bdf0?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Call Korean Suppliers or Family in Real Time Without an App](https://medium.com/@viquoctran2004/how-to-call-korean-suppliers-or-family-in-real-time-without-an-app-b2d54352257a?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
