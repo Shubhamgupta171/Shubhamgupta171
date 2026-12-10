@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Preorder, Inorder or Level Order? Pick the Right Tree Traversal in Interviews](https://medium.com/@jashambaliya1/preorder-inorder-or-level-order-pick-the-right-tree-traversal-in-interviews-78f468380901?source=rss------data_structures-5)**
-> 🔹 **[Why EXPLAIN &lpar;ANALYZE&rpar; DELETE Breaks Read-Only AI Agents — Formally Verified in Pure Lean 4](https://medium.com/@aenugu.goutham/why-explain-analyze-delete-breaks-read-only-ai-agents-formally-verified-in-pure-lean-4-f738d1db3497?source=rss------artificial_intelligence-5)**
-> 🔹 **[Claude Code and Codex: Check a Handoff to See Whether Review Started](https://medium.com/@bonnyjames0830/claude-code-and-codex-check-a-handoff-to-see-whether-review-started-81fbb748a5cb?source=rss------artificial_intelligence-5)**
-> 🔹 **[How ChatGPT Actually Works: A Visual Guide to Large Language Models](https://medium.com/@sparshofficial75/how-chatgpt-actually-works-a-visual-guide-to-large-language-models-1c25c1d928f3?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Rare Adversary Is Gone](https://medium.com/@oniops/the-rare-adversary-is-gone-3625afaac0af?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Call Centers: What to Build, What to Buy, and What to Test](https://medium.com/@globalmarketing_39251/ai-call-centers-what-to-build-what-to-buy-and-what-to-test-86d8b05fd77e?source=rss------artificial_intelligence-5)**
-> 🔹 **[There Is No “No” in the World of LLMs](https://medium.com/@h.yura.a/there-is-no-no-in-the-world-of-llms-876a2c22bdf0?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Call Korean Suppliers or Family in Real Time Without an App](https://medium.com/@viquoctran2004/how-to-call-korean-suppliers-or-family-in-real-time-without-an-app-b2d54352257a?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Cheerleader Problem](https://medium.com/@biancastefania14/the-cheerleader-problem-59704b21d043?source=rss------artificial_intelligence-5)**
+> 🔹 **[Building an AI-Native Company on a Ridiculously Small Budget](https://medium.com/@yves.albuquerque/building-an-ai-native-company-on-a-ridiculously-small-budget-1d77d1e9c6bf?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Write a CLAUDE.md File &lpar;With a Template You Can Copy&rpar;](https://medium.com/@ckgiri/how-to-write-a-claude-md-file-with-a-template-you-can-copy-ad4bd64ecdbb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Who Actually Wrote Your AI Crawler Rules? What 1,000 Canadian Sites Show](https://medium.com/@info_21857/who-actually-wrote-your-ai-crawler-rules-what-1-000-canadian-sites-show-4f0ccc22de55?source=rss------artificial_intelligence-5)**
+> 🔹 **[Claude Prompts for eCommerce: 30 Prompts You Can Copy](https://medium.com/@ckgiri/claude-prompts-for-ecommerce-30-prompts-you-can-copy-6c33007504da?source=rss------artificial_intelligence-5)**
+> 🔹 **[A Software Engineering Journey into Distributed Systems](https://medium.com/@konenstar/a-software-engineering-journey-into-distributed-systems-c253d560ee36?source=rss------backend_development-5)**
+> 🔹 **[Un chatbot d’ex toxique peut-il vraiment aider à tourner la page ?](https://medium.com/@Abestit/un-chatbot-dex-toxique-peut-il-vraiment-aider-%C3%A0-tourner-la-page-cc634d7cf8bc?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Compared 5 AI Side Hustles. Here’s the One I’d Start With](https://medium.com/@kamaldeenm954/i-compared-5-ai-side-hustles-heres-the-one-i-d-start-with-5367e615d004?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
