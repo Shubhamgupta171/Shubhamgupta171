@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[The Cheerleader Problem](https://medium.com/@biancastefania14/the-cheerleader-problem-59704b21d043?source=rss------artificial_intelligence-5)**
-> 🔹 **[Building an AI-Native Company on a Ridiculously Small Budget](https://medium.com/@yves.albuquerque/building-an-ai-native-company-on-a-ridiculously-small-budget-1d77d1e9c6bf?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Write a CLAUDE.md File &lpar;With a Template You Can Copy&rpar;](https://medium.com/@ckgiri/how-to-write-a-claude-md-file-with-a-template-you-can-copy-ad4bd64ecdbb?source=rss------artificial_intelligence-5)**
-> 🔹 **[Who Actually Wrote Your AI Crawler Rules? What 1,000 Canadian Sites Show](https://medium.com/@info_21857/who-actually-wrote-your-ai-crawler-rules-what-1-000-canadian-sites-show-4f0ccc22de55?source=rss------artificial_intelligence-5)**
-> 🔹 **[Claude Prompts for eCommerce: 30 Prompts You Can Copy](https://medium.com/@ckgiri/claude-prompts-for-ecommerce-30-prompts-you-can-copy-6c33007504da?source=rss------artificial_intelligence-5)**
-> 🔹 **[A Software Engineering Journey into Distributed Systems](https://medium.com/@konenstar/a-software-engineering-journey-into-distributed-systems-c253d560ee36?source=rss------backend_development-5)**
-> 🔹 **[Un chatbot d’ex toxique peut-il vraiment aider à tourner la page ?](https://medium.com/@Abestit/un-chatbot-dex-toxique-peut-il-vraiment-aider-%C3%A0-tourner-la-page-cc634d7cf8bc?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Compared 5 AI Side Hustles. Here’s the One I’d Start With](https://medium.com/@kamaldeenm954/i-compared-5-ai-side-hustles-heres-the-one-i-d-start-with-5367e615d004?source=rss------artificial_intelligence-5)**
+> 🔹 **[Will AI Replace Humans? The Truth Nobody Tells You](https://medium.com/@kinzych826/will-ai-replace-humans-the-truth-nobody-tells-you-586bad3f3334?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Translate Your WordPress Site With AI &lpar;and Still Rank on Google&rpar;](https://mr-void.medium.com/how-to-translate-your-wordpress-site-with-ai-and-still-rank-on-google-255025c00009?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Just Found Cracks in the Internet’s Locks. Should You Panic?](https://medium.com/@rachelcooray/ai-just-found-cracks-in-the-internets-locks-should-you-panic-81264370cdfb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Multi-Agent Coordination When Agents Can’t Talk to Each Other](https://levelup.gitconnected.com/multi-agent-coordination-when-agents-cant-talk-to-each-other-11dda6592708?source=rss----5517fd7b58a6---4)**
+> 🔹 **[Grace Hopper’s 120th Birthday: The Lessons Behind Frontier AI](https://levelup.gitconnected.com/grace-hoppers-120th-birthday-the-lessons-behind-frontier-ai-8867c249b319?source=rss----5517fd7b58a6---4)**
+> 🔹 **[HashiCorp’s CI Was Compromised: What to Pin, Pause and Check Today](https://levelup.gitconnected.com/hashicorps-ci-was-compromised-what-to-pin-pause-and-check-today-27a8c8cd3639?source=rss----5517fd7b58a6---4)**
+> 🔹 **[Cloudflare Open-Sources Infire, Its Rust LLM Inference Engine](https://medium.com/@rothyyorn9/cloudflare-open-sources-infire-its-rust-llm-inference-engine-a33e03507e37?source=rss------artificial_intelligence-5)**
+> 🔹 **[He Asked Claude Code to Steal His Company’s Code. It Said Yes.](https://levelup.gitconnected.com/he-asked-claude-code-to-steal-his-companys-code-it-said-yes-2b17cc5b6d90?source=rss----5517fd7b58a6---4)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
