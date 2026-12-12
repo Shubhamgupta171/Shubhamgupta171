@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Will AI Replace Humans? The Truth Nobody Tells You](https://medium.com/@kinzych826/will-ai-replace-humans-the-truth-nobody-tells-you-586bad3f3334?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Translate Your WordPress Site With AI &lpar;and Still Rank on Google&rpar;](https://mr-void.medium.com/how-to-translate-your-wordpress-site-with-ai-and-still-rank-on-google-255025c00009?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Just Found Cracks in the Internet’s Locks. Should You Panic?](https://medium.com/@rachelcooray/ai-just-found-cracks-in-the-internets-locks-should-you-panic-81264370cdfb?source=rss------artificial_intelligence-5)**
-> 🔹 **[Multi-Agent Coordination When Agents Can’t Talk to Each Other](https://levelup.gitconnected.com/multi-agent-coordination-when-agents-cant-talk-to-each-other-11dda6592708?source=rss----5517fd7b58a6---4)**
-> 🔹 **[Grace Hopper’s 120th Birthday: The Lessons Behind Frontier AI](https://levelup.gitconnected.com/grace-hoppers-120th-birthday-the-lessons-behind-frontier-ai-8867c249b319?source=rss----5517fd7b58a6---4)**
-> 🔹 **[HashiCorp’s CI Was Compromised: What to Pin, Pause and Check Today](https://levelup.gitconnected.com/hashicorps-ci-was-compromised-what-to-pin-pause-and-check-today-27a8c8cd3639?source=rss----5517fd7b58a6---4)**
-> 🔹 **[Cloudflare Open-Sources Infire, Its Rust LLM Inference Engine](https://medium.com/@rothyyorn9/cloudflare-open-sources-infire-its-rust-llm-inference-engine-a33e03507e37?source=rss------artificial_intelligence-5)**
-> 🔹 **[He Asked Claude Code to Steal His Company’s Code. It Said Yes.](https://levelup.gitconnected.com/he-asked-claude-code-to-steal-his-companys-code-it-said-yes-2b17cc5b6d90?source=rss----5517fd7b58a6---4)**
+> 🔹 **[7 System Design Patterns That Solve 90% of Common Backend Problems](https://abhishek-iiit.medium.com/7-system-design-patterns-that-solve-90-of-common-backend-problems-7e9fb5814006?source=rss------backend_development-5)**
+> 🔹 **[An AI Assistant That Actually Knows Your Shop](https://medium.com/@compassmarketing/an-ai-assistant-that-actually-knows-your-shop-926bf10714ad?source=rss------artificial_intelligence-5)**
+> 🔹 **[We’ve never had more ways to learn. So why aren’t we learning?](https://pavlovigor.medium.com/weve-never-had-more-ways-to-learn-so-why-aren-t-we-learning-9e5db2f846fc?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Fluency Trap](https://medium.com/@riazleghari/the-fluency-trap-9bc4985cda0a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Lock-Free &amp; Wait-Free Concurrency: Kencang Tanpa Mutex](https://addhewarman.medium.com/lock-free-wait-free-concurrency-kencang-tanpa-mutex-ecdbe3267e93?source=rss------system_design-5)**
+> 🔹 **[RAEYS THINK PIECES — Intelligence Is Not a Leaderboard](https://medium.com/@weareraeys/raeys-think-pieces-intelligence-is-not-a-leaderboard-a04b2214cca3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Welcome to the Personal Agent Era](https://medium.com/@wart.river/welcome-to-the-personal-agent-era-e5a9d42fe1c9?source=rss------artificial_intelligence-5)**
+> 🔹 **[Bridging Entra ID and Google Cloud: A Practical Guide to M365 Connectors for Gemini Enterprise](https://medium.com/@nandyflexe5/bridging-entra-id-and-google-cloud-a-practical-guide-to-m365-connectors-for-gemini-enterprise-1b37d584fef0?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
