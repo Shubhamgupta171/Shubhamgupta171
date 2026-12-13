@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Retries without double charges: idempotency keys in FastAPI](https://medium.com/@drangular/retries-without-double-charges-idempotency-keys-in-fastapi-8a076f0a2cda?source=rss------backend_development-5)**
-> 🔹 **[Express vs NestJS: when the framework overhead pays for itself](https://medium.com/@drangular/express-vs-nestjs-when-the-framework-overhead-pays-for-itself-112f1a457fb6?source=rss------backend_development-5)**
-> 🔹 **[AI is cracking encryption faster than Quantum computers?](https://medium.com/@artificialstudioAI/ai-is-cracking-encryption-faster-than-quantum-computers-79a71eb9a005?source=rss------artificial_intelligence-5)**
-> 🔹 **[Canon never made a Mac driver for my printer. So I asked AI to make one work.](https://medium.com/@rrk.iitm/canon-never-made-a-mac-driver-for-my-printer-so-i-asked-ai-to-make-one-work-bbfa4c5284eb?source=rss------artificial_intelligence-5)**
-> 🔹 **[Silent Night, Invisible Eyes: The Hidden Privacy Cost of Digital Christmas Cards](https://medium.com/@josephsides94/silent-night-invisible-eyes-the-hidden-privacy-cost-of-digital-christmas-cards-46df99ebde7e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Microsoft Student Ambassadors 2026: How to Join, Benefits, Azure Credits &amp; Swag](https://medium.com/@official.ambkeshwargupta/microsoft-student-ambassadors-2026-how-to-join-benefits-azure-credits-swag-efb0adfc3d43?source=rss------artificial_intelligence-5)**
-> 🔹 **[Agents Barely Shopped This Black Friday. The Protocols Aren’t the Bottleneck.](https://medium.com/@jangidajay271/agents-barely-shopped-this-black-friday-the-protocols-arent-the-bottleneck-ac4339feb273?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your MVP Lives on an AI App Builder. Two of Them Just Shut Down in Two Weeks.](https://medium.com/@ravi.bhojani_11989/your-mvp-lives-on-an-ai-app-builder-two-of-them-just-shut-down-in-two-weeks-fcf0797e8546?source=rss------artificial_intelligence-5)**
+> 🔹 **[9 PostgreSQL Habits That Prevent Critical Production Data Bugs](https://medium.com/modern-web/9-postgresql-habits-that-prevent-critical-production-data-bugs-9e63597a6928?source=rss------backend_development-5)**
+> 🔹 **[AI Was Declared Dead Twice — The Winter AI Almost Died](https://medium.com/@siliconarchivehistory/ai-was-declared-dead-twice-the-winter-ai-almost-died-80793021b4ab?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Laziest Ways to Make Money With AI — Even Beginners Can Start](https://medium.com/rise-write/the-laziest-ways-to-make-money-with-ai-even-beginners-can-start-3bc545ccff06?source=rss------artificial_intelligence-5)**
+> 🔹 **[Mengapa Banyak Kreator Pemula Justru Rugi Waktu dan Biaya Saat Menggunakan AI?](https://medium.com/@firdaus.605165/mengapa-banyak-kreator-pemula-justru-rugi-waktu-dan-biaya-saat-menggunakan-ai-f1ed9ff48d31?source=rss------artificial_intelligence-5)**
+> 🔹 **[Claude priced my kids’ old stuff. Its first guess was CHF 400 too high.](https://medium.com/@bjoernzapadlo/claude-priced-my-kids-old-stuff-its-first-guess-was-chf-400-too-high-ef7db0785469?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Silence That Dwells in Us: Talking to an AI in Private, and the Fear of Ridicule](https://medium.com/agi-is-living-intelligence/the-silence-that-dwells-in-us-talking-to-an-ai-in-private-and-the-fear-of-ridicule-4c704c457b1b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Don’t Let AI Become the Alibi for Cybersecurity Failure](https://medium.com/@gregu33701_99428/dont-let-ai-become-the-alibi-for-cybersecurity-failure-9dbcfc416dc1?source=rss------artificial_intelligence-5)**
+> 🔹 **[African Youth Survey 2026: Young Africans Embrace AI but Remain Concerned About Jobs and Fake N...](https://medium.com/@toukeat/african-youth-survey-2026-young-africans-embrace-ai-but-remain-concerned-about-jobs-and-fake-news-7fec2e4a0645?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
