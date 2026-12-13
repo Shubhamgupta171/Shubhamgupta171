@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[7 System Design Patterns That Solve 90% of Common Backend Problems](https://abhishek-iiit.medium.com/7-system-design-patterns-that-solve-90-of-common-backend-problems-7e9fb5814006?source=rss------backend_development-5)**
-> 🔹 **[An AI Assistant That Actually Knows Your Shop](https://medium.com/@compassmarketing/an-ai-assistant-that-actually-knows-your-shop-926bf10714ad?source=rss------artificial_intelligence-5)**
-> 🔹 **[We’ve never had more ways to learn. So why aren’t we learning?](https://pavlovigor.medium.com/weve-never-had-more-ways-to-learn-so-why-aren-t-we-learning-9e5db2f846fc?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Fluency Trap](https://medium.com/@riazleghari/the-fluency-trap-9bc4985cda0a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Lock-Free &amp; Wait-Free Concurrency: Kencang Tanpa Mutex](https://addhewarman.medium.com/lock-free-wait-free-concurrency-kencang-tanpa-mutex-ecdbe3267e93?source=rss------system_design-5)**
-> 🔹 **[RAEYS THINK PIECES — Intelligence Is Not a Leaderboard](https://medium.com/@weareraeys/raeys-think-pieces-intelligence-is-not-a-leaderboard-a04b2214cca3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Welcome to the Personal Agent Era](https://medium.com/@wart.river/welcome-to-the-personal-agent-era-e5a9d42fe1c9?source=rss------artificial_intelligence-5)**
-> 🔹 **[Bridging Entra ID and Google Cloud: A Practical Guide to M365 Connectors for Gemini Enterprise](https://medium.com/@nandyflexe5/bridging-entra-id-and-google-cloud-a-practical-guide-to-m365-connectors-for-gemini-enterprise-1b37d584fef0?source=rss------artificial_intelligence-5)**
+> 🔹 **[Retries without double charges: idempotency keys in FastAPI](https://medium.com/@drangular/retries-without-double-charges-idempotency-keys-in-fastapi-8a076f0a2cda?source=rss------backend_development-5)**
+> 🔹 **[Express vs NestJS: when the framework overhead pays for itself](https://medium.com/@drangular/express-vs-nestjs-when-the-framework-overhead-pays-for-itself-112f1a457fb6?source=rss------backend_development-5)**
+> 🔹 **[AI is cracking encryption faster than Quantum computers?](https://medium.com/@artificialstudioAI/ai-is-cracking-encryption-faster-than-quantum-computers-79a71eb9a005?source=rss------artificial_intelligence-5)**
+> 🔹 **[Canon never made a Mac driver for my printer. So I asked AI to make one work.](https://medium.com/@rrk.iitm/canon-never-made-a-mac-driver-for-my-printer-so-i-asked-ai-to-make-one-work-bbfa4c5284eb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Silent Night, Invisible Eyes: The Hidden Privacy Cost of Digital Christmas Cards](https://medium.com/@josephsides94/silent-night-invisible-eyes-the-hidden-privacy-cost-of-digital-christmas-cards-46df99ebde7e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Microsoft Student Ambassadors 2026: How to Join, Benefits, Azure Credits &amp; Swag](https://medium.com/@official.ambkeshwargupta/microsoft-student-ambassadors-2026-how-to-join-benefits-azure-credits-swag-efb0adfc3d43?source=rss------artificial_intelligence-5)**
+> 🔹 **[Agents Barely Shopped This Black Friday. The Protocols Aren’t the Bottleneck.](https://medium.com/@jangidajay271/agents-barely-shopped-this-black-friday-the-protocols-arent-the-bottleneck-ac4339feb273?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your MVP Lives on an AI App Builder. Two of Them Just Shut Down in Two Weeks.](https://medium.com/@ravi.bhojani_11989/your-mvp-lives-on-an-ai-app-builder-two-of-them-just-shut-down-in-two-weeks-fcf0797e8546?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
