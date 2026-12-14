@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[9 PostgreSQL Habits That Prevent Critical Production Data Bugs](https://medium.com/modern-web/9-postgresql-habits-that-prevent-critical-production-data-bugs-9e63597a6928?source=rss------backend_development-5)**
-> 🔹 **[AI Was Declared Dead Twice — The Winter AI Almost Died](https://medium.com/@siliconarchivehistory/ai-was-declared-dead-twice-the-winter-ai-almost-died-80793021b4ab?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Laziest Ways to Make Money With AI — Even Beginners Can Start](https://medium.com/rise-write/the-laziest-ways-to-make-money-with-ai-even-beginners-can-start-3bc545ccff06?source=rss------artificial_intelligence-5)**
-> 🔹 **[Mengapa Banyak Kreator Pemula Justru Rugi Waktu dan Biaya Saat Menggunakan AI?](https://medium.com/@firdaus.605165/mengapa-banyak-kreator-pemula-justru-rugi-waktu-dan-biaya-saat-menggunakan-ai-f1ed9ff48d31?source=rss------artificial_intelligence-5)**
-> 🔹 **[Claude priced my kids’ old stuff. Its first guess was CHF 400 too high.](https://medium.com/@bjoernzapadlo/claude-priced-my-kids-old-stuff-its-first-guess-was-chf-400-too-high-ef7db0785469?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Silence That Dwells in Us: Talking to an AI in Private, and the Fear of Ridicule](https://medium.com/agi-is-living-intelligence/the-silence-that-dwells-in-us-talking-to-an-ai-in-private-and-the-fear-of-ridicule-4c704c457b1b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Don’t Let AI Become the Alibi for Cybersecurity Failure](https://medium.com/@gregu33701_99428/dont-let-ai-become-the-alibi-for-cybersecurity-failure-9dbcfc416dc1?source=rss------artificial_intelligence-5)**
-> 🔹 **[African Youth Survey 2026: Young Africans Embrace AI but Remain Concerned About Jobs and Fake N...](https://medium.com/@toukeat/african-youth-survey-2026-young-africans-embrace-ai-but-remain-concerned-about-jobs-and-fake-news-7fec2e4a0645?source=rss------artificial_intelligence-5)**
+> 🔹 **[Designing for Decisions, Not Documents](https://medium.com/99p-labs/designing-for-decisions-not-documents-a1a77decf5c3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Simple vs. Multiple Linear Regression: When One Predictor Isn’t Enough](https://medium.com/@its.shoryabisht/simple-vs-multiple-linear-regression-when-one-predictor-isnt-enough-b4626e4b41a0?source=rss------artificial_intelligence-5)**
+> 🔹 **[Stop Manually Wiring Context to Every AI Agent: Meet Snowflake Cortex Sense](https://krkannan.medium.com/stop-manually-wiring-context-to-every-ai-agent-meet-snowflake-cortex-sense-1da417dab302?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Is an AI Agent? How AI Agents Work for Your Business](https://medium.com/@syntaxhive333/what-is-an-ai-agent-how-ai-agents-work-for-your-business-11ad083115e9?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Party Just Got Its First Bill](https://medium.com/@thecultureplateblog/the-ai-party-just-got-its-first-bill-d30df37dda38?source=rss------artificial_intelligence-5)**
+> 🔹 **[The CEO of AI Just Admitted It’s a Houseplant, and Suddenly I’m Terrified of My Fern](https://baharbk.medium.com/the-ceo-of-ai-just-admitted-its-a-houseplant-and-suddenly-i-m-terrified-of-my-fern-a9df91a5e014?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Job in 2030 Is Probably Not Listed on Job Boards Yet](https://medium.com/@JustinBrobbs/your-job-in-2030-is-probably-not-listed-on-job-boards-yet-c5ae1ba6d7ec?source=rss------artificial_intelligence-5)**
+> 🔹 **[Rendering on a Laptop: Your Real Options When Lumion and D5 Won&#39;t Run](https://medium.com/@daniel_56669/rendering-on-a-laptop-your-real-options-when-lumion-and-d5-wont-run-c7eaabcbbeb1?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
