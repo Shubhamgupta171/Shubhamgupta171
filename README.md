@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Designing for Decisions, Not Documents](https://medium.com/99p-labs/designing-for-decisions-not-documents-a1a77decf5c3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Simple vs. Multiple Linear Regression: When One Predictor Isn’t Enough](https://medium.com/@its.shoryabisht/simple-vs-multiple-linear-regression-when-one-predictor-isnt-enough-b4626e4b41a0?source=rss------artificial_intelligence-5)**
-> 🔹 **[Stop Manually Wiring Context to Every AI Agent: Meet Snowflake Cortex Sense](https://krkannan.medium.com/stop-manually-wiring-context-to-every-ai-agent-meet-snowflake-cortex-sense-1da417dab302?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Is an AI Agent? How AI Agents Work for Your Business](https://medium.com/@syntaxhive333/what-is-an-ai-agent-how-ai-agents-work-for-your-business-11ad083115e9?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Party Just Got Its First Bill](https://medium.com/@thecultureplateblog/the-ai-party-just-got-its-first-bill-d30df37dda38?source=rss------artificial_intelligence-5)**
-> 🔹 **[The CEO of AI Just Admitted It’s a Houseplant, and Suddenly I’m Terrified of My Fern](https://baharbk.medium.com/the-ceo-of-ai-just-admitted-its-a-houseplant-and-suddenly-i-m-terrified-of-my-fern-a9df91a5e014?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your Job in 2030 Is Probably Not Listed on Job Boards Yet](https://medium.com/@JustinBrobbs/your-job-in-2030-is-probably-not-listed-on-job-boards-yet-c5ae1ba6d7ec?source=rss------artificial_intelligence-5)**
-> 🔹 **[Rendering on a Laptop: Your Real Options When Lumion and D5 Won&#39;t Run](https://medium.com/@daniel_56669/rendering-on-a-laptop-your-real-options-when-lumion-and-d5-wont-run-c7eaabcbbeb1?source=rss------artificial_intelligence-5)**
+> 🔹 **[MinuteHire at GITEX GLOBAL 2026: Turning Weeks of Hiring into Minutes](https://medium.com/@gopi_42628/minutehire-at-gitex-global-2026-turning-weeks-of-hiring-into-minutes-52757a7d3b0a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Can One Person Run a Growing Website With AI?](https://medium.com/@dima_64740/can-one-person-run-a-growing-website-with-ai-3a19c047edf5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Santa Inc.: Going AI-First With Every Elf in Charge](https://gmetrail.medium.com/santa-inc-going-ai-first-with-every-elf-in-charge-e9c5084e9167?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Recommender Is Not Broken. Your Features Are.](https://medium.com/@andrelgcclaudino/your-recommender-is-not-broken-your-features-are-c8f5b3685f9f?source=rss------artificial_intelligence-5)**
+> 🔹 **[How AI and Smart Scans Are Transforming Wisdom Tooth Care](https://medium.com/@dr.gowdsdental/how-ai-and-smart-scans-are-transforming-wisdom-tooth-care-cf1f37144ce6?source=rss------artificial_intelligence-5)**
+> 🔹 **[Annual Ranking of China’s Top 10 Most Globally Competitive AIDC &lpar;Energy Storage&rpar; Companies &lpar;202...](https://medium.com/@24trendresearch/annual-ranking-of-chinas-top-10-most-globally-competitive-aidc-energy-storage-companies-2026-6dc4a56b5e71?source=rss------artificial_intelligence-5)**
+> 🔹 **[Web Siteniz Yenilenirken Yapay Zeka Görünürlüğünüzü Nasıl Korursunuz?](https://oasieasy.medium.com/web-siteniz-yenilenirken-yapay-zeka-g%C3%B6r%C3%BCn%C3%BCrl%C3%BC%C4%9F%C3%BCn%C3%BCz%C3%BC-nas%C4%B1l-korursunuz-9588c640b921?source=rss------artificial_intelligence-5)**
+> 🔹 **[Yapay Zekâ Ürünlerinizi Anlayabiliyor mu? E-Ticarette Görünürlüğün Veriyle İlişkisi](https://mediumturkiye.com/yapay-zek%C3%A2-%C3%BCr%C3%BCnlerinizi-anlayabiliyor-mu-e-ticarette-g%C3%B6r%C3%BCn%C3%BCrl%C3%BC%C4%9F%C3%BCn-veriyle-i%CC%87li%C5%9Fkisi-06bde9f76ee7?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
