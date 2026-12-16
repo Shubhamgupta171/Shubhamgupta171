@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[MinuteHire at GITEX GLOBAL 2026: Turning Weeks of Hiring into Minutes](https://medium.com/@gopi_42628/minutehire-at-gitex-global-2026-turning-weeks-of-hiring-into-minutes-52757a7d3b0a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Can One Person Run a Growing Website With AI?](https://medium.com/@dima_64740/can-one-person-run-a-growing-website-with-ai-3a19c047edf5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Santa Inc.: Going AI-First With Every Elf in Charge](https://gmetrail.medium.com/santa-inc-going-ai-first-with-every-elf-in-charge-e9c5084e9167?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your Recommender Is Not Broken. Your Features Are.](https://medium.com/@andrelgcclaudino/your-recommender-is-not-broken-your-features-are-c8f5b3685f9f?source=rss------artificial_intelligence-5)**
-> 🔹 **[How AI and Smart Scans Are Transforming Wisdom Tooth Care](https://medium.com/@dr.gowdsdental/how-ai-and-smart-scans-are-transforming-wisdom-tooth-care-cf1f37144ce6?source=rss------artificial_intelligence-5)**
-> 🔹 **[Annual Ranking of China’s Top 10 Most Globally Competitive AIDC &lpar;Energy Storage&rpar; Companies &lpar;202...](https://medium.com/@24trendresearch/annual-ranking-of-chinas-top-10-most-globally-competitive-aidc-energy-storage-companies-2026-6dc4a56b5e71?source=rss------artificial_intelligence-5)**
-> 🔹 **[Web Siteniz Yenilenirken Yapay Zeka Görünürlüğünüzü Nasıl Korursunuz?](https://oasieasy.medium.com/web-siteniz-yenilenirken-yapay-zeka-g%C3%B6r%C3%BCn%C3%BCrl%C3%BC%C4%9F%C3%BCn%C3%BCz%C3%BC-nas%C4%B1l-korursunuz-9588c640b921?source=rss------artificial_intelligence-5)**
-> 🔹 **[Yapay Zekâ Ürünlerinizi Anlayabiliyor mu? E-Ticarette Görünürlüğün Veriyle İlişkisi](https://mediumturkiye.com/yapay-zek%C3%A2-%C3%BCr%C3%BCnlerinizi-anlayabiliyor-mu-e-ticarette-g%C3%B6r%C3%BCn%C3%BCrl%C3%BC%C4%9F%C3%BCn-veriyle-i%CC%87li%C5%9Fkisi-06bde9f76ee7?source=rss------artificial_intelligence-5)**
+> 🔹 **[Right customer, right offer, right moment: AI in revenue teams](https://medium.com/@atul.madan67/right-customer-right-offer-right-moment-ai-in-revenue-teams-54622db5b9e2?source=rss------artificial_intelligence-5)**
+> 🔹 **[I got tired of repeating myself to every AI, so I gave them all one memory](https://medium.com/@ashmit.khu/i-got-tired-of-repeating-myself-to-every-ai-so-i-gave-them-all-one-memory-279e3ab752da?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Business Ranks on Google. But Does AI Recommend You?](https://medium.com/@asharma_47103/your-business-ranks-on-google-but-does-ai-recommend-you-1f3eeaa8b8f5?source=rss------artificial_intelligence-5)**
+> 🔹 **[What If AI Could Design the Next Evolution of Life on Earth?](https://medium.com/@maneaditya478/what-if-ai-could-design-the-next-evolution-of-life-on-earth-51f86e69bb34?source=rss------artificial_intelligence-5)**
+> 🔹 **[Samouk kontra AI](https://medium.com/@kkempin/samouk-kontra-ai-cc41cf4d0a62?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI’s $3 Trillion Problem: Is India Ready for the Races?](https://medium.com/@gauravgoswami/ais-3-trillion-problem-is-india-ready-for-the-races-1f5e4d90de7c?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Collect Customer Emails and Phone Numbers Without a Website](https://adnantechai.medium.com/how-to-collect-customer-emails-and-phone-numbers-without-a-website-44aa33c3eb26?source=rss------artificial_intelligence-5)**
+> 🔹 **[From Diffusion to Flow Matching](https://medium.com/@vermaranu18/from-diffusion-to-flow-matching-a29e0e44bdc5?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
