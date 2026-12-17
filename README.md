@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Your CompletableFuture Timed Out. Why Is the Thread Pool Still Full?](https://medium.com/@theturtlecode/your-completablefuture-timed-out-why-is-the-thread-pool-still-full-38ba88cc0b3d?source=rss------backend_development-5)**
-> 🔹 **[Ransomware asked my uncle for $400. We paid nothing and got his data back.](https://medium.com/@siddhantkhariwal2012/ransomware-asked-my-uncle-for-400-we-paid-nothing-and-got-his-data-back-15a1ebc56668?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why We Published All 8 NPS Detractors &amp; Real Beta Bug Logs Openly in Our Investor Data Room](https://medium.com/@auratillops/why-we-published-all-8-nps-detractors-real-beta-bug-logs-openly-in-our-investor-data-room-7512f051049a?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Cut LLM Costs Without Cutting Accuracy: Triage, Routing, Caching and Batching in Product...](https://medium.com/@advaitdharmadhikari7/how-to-cut-llm-costs-without-cutting-accuracy-triage-routing-caching-and-batching-in-production-eda3eaac3af1?source=rss------artificial_intelligence-5)**
-> 🔹 **[Claude Can Now Build Custom Widgets for Your iPhone and Android Phone](https://medium.com/@nolancaldwell/claude-can-now-build-custom-widgets-for-your-iphone-and-android-phone-e163d0b88461?source=rss------artificial_intelligence-5)**
-> 🔹 **[Hooks no Claude Code: a diferença entre pedir e impedir](https://allanaramont.medium.com/hooks-no-claude-code-a-diferen%C3%A7a-entre-pedir-e-impedir-64845de29ac2?source=rss------artificial_intelligence-5)**
-> 🔹 **[Ask Your Store Anything: Connecting Shop Sales Data to Claude Without a Developer](https://medium.com/@kamaljeetk596/ask-your-store-anything-connecting-shop-sales-data-to-claude-without-a-developer-dc88f43a2776?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Small-Model Capability Floor: What Breaks at 1.7B](https://medium.com/@ehsassethi/the-small-model-capability-floor-what-breaks-at-1-7b-376fefd52f5a?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Broke My Backend Interview Answer With a 6-Second Pause](https://medium.com/@emilyhustlenyc/i-broke-my-backend-interview-answer-with-a-6-second-pause-509743e450af?source=rss------backend_development-5)**
+> 🔹 **[Where the joy of coding went &lpar;it didn’t leave&rpar;](https://medium.com/@criss.sh/where-the-joy-of-coding-went-it-didnt-leave-fdde0648a71d?source=rss------artificial_intelligence-5)**
+> 🔹 **[I answered support phones for two years. Here’s what it taught me about AI and jobs.](https://medium.com/@criss.sh/i-answered-support-phones-for-two-years-heres-what-it-taught-me-about-ai-and-jobs-9ac76a5fde46?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Is a Workload Authorization Grant? AI Agent Identity Explained](https://medium.com/@siva.desetti27/what-is-a-workload-authorization-grant-ai-agent-identity-explained-6ed2e58ba5bd?source=rss------artificial_intelligence-5)**
+> 🔹 **[El día que una inteligencia artificial tuvo que detenerse](https://medium.com/@mi.gpt.y.yo/el-d%C3%ADa-que-una-inteligencia-artificial-tuvo-que-detenerse-f942a55fc12b?source=rss------artificial_intelligence-5)**
+> 🔹 **[1EdTech Has Apparently Eliminated Part of My Job](https://medium.com/chalkdust-silicon/1edtech-has-apparently-eliminated-part-of-my-job-1ee1d2dcdd41?source=rss------artificial_intelligence-5)**
+> 🔹 **[Make It Normal, and Lawful](https://medium.com/@xuanlinchen68/make-it-normal-and-lawful-75597510f8a0?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Caught Silent MCP Loops Returning HTTP 200. One Ledger Gate Stopped Them.](https://medium.com/codetodeploy/i-caught-silent-mcp-loops-returning-http-200-one-ledger-gate-stopped-them-40e79afc8ab9?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
