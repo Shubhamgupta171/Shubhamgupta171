@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Universe 25: Not with a Bang, But A Whimper](https://medium.com/@l_ondine/universe-25-not-with-a-bang-but-a-whimper-476fb6d2fa38?source=rss------artificial_intelligence-5)**
-> 🔹 **[Share of Voice in AI Answers Without Paid Trackers](https://medium.com/@aivisibilitypro/share-of-voice-in-ai-answers-without-paid-trackers-14a5fb43d543?source=rss------artificial_intelligence-5)**
-> 🔹 **[BRAIN CHIP IMPLANTS HAVE RECEIVED U.S. APPROVAL](https://medium.com/@notamotivationalspeaker12/brain-chip-implants-have-received-u-s-approval-b254742ec594?source=rss------artificial_intelligence-5)**
-> 🔹 **[Evolution, Not Revolution.](https://medium.com/@artsiomliaukovich/evolution-not-revolution-9ac09474ccd0?source=rss------artificial_intelligence-5)**
-> 🔹 **[I want Claude to prepare my morning, not add more tabs](https://medium.com/@kelvin.kwan3188/i-want-claude-to-prepare-my-morning-not-add-more-tabs-44abf3243f59?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Your Immune System Thinks Shrimp and Dust Mites Are the Same Thing](https://sciencespectrumu.com/why-your-immune-system-thinks-shrimp-and-dust-mites-are-the-same-thing-d3ca7ab5a684?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Temporal Leakage Problem Nobody Tests in RAG Systems](https://medium.com/@purav.ahya22/the-temporal-leakage-problem-nobody-tests-in-rag-systems-1d68fc6c3924?source=rss------artificial_intelligence-5)**
-> 🔹 **[OpenAI’s Skydive: The New Era of AI That Can Take Control of Your Computer](https://medium.com/@iram.ahmed1997/openais-skydive-the-new-era-of-ai-that-can-take-control-of-your-computer-30ea4ccbe37e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Before 2027 Begins: 12 AI Concepts You Need to Understand](https://nareshit.medium.com/before-2027-begins-12-ai-concepts-you-need-to-understand-b78b0f803d9e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Digital marketing course in Kerala: check these 5 things before you pay](https://medium.com/@iamknathr/digital-marketing-course-in-kerala-check-these-5-things-before-you-pay-8fad5be26baa?source=rss------artificial_intelligence-5)**
+> 🔹 **[Gemini Live 1 and Duplex 1: AI That Sees and Talks](https://medium.com/@c.sriram.619/gemini-live-1-and-duplex-1-ai-that-sees-and-talks-ff9f2f6842e5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Gemini Titanium: Google’s New Cyber Security AI](https://medium.com/@c.sriram.619/gemini-titanium-googles-new-cyber-security-ai-a483fe0b37a5?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Don’t Have a Senior At Office, But I Have AI](https://medium.com/quirky-rants/i-dont-have-a-senior-at-office-but-i-have-ai-b1ff2d1cff78?source=rss------artificial_intelligence-5)**
+> 🔹 **[ChatGPT Can Now Control Your Mac. I’m Locked Out Twice.](https://medium.com/miles-metrics/chatgpt-can-now-control-your-mac-im-locked-out-twice-c2db9a1a113e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Stop Working Harder. Start Working With AI](https://medium.com/@zarahhmehak929/stop-working-harder-start-working-with-ai-6385ff394605?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Future of Pharmacovigilance: How Data Science, Machine Learning and Artificial Intelligence...](https://medium.com/@dnyanug19/the-future-of-pharmacovigilance-how-data-science-machine-learning-and-artificial-intelligence-are-684dbe7c88c3?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
