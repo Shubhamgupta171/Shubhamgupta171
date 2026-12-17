@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Before 2027 Begins: 12 AI Concepts You Need to Understand](https://nareshit.medium.com/before-2027-begins-12-ai-concepts-you-need-to-understand-b78b0f803d9e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Digital marketing course in Kerala: check these 5 things before you pay](https://medium.com/@iamknathr/digital-marketing-course-in-kerala-check-these-5-things-before-you-pay-8fad5be26baa?source=rss------artificial_intelligence-5)**
-> 🔹 **[Gemini Live 1 and Duplex 1: AI That Sees and Talks](https://medium.com/@c.sriram.619/gemini-live-1-and-duplex-1-ai-that-sees-and-talks-ff9f2f6842e5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Gemini Titanium: Google’s New Cyber Security AI](https://medium.com/@c.sriram.619/gemini-titanium-googles-new-cyber-security-ai-a483fe0b37a5?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Don’t Have a Senior At Office, But I Have AI](https://medium.com/quirky-rants/i-dont-have-a-senior-at-office-but-i-have-ai-b1ff2d1cff78?source=rss------artificial_intelligence-5)**
-> 🔹 **[ChatGPT Can Now Control Your Mac. I’m Locked Out Twice.](https://medium.com/miles-metrics/chatgpt-can-now-control-your-mac-im-locked-out-twice-c2db9a1a113e?source=rss------artificial_intelligence-5)**
-> 🔹 **[Stop Working Harder. Start Working With AI](https://medium.com/@zarahhmehak929/stop-working-harder-start-working-with-ai-6385ff394605?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Future of Pharmacovigilance: How Data Science, Machine Learning and Artificial Intelligence...](https://medium.com/@dnyanug19/the-future-of-pharmacovigilance-how-data-science-machine-learning-and-artificial-intelligence-are-684dbe7c88c3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your CompletableFuture Timed Out. Why Is the Thread Pool Still Full?](https://medium.com/@theturtlecode/your-completablefuture-timed-out-why-is-the-thread-pool-still-full-38ba88cc0b3d?source=rss------backend_development-5)**
+> 🔹 **[Ransomware asked my uncle for $400. We paid nothing and got his data back.](https://medium.com/@siddhantkhariwal2012/ransomware-asked-my-uncle-for-400-we-paid-nothing-and-got-his-data-back-15a1ebc56668?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why We Published All 8 NPS Detractors &amp; Real Beta Bug Logs Openly in Our Investor Data Room](https://medium.com/@auratillops/why-we-published-all-8-nps-detractors-real-beta-bug-logs-openly-in-our-investor-data-room-7512f051049a?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Cut LLM Costs Without Cutting Accuracy: Triage, Routing, Caching and Batching in Product...](https://medium.com/@advaitdharmadhikari7/how-to-cut-llm-costs-without-cutting-accuracy-triage-routing-caching-and-batching-in-production-eda3eaac3af1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Claude Can Now Build Custom Widgets for Your iPhone and Android Phone](https://medium.com/@nolancaldwell/claude-can-now-build-custom-widgets-for-your-iphone-and-android-phone-e163d0b88461?source=rss------artificial_intelligence-5)**
+> 🔹 **[Hooks no Claude Code: a diferença entre pedir e impedir](https://allanaramont.medium.com/hooks-no-claude-code-a-diferen%C3%A7a-entre-pedir-e-impedir-64845de29ac2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Ask Your Store Anything: Connecting Shop Sales Data to Claude Without a Developer](https://medium.com/@kamaljeetk596/ask-your-store-anything-connecting-shop-sales-data-to-claude-without-a-developer-dc88f43a2776?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Small-Model Capability Floor: What Breaks at 1.7B](https://medium.com/@ehsassethi/the-small-model-capability-floor-what-breaks-at-1-7b-376fefd52f5a?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
