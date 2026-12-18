@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Redis Cache-Aside on a Bank: What the Cache Gets Wrong After a Transfer](https://medium.com/@kayikayikevin7/redis-cache-aside-on-a-bank-what-the-cache-gets-wrong-after-a-transfer-ccb35c9936f7?source=rss------backend_development-5)**
-> 🔹 **[AI Is Changing Jobs, Not Just Replacing Them: The Skills Workers Need in 2027](https://medium.com/@alexmorganusa73/ai-is-changing-jobs-not-just-replacing-them-the-skills-workers-need-in-2027-fdfaf5ccfa4b?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Two-Year Career Math Most Mid-Level Managers Forget to Run](https://medium.com/@tanishakumariast/the-two-year-career-math-most-mid-level-managers-forget-to-run-2e7b4792d4c9?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Agent Memory: Building OpenZync, a Self-Hostable Memory Layer](https://medium.com/@prasadnikita611/ai-agent-memory-building-openzync-a-self-hostable-memory-layer-9f218f25697f?source=rss------artificial_intelligence-5)**
-> 🔹 **[Want to Build Your Own Business AI? Here’s Who Can Help You Make It Happen](https://medium.com/@albiorixtech/want-to-build-your-own-business-ai-heres-who-can-help-you-make-it-happen-0c6ddd7f3f60?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Become a Data Scientist in the Age of Generative AI](https://medium.com/@archanamangali/how-to-become-a-data-scientist-in-the-age-of-generative-ai-c58e16c090c5?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI in Digital Marketing: Six Brands That Gave the Algorithm a Desk &lpar;and Didn’t Regret It&rpar;](https://medium.com/@SERPKolkata/ai-in-digital-marketing-six-brands-that-gave-the-algorithm-a-desk-and-didnt-regret-it-79290a311a40?source=rss------artificial_intelligence-5)**
-> 🔹 **[The $35,000 Bill Your AI Subscription Won’t Warn You About](https://medium.com/@mevil_bhojani/the-35-000-bill-your-ai-subscription-wont-warn-you-about-ea5911415617?source=rss------artificial_intelligence-5)**
+> 🔹 **[Rust vs Rattle: What Changes When the Compiler Asks for Proof](https://medium.com/@nolink/rust-vs-rattle-what-changes-when-the-compiler-asks-for-proof-2cb22ce01072?source=rss------artificial_intelligence-5)**
+> 🔹 **[Who Should We Book to Design Our Group’s AI Workshop?](https://medium.com/@tech_82941/who-should-we-book-to-design-our-groups-ai-workshop-e09e608daaca?source=rss------artificial_intelligence-5)**
+> 🔹 **[Rethinking Vulnerability Management](https://silvano-silva.medium.com/stop-patching-the-way-you-have-been-to-improve-vulnerability-management-a5b38cec46ce?source=rss------artificial_intelligence-5)**
+> 🔹 **[One ChatGPT Dot, Every Computer You Own &lpar;Nov 2026&rpar;: OpenAI’s Multi-Computer Dots — What It Cost...](https://medium.com/@techverdict/one-chatgpt-dot-every-computer-you-own-nov-2026-openais-multi-computer-dots-what-it-costs-de0cfd687173?source=rss------artificial_intelligence-5)**
+> 🔹 **[Gemini Helium Is Built for Subagents. I Tested It on Real Side-Project Work.](https://medium.com/@desertcode/gemini-helium-is-built-for-subagents-i-tested-it-on-real-side-project-work-160f72585666?source=rss------artificial_intelligence-5)**
+> 🔹 **[Host + Specialists: A Hub-and-Spoke Pattern for Autonomous Agents on AWS Bedrock](https://medium.com/@shabanakhanum/host-specialists-a-hub-and-spoke-pattern-for-autonomous-agents-on-aws-bedrock-e0d063de4a72?source=rss------artificial_intelligence-5)**
+> 🔹 **[Freefall got 30,000 stars in under four days. I read its issues before its features](https://medium.com/@jondon/freefall-got-30-000-stars-in-under-four-days-i-read-its-issues-before-its-features-2533410cf72e?source=rss------artificial_intelligence-5)**
+> 🔹 **[OpenAI’s Skydive runs your Mac by voice. Here is what I checked before wanting it](https://medium.com/@jondon/openais-skydive-runs-your-mac-by-voice-here-is-what-i-checked-before-wanting-it-f21a60d10959?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
