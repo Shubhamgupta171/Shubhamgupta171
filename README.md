@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Workers Say AI Could Do 44% of Their Tasks Alone. Their Pay Hasn’t Noticed](https://medium.com/@shahzadshani91/workers-say-ai-could-do-44-of-their-tasks-alone-their-pay-hasnt-noticed-8bcf77811dfc?source=rss------artificial_intelligence-5)**
-> 🔹 **[What your team is already pasting into a chatbot](https://medium.com/@actaa_ai/what-your-team-is-already-pasting-into-a-chatbot-d9c023e274b7?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Book Is Ready. But I Am Not Done.](https://medium.com/writer-journal/the-book-is-ready-but-i-am-not-done-f4bad7e052b8?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your AI Gateway Has 22 New Security Holes. Dependabot Still Shows Green.](https://medium.com/@ravi.bhojani_11989/your-ai-gateway-has-22-new-security-holes-dependabot-still-shows-green-b94ee5e2cad5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Agent Skills Explained: Teach Your AI Coding Assistant How Your Team Works](https://medium.com/@pvivek4/agent-skills-explained-teach-your-ai-coding-assistant-how-your-team-works-0b810e7af4bf?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Non-Coding Students Have a Real Edge in EY Techathon 7.0 &lpar;“AI for a Billion Voices”&rpar;](https://medium.com/@creativeyouth26/why-non-coding-students-have-a-real-edge-in-ey-techathon-7-0-ai-for-a-billion-voices-8e7fd2062018?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Subagents Explained: Your Chat Is Doing Too Many Jobs](https://medium.com/@pvivek4/ai-subagents-explained-your-chat-is-doing-too-many-jobs-2de471c7ac30?source=rss------artificial_intelligence-5)**
-> 🔹 **[Higgsfield vs HeyGen &lpar;2026&rpar;: Which AI Video Tool Is Better for Beginners?](https://medium.com/@ayariamen6000/higgsfield-vs-heygen-2026-which-ai-video-tool-is-better-for-beginners-1398fbb1bf9b?source=rss------artificial_intelligence-5)**
+> 🔹 **[One Offhand Joke Cost 847 Saved Conversations: When Context-Blind Moderation Strikes](https://medium.com/@jiarex/one-offhand-joke-cost-847-saved-conversations-when-context-blind-moderation-strikes-a9226e84d032?source=rss------artificial_intelligence-5)**
+> 🔹 **[Building a Universal Software Factory: A Verifier-First Agentic Coding Harness](https://medium.com/@prakash4946/building-a-universal-software-factory-a-verifier-first-agentic-coding-harness-f88ddfcff704?source=rss------artificial_intelligence-5)**
+> 🔹 **[4 Changes your Compose file Needs Before it Runs in Production](https://medium.com/modern-web/4-changes-your-compose-file-needs-before-it-runs-in-production-5207f9ab1d57?source=rss------backend_development-5)**
+> 🔹 **[ChatGPT Hit a Snag](https://medium.com/skillstuff/chatgpt-hit-a-snag-4b9d4ea83c47?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Saved Me 20 Hours a Week. My Company Immediately Took All 20 Back](https://medium.com/engineering-playbook/ai-saved-me-20-hours-a-week-my-company-immediately-took-all-20-back-6fdaedb622a3?source=rss------artificial_intelligence-5)**
+> 🔹 **[There Are Thousands of Unemployed Engineers. We Still Can’t Hire a Staff Engineer](https://levelup.gitconnected.com/there-are-thousands-of-unemployed-engineers-we-still-cant-hire-a-staff-engineer-51ce58e7eef3?source=rss------artificial_intelligence-5)**
+> 🔹 **[OpenSeal Architecture: Runtime, Records, Approvals and Extension Points](https://medium.com/@mac_90846/openseal-architecture-runtime-records-approvals-and-extension-points-f3b6ed6c4929?source=rss------artificial_intelligence-5)**
+> 🔹 **[Check This Shit Out.](https://medium.com/@danclearygeologist/check-this-shit-out-9a90f6859b5b?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
