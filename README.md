@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Rust vs Rattle: What Changes When the Compiler Asks for Proof](https://medium.com/@nolink/rust-vs-rattle-what-changes-when-the-compiler-asks-for-proof-2cb22ce01072?source=rss------artificial_intelligence-5)**
-> 🔹 **[Who Should We Book to Design Our Group’s AI Workshop?](https://medium.com/@tech_82941/who-should-we-book-to-design-our-groups-ai-workshop-e09e608daaca?source=rss------artificial_intelligence-5)**
-> 🔹 **[Rethinking Vulnerability Management](https://silvano-silva.medium.com/stop-patching-the-way-you-have-been-to-improve-vulnerability-management-a5b38cec46ce?source=rss------artificial_intelligence-5)**
-> 🔹 **[One ChatGPT Dot, Every Computer You Own &lpar;Nov 2026&rpar;: OpenAI’s Multi-Computer Dots — What It Cost...](https://medium.com/@techverdict/one-chatgpt-dot-every-computer-you-own-nov-2026-openais-multi-computer-dots-what-it-costs-de0cfd687173?source=rss------artificial_intelligence-5)**
-> 🔹 **[Gemini Helium Is Built for Subagents. I Tested It on Real Side-Project Work.](https://medium.com/@desertcode/gemini-helium-is-built-for-subagents-i-tested-it-on-real-side-project-work-160f72585666?source=rss------artificial_intelligence-5)**
-> 🔹 **[Host + Specialists: A Hub-and-Spoke Pattern for Autonomous Agents on AWS Bedrock](https://medium.com/@shabanakhanum/host-specialists-a-hub-and-spoke-pattern-for-autonomous-agents-on-aws-bedrock-e0d063de4a72?source=rss------artificial_intelligence-5)**
-> 🔹 **[Freefall got 30,000 stars in under four days. I read its issues before its features](https://medium.com/@jondon/freefall-got-30-000-stars-in-under-four-days-i-read-its-issues-before-its-features-2533410cf72e?source=rss------artificial_intelligence-5)**
-> 🔹 **[OpenAI’s Skydive runs your Mac by voice. Here is what I checked before wanting it](https://medium.com/@jondon/openais-skydive-runs-your-mac-by-voice-here-is-what-i-checked-before-wanting-it-f21a60d10959?source=rss------artificial_intelligence-5)**
+> 🔹 **[RagLeap Releases: Core v0.14.1](https://medium.com/@ragleap/ragleap-releases-core-v0-14-1-4dae27f848dc?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Skills Every Student Needs, Even If You Don’t Want an AI Career](https://medium.com/@bloomtuskstechnologies/ai-skills-every-student-needs-even-if-you-dont-want-an-ai-career-af8022c761d2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Is AIF-C01 hard? An Honest Guide to the AWS AI Practitioner Exam](https://medium.com/@digitechgenai/is-aif-c01-hard-an-honest-guide-to-the-aws-ai-practitioner-exam-11f400ad4873?source=rss------artificial_intelligence-5)**
+> 🔹 **[Gemini vs. Meta Muse: Two AI Assistants, Two Different Visions of the Future](https://medium.com/@PrashantThinks/gemini-vs-meta-muse-two-ai-assistants-two-different-visions-of-the-future-210124cfcf40?source=rss------artificial_intelligence-5)**
+> 🔹 **[Replace $840/Year in Subscriptions With 7 One-Time Apps &lpar;~$333 Total&rpar;](https://medium.com/@nnnkit/replace-840-year-in-subscriptions-with-7-one-time-apps-333-total-21858e5ed8fc?source=rss------artificial_intelligence-5)**
+> 🔹 **[The four Claude Code workflows I’d set up before hiring another helper](https://medium.com/@kelvin.kwan3188/the-four-claude-code-workflows-id-set-up-before-hiring-another-helper-8a7376266f6a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Machine Learning Bootcamp vs Online Degree: Which One Should You Pick](https://medium.com/@harsharora7022/machine-learning-bootcamp-vs-online-degree-which-one-should-you-pick-46203c6a418f?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why we still want poker night with friends in the age of AI](https://medium.com/@nofoldsgiven/why-we-still-want-poker-night-with-friends-in-the-age-of-ai-1a621f9db906?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
