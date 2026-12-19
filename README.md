@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[RagLeap Releases: Core v0.14.1](https://medium.com/@ragleap/ragleap-releases-core-v0-14-1-4dae27f848dc?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Skills Every Student Needs, Even If You Don’t Want an AI Career](https://medium.com/@bloomtuskstechnologies/ai-skills-every-student-needs-even-if-you-dont-want-an-ai-career-af8022c761d2?source=rss------artificial_intelligence-5)**
-> 🔹 **[Is AIF-C01 hard? An Honest Guide to the AWS AI Practitioner Exam](https://medium.com/@digitechgenai/is-aif-c01-hard-an-honest-guide-to-the-aws-ai-practitioner-exam-11f400ad4873?source=rss------artificial_intelligence-5)**
-> 🔹 **[Gemini vs. Meta Muse: Two AI Assistants, Two Different Visions of the Future](https://medium.com/@PrashantThinks/gemini-vs-meta-muse-two-ai-assistants-two-different-visions-of-the-future-210124cfcf40?source=rss------artificial_intelligence-5)**
-> 🔹 **[Replace $840/Year in Subscriptions With 7 One-Time Apps &lpar;~$333 Total&rpar;](https://medium.com/@nnnkit/replace-840-year-in-subscriptions-with-7-one-time-apps-333-total-21858e5ed8fc?source=rss------artificial_intelligence-5)**
-> 🔹 **[The four Claude Code workflows I’d set up before hiring another helper](https://medium.com/@kelvin.kwan3188/the-four-claude-code-workflows-id-set-up-before-hiring-another-helper-8a7376266f6a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Machine Learning Bootcamp vs Online Degree: Which One Should You Pick](https://medium.com/@harsharora7022/machine-learning-bootcamp-vs-online-degree-which-one-should-you-pick-46203c6a418f?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why we still want poker night with friends in the age of AI](https://medium.com/@nofoldsgiven/why-we-still-want-poker-night-with-friends-in-the-age-of-ai-1a621f9db906?source=rss------artificial_intelligence-5)**
+> 🔹 **[Workers Say AI Could Do 44% of Their Tasks Alone. Their Pay Hasn’t Noticed](https://medium.com/@shahzadshani91/workers-say-ai-could-do-44-of-their-tasks-alone-their-pay-hasnt-noticed-8bcf77811dfc?source=rss------artificial_intelligence-5)**
+> 🔹 **[What your team is already pasting into a chatbot](https://medium.com/@actaa_ai/what-your-team-is-already-pasting-into-a-chatbot-d9c023e274b7?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Book Is Ready. But I Am Not Done.](https://medium.com/writer-journal/the-book-is-ready-but-i-am-not-done-f4bad7e052b8?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI Gateway Has 22 New Security Holes. Dependabot Still Shows Green.](https://medium.com/@ravi.bhojani_11989/your-ai-gateway-has-22-new-security-holes-dependabot-still-shows-green-b94ee5e2cad5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Agent Skills Explained: Teach Your AI Coding Assistant How Your Team Works](https://medium.com/@pvivek4/agent-skills-explained-teach-your-ai-coding-assistant-how-your-team-works-0b810e7af4bf?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Non-Coding Students Have a Real Edge in EY Techathon 7.0 &lpar;“AI for a Billion Voices”&rpar;](https://medium.com/@creativeyouth26/why-non-coding-students-have-a-real-edge-in-ey-techathon-7-0-ai-for-a-billion-voices-8e7fd2062018?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Subagents Explained: Your Chat Is Doing Too Many Jobs](https://medium.com/@pvivek4/ai-subagents-explained-your-chat-is-doing-too-many-jobs-2de471c7ac30?source=rss------artificial_intelligence-5)**
+> 🔹 **[Higgsfield vs HeyGen &lpar;2026&rpar;: Which AI Video Tool Is Better for Beginners?](https://medium.com/@ayariamen6000/higgsfield-vs-heygen-2026-which-ai-video-tool-is-better-for-beginners-1398fbb1bf9b?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
