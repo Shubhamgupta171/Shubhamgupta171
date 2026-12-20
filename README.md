@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[One Offhand Joke Cost 847 Saved Conversations: When Context-Blind Moderation Strikes](https://medium.com/@jiarex/one-offhand-joke-cost-847-saved-conversations-when-context-blind-moderation-strikes-a9226e84d032?source=rss------artificial_intelligence-5)**
-> 🔹 **[Building a Universal Software Factory: A Verifier-First Agentic Coding Harness](https://medium.com/@prakash4946/building-a-universal-software-factory-a-verifier-first-agentic-coding-harness-f88ddfcff704?source=rss------artificial_intelligence-5)**
-> 🔹 **[4 Changes your Compose file Needs Before it Runs in Production](https://medium.com/modern-web/4-changes-your-compose-file-needs-before-it-runs-in-production-5207f9ab1d57?source=rss------backend_development-5)**
-> 🔹 **[ChatGPT Hit a Snag](https://medium.com/skillstuff/chatgpt-hit-a-snag-4b9d4ea83c47?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Saved Me 20 Hours a Week. My Company Immediately Took All 20 Back](https://medium.com/engineering-playbook/ai-saved-me-20-hours-a-week-my-company-immediately-took-all-20-back-6fdaedb622a3?source=rss------artificial_intelligence-5)**
-> 🔹 **[There Are Thousands of Unemployed Engineers. We Still Can’t Hire a Staff Engineer](https://levelup.gitconnected.com/there-are-thousands-of-unemployed-engineers-we-still-cant-hire-a-staff-engineer-51ce58e7eef3?source=rss------artificial_intelligence-5)**
-> 🔹 **[OpenSeal Architecture: Runtime, Records, Approvals and Extension Points](https://medium.com/@mac_90846/openseal-architecture-runtime-records-approvals-and-extension-points-f3b6ed6c4929?source=rss------artificial_intelligence-5)**
-> 🔹 **[Check This Shit Out.](https://medium.com/@danclearygeologist/check-this-shit-out-9a90f6859b5b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Anthropic’s Rattle Proves Your Code Is Correct. Here’s the Part You Can Use in JavaScript Today](https://medium.com/@navadiyaha/anthropics-rattle-proves-your-code-is-correct-here-s-the-part-you-can-use-in-javascript-today-221c0d4c2040?source=rss------artificial_intelligence-5)**
+> 🔹 **[Anthropic’s Rattle: A Language That Tries to Prove AI-Written Code Is Correct &lpar;Mostly&rpar;](https://medium.com/@singhabhishek07067/anthropics-rattle-a-language-that-tries-to-prove-ai-written-code-is-correct-mostly-37ef66d2da06?source=rss------artificial_intelligence-5)**
+> 🔹 **[When Does a Constraint Create Zero?](https://medium.com/@ncrpjtys/when-does-a-constraint-create-zero-be654bb1dd82?source=rss------artificial_intelligence-5)**
+> 🔹 **[Human, AI, and Companionship](https://lintangaysh.medium.com/human-ai-and-companionship-a76eb85b5ae7?source=rss------artificial_intelligence-5)**
+> 🔹 **[A rat can even answer your math questions.](https://medium.com/@rukhshandaali1/a-rat-can-even-answer-your-math-questions-fdc588f8e544?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Next Arms Race Will Be Fought With Algorithms](https://medium.com/@v.langston.journalist/the-next-arms-race-will-be-fought-with-algorithms-e510c67873cf?source=rss------artificial_intelligence-5)**
+> 🔹 **[Every Pooled Connection Remembers the Last Request](https://medium.com/@jaberadam2001/every-pooled-connection-remembers-the-last-request-5b68d10d4d7e?source=rss------backend_development-5)**
+> 🔹 **[When Infrastructure Becomes a Legacy: A Personal Journey Behind POWERGRID’s Manesar Data Centre](https://medium.com/@ranade.gaurav/when-infrastructure-becomes-a-legacy-a-personal-journey-behind-powergrids-manesar-data-centre-7ea97221b87d?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
