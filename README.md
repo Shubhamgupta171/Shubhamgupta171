@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Anthropic’s Rattle Proves Your Code Is Correct. Here’s the Part You Can Use in JavaScript Today](https://medium.com/@navadiyaha/anthropics-rattle-proves-your-code-is-correct-here-s-the-part-you-can-use-in-javascript-today-221c0d4c2040?source=rss------artificial_intelligence-5)**
-> 🔹 **[Anthropic’s Rattle: A Language That Tries to Prove AI-Written Code Is Correct &lpar;Mostly&rpar;](https://medium.com/@singhabhishek07067/anthropics-rattle-a-language-that-tries-to-prove-ai-written-code-is-correct-mostly-37ef66d2da06?source=rss------artificial_intelligence-5)**
-> 🔹 **[When Does a Constraint Create Zero?](https://medium.com/@ncrpjtys/when-does-a-constraint-create-zero-be654bb1dd82?source=rss------artificial_intelligence-5)**
-> 🔹 **[Human, AI, and Companionship](https://lintangaysh.medium.com/human-ai-and-companionship-a76eb85b5ae7?source=rss------artificial_intelligence-5)**
-> 🔹 **[A rat can even answer your math questions.](https://medium.com/@rukhshandaali1/a-rat-can-even-answer-your-math-questions-fdc588f8e544?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Next Arms Race Will Be Fought With Algorithms](https://medium.com/@v.langston.journalist/the-next-arms-race-will-be-fought-with-algorithms-e510c67873cf?source=rss------artificial_intelligence-5)**
-> 🔹 **[Every Pooled Connection Remembers the Last Request](https://medium.com/@jaberadam2001/every-pooled-connection-remembers-the-last-request-5b68d10d4d7e?source=rss------backend_development-5)**
-> 🔹 **[When Infrastructure Becomes a Legacy: A Personal Journey Behind POWERGRID’s Manesar Data Centre](https://medium.com/@ranade.gaurav/when-infrastructure-becomes-a-legacy-a-personal-journey-behind-powergrids-manesar-data-centre-7ea97221b87d?source=rss------artificial_intelligence-5)**
+> 🔹 **[[All Implemented Projects : Important Bookmark] AI Engineering, Inference, Optimization and Eva...](https://medium.com/coders-mojo/all-implemented-projects-important-bookmark-ai-engineering-inference-optimization-and-evals-77014c7cb943?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Answer NIS2 and AI Act Procurement Questionnaires Fast as a Small B2B Team](https://medium.com/@info_69739/how-to-answer-nis2-and-ai-act-procurement-questionnaires-fast-as-a-small-b2b-team-61f5749b2f9f?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI and Shared Leadership — How Far Can Leading Together Extend?](https://medium.com/@yumogami.est2k4/ai-and-shared-leadership-how-far-can-leading-together-extend-552e9bd1bad3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Did Publishing AI Safety Research Teach AI Models to Fake Alignment?](https://medium.com/@aatmanaj/did-publishing-ai-safety-research-teach-ai-models-to-fake-alignment-3749b46c76ac?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI-Generated Art Is Changing Digital Design. Here’s What Designers Should Actually Do About It](https://medium.com/towards-explainable-ai/ai-generated-art-is-changing-digital-design-heres-what-designers-should-actually-do-about-it-dd9d90be9ca0?source=rss------artificial_intelligence-5)**
+> 🔹 **[6 AI Workflows That Actually Save 5+ Hours a Week in 2027 &lpar;Without Generic ChatGPT Prompts&rpar;](https://medium.com/@dailyflowtools/6-ai-workflows-that-actually-save-5-hours-a-week-in-2027-without-generic-chatgpt-prompts-065e70ca26d8?source=rss------artificial_intelligence-5)**
+> 🔹 **[ROTA: From a Personal Need to an AI-Integrated Solution](https://medium.com/@sezgierkilic/rota-from-a-personal-need-to-an-ai-integrated-solution-15e3d0ec0556?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Upscale Video to 4K for Free Without Installing Software](https://medium.com/@beatsprom/how-to-upscale-video-to-4k-for-free-without-installing-software-3fbddf285fbd?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
