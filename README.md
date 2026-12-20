@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[[All Implemented Projects : Important Bookmark] AI Engineering, Inference, Optimization and Eva...](https://medium.com/coders-mojo/all-implemented-projects-important-bookmark-ai-engineering-inference-optimization-and-evals-77014c7cb943?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Answer NIS2 and AI Act Procurement Questionnaires Fast as a Small B2B Team](https://medium.com/@info_69739/how-to-answer-nis2-and-ai-act-procurement-questionnaires-fast-as-a-small-b2b-team-61f5749b2f9f?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI and Shared Leadership — How Far Can Leading Together Extend?](https://medium.com/@yumogami.est2k4/ai-and-shared-leadership-how-far-can-leading-together-extend-552e9bd1bad3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Did Publishing AI Safety Research Teach AI Models to Fake Alignment?](https://medium.com/@aatmanaj/did-publishing-ai-safety-research-teach-ai-models-to-fake-alignment-3749b46c76ac?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI-Generated Art Is Changing Digital Design. Here’s What Designers Should Actually Do About It](https://medium.com/towards-explainable-ai/ai-generated-art-is-changing-digital-design-heres-what-designers-should-actually-do-about-it-dd9d90be9ca0?source=rss------artificial_intelligence-5)**
-> 🔹 **[6 AI Workflows That Actually Save 5+ Hours a Week in 2027 &lpar;Without Generic ChatGPT Prompts&rpar;](https://medium.com/@dailyflowtools/6-ai-workflows-that-actually-save-5-hours-a-week-in-2027-without-generic-chatgpt-prompts-065e70ca26d8?source=rss------artificial_intelligence-5)**
-> 🔹 **[ROTA: From a Personal Need to an AI-Integrated Solution](https://medium.com/@sezgierkilic/rota-from-a-personal-need-to-an-ai-integrated-solution-15e3d0ec0556?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Upscale Video to 4K for Free Without Installing Software](https://medium.com/@beatsprom/how-to-upscale-video-to-4k-for-free-without-installing-software-3fbddf285fbd?source=rss------artificial_intelligence-5)**
+> 🔹 **[&quot;Your p99 Doubled After the Deploy.&quot; The Debugging Round Senior Engineers Keep Failing](https://medium.com/engineering-playbook/p99-latency-debugging-interview-senior-staff-fa955aa7bdda?source=rss------backend_development-5)**
+> 🔹 **[4 Docker Compose Networking Mistakes You Should Avoid](https://medium.com/modern-web/4-docker-compose-networking-mistakes-you-should-avoid-8249937aab13?source=rss------backend_development-5)**
+> 🔹 **[When a Platform Bug Cancels Your Subscription Overnight](https://medium.com/@jiarex/when-a-platform-bug-cancels-your-subscription-overnight-58604f84b835?source=rss------artificial_intelligence-5)**
+> 🔹 **[NVIDIA Senior and Principal Interview: The Inference Design Question That Separates Levels](https://medium.com/engineering-playbook/nvidia-senior-principal-software-engineer-interview-399fa56905a9?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Monitor US CPSC Product Safety Recalls Automatically in Python &lpar;Free API + n8n&rpar;](https://medium.com/@umairqadeer64/how-to-monitor-us-cpsc-product-safety-recalls-automatically-in-python-free-api-n8n-123c09d62b59?source=rss------artificial_intelligence-5)**
+> 🔹 **[GenAI Interview Question: What Is RAG, and Why Is It Useful?](https://medium.com/@zaydislam25/genai-interview-question-what-is-rag-and-why-is-it-useful-a268a0ccabd7?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Stagehands Own Both Sides](https://medium.com/@signaloftheeye/the-stagehands-own-both-sides-de1a33daa58c?source=rss------artificial_intelligence-5)**
+> 🔹 **[GenAI Interview Question: What Is the Difference Between Top-K and Top-P Sampling?](https://medium.com/@zaydislam25/genai-interview-question-what-is-the-difference-between-top-k-and-top-p-sampling-25bbd7aaa453?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
