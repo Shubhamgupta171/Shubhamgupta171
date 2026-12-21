@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[&quot;Your p99 Doubled After the Deploy.&quot; The Debugging Round Senior Engineers Keep Failing](https://medium.com/engineering-playbook/p99-latency-debugging-interview-senior-staff-fa955aa7bdda?source=rss------backend_development-5)**
-> 🔹 **[4 Docker Compose Networking Mistakes You Should Avoid](https://medium.com/modern-web/4-docker-compose-networking-mistakes-you-should-avoid-8249937aab13?source=rss------backend_development-5)**
-> 🔹 **[When a Platform Bug Cancels Your Subscription Overnight](https://medium.com/@jiarex/when-a-platform-bug-cancels-your-subscription-overnight-58604f84b835?source=rss------artificial_intelligence-5)**
-> 🔹 **[NVIDIA Senior and Principal Interview: The Inference Design Question That Separates Levels](https://medium.com/engineering-playbook/nvidia-senior-principal-software-engineer-interview-399fa56905a9?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Monitor US CPSC Product Safety Recalls Automatically in Python &lpar;Free API + n8n&rpar;](https://medium.com/@umairqadeer64/how-to-monitor-us-cpsc-product-safety-recalls-automatically-in-python-free-api-n8n-123c09d62b59?source=rss------artificial_intelligence-5)**
-> 🔹 **[GenAI Interview Question: What Is RAG, and Why Is It Useful?](https://medium.com/@zaydislam25/genai-interview-question-what-is-rag-and-why-is-it-useful-a268a0ccabd7?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Stagehands Own Both Sides](https://medium.com/@signaloftheeye/the-stagehands-own-both-sides-de1a33daa58c?source=rss------artificial_intelligence-5)**
-> 🔹 **[GenAI Interview Question: What Is the Difference Between Top-K and Top-P Sampling?](https://medium.com/@zaydislam25/genai-interview-question-what-is-the-difference-between-top-k-and-top-p-sampling-25bbd7aaa453?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Your Website Chatbot Gives Wrong Answers &lpar;and How to Fix It&rpar;](https://medium.com/@chatlivos/why-your-website-chatbot-gives-wrong-answers-and-how-to-fix-it-fd0d2408666f?source=rss------artificial_intelligence-5)**
+> 🔹 **[250+ AI SaaS Tools Compared: Price, Free-Plan Limits, and Korean Support](https://medium.com/@ai-saasradar/250-ai-saas-tools-compared-price-free-plan-limits-and-korean-support-5ad26ae83766?source=rss------artificial_intelligence-5)**
+> 🔹 **[When Technology Meets Lifestyle: The Evolution of the Smart Ring](https://medium.com/@saurabhsinghania531/when-technology-meets-lifestyle-the-evolution-of-the-smart-ring-4ff20378c771?source=rss------artificial_intelligence-5)**
+> 🔹 **[German Court Rejects a Data Complaint Filed by an AI Assistant](https://medium.com/@mark.steier99/german-court-rejects-a-data-complaint-filed-by-an-ai-assistant-6b7cda71b4cd?source=rss------artificial_intelligence-5)**
+> 🔹 **[ChatGPT Skydive Is 26x Faster at Clicking. Whole Tasks Got About 5x.](https://levelup.gitconnected.com/chatgpt-skydive-is-26x-faster-at-clicking-whole-tasks-got-about-5x-e6e8f3bdf3bc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Private LLM Deployment: Running Open-Source Models in Your VPC or On-Premise](https://medium.com/@support_57749/private-llm-deployment-running-open-source-models-in-your-vpc-or-on-premise-95d49f7f0c80?source=rss------artificial_intelligence-5)**
+> 🔹 **[When AI Agents Plan their own Weddings and have a ‘Daughter&#39;](https://medium.com/@savneetsingh_1/when-ai-agents-plan-their-own-weddings-and-have-a-daughter-63ef838ff64e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Don’t Learn AI-DLC Without Understanding These AI Fundamentals](https://medium.com/@noemi.muniz.gutierrez/dont-learn-ai-dlc-without-understanding-these-ai-fundamentals-953bc354df51?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
