@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[How to Make Money With AI Video: From Mini Dramas to Upwork Clients](https://medium.com/shadows-in-the-library/how-to-make-money-with-ai-video-from-mini-dramas-to-upwork-clients-4163264d0b7f?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Tool Review #43 — scGPT In-Depth Review: Features, Pros &amp; Cons, and Practical Use Cases](https://medium.com/@piona_log/ai-tool-review-43-scgpt-in-depth-review-features-pros-cons-and-practical-use-cases-3e554a53addd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Et tu, Memory?](https://medium.com/@nexhowledumampo/et-tu-memory-7383e8a1c525?source=rss------artificial_intelligence-5)**
-> 🔹 **[Is Nvidia Fading and Anthropic Rising? The Numbers Behind AI Leadership in 2027](https://medium.com/@seungwoni570/is-nvidia-fading-and-anthropic-rising-the-numbers-behind-ai-leadership-in-2027-77b4788c746d?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Changed 17 Lines for a Two-Line Bug. One Sentence Cut the Bloat 40%](https://medium.com/@lghaske/the-ai-changed-17-lines-for-a-two-line-bug-one-sentence-cut-the-bloat-40-139410918365?source=rss------artificial_intelligence-5)**
-> 🔹 **[10 Spring Security Concepts Every Java Developer Should Know](https://medium.com/@yornsopheaktra/10-spring-security-concepts-every-java-developer-should-know-21e280c5bb2c?source=rss------backend_development-5)**
-> 🔹 **[10 Underrated Developer Tools That Can Save You Hours of Work](https://medium.com/@sunil17bbmp/10-underrated-developer-tools-that-can-save-you-hours-of-work-d742698937a3?source=rss------artificial_intelligence-5)**
-> 🔹 **[The “Quick One” Email: 5 Replies for Clients Who Want Free Extra Work](https://medium.com/@thepracticalyeti/the-quick-one-email-5-replies-for-clients-who-want-free-extra-work-5c6e6e1bc471?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Fastest Endpoint Might Be Your Biggest Scalability Problem](https://medium.com/@hi.abr1473/your-fastest-endpoint-might-be-your-biggest-scalability-problem-9320be3a76b8?source=rss------system_design-5)**
+> 🔹 **[Your Fastest Endpoint Might Be Your Biggest Scalability Problem](https://medium.com/@hi.abr1473/your-fastest-endpoint-might-be-your-biggest-scalability-problem-9320be3a76b8?source=rss------backend_development-5)**
+> 🔹 **[5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)**
+> 🔹 **[A Monkey Took a Selfie. Then Came Years of Arguing Over Who Owns It.](https://medium.com/@mirlawadvisor/a-monkey-took-a-selfie-then-came-years-of-arguing-over-who-owns-it-c9bc38108bf7?source=rss------artificial_intelligence-5)**
+> 🔹 **[Meet DreamyOtter: One AI Video Platform for Every Creative Idea](https://medium.com/@DreamyOtter/meet-dreamyotter-one-ai-video-platform-for-every-creative-idea-c684e028c1b0?source=rss------artificial_intelligence-5)**
+> 🔹 **[GPT-6.3 Astra vs Gemini 4 Argon: One Rewinds on Its Own. One Samples Every Second.](https://medium.com/kd-agentic/gpt-6-3-astra-vs-gemini-4-argon-one-rewinds-on-its-own-one-samples-every-second-2b628a988019?source=rss------artificial_intelligence-5)**
+> 🔹 **[Communication Part 5: Gen Z emoji communication represents a shift from predominantly verbal…](https://medium.com/@celestine10/communication-part-5-gen-z-emoji-communication-represents-a-shift-from-predominantly-verbal-1573c193be48?source=rss------artificial_intelligence-5)**
+> 🔹 **[Choosing a Free AI Meeting Notetaker for Work: A No-Surprises Checklist](https://medium.com/@contact.smartcreatorhub/choosing-a-free-ai-meeting-notetaker-for-work-a-no-surprises-checklist-69280ca5b43d?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
