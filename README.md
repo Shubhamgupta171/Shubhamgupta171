@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Your Fastest Endpoint Might Be Your Biggest Scalability Problem](https://medium.com/@hi.abr1473/your-fastest-endpoint-might-be-your-biggest-scalability-problem-9320be3a76b8?source=rss------system_design-5)**
-> 🔹 **[Your Fastest Endpoint Might Be Your Biggest Scalability Problem](https://medium.com/@hi.abr1473/your-fastest-endpoint-might-be-your-biggest-scalability-problem-9320be3a76b8?source=rss------backend_development-5)**
-> 🔹 **[5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)**
-> 🔹 **[A Monkey Took a Selfie. Then Came Years of Arguing Over Who Owns It.](https://medium.com/@mirlawadvisor/a-monkey-took-a-selfie-then-came-years-of-arguing-over-who-owns-it-c9bc38108bf7?source=rss------artificial_intelligence-5)**
-> 🔹 **[Meet DreamyOtter: One AI Video Platform for Every Creative Idea](https://medium.com/@DreamyOtter/meet-dreamyotter-one-ai-video-platform-for-every-creative-idea-c684e028c1b0?source=rss------artificial_intelligence-5)**
-> 🔹 **[GPT-6.3 Astra vs Gemini 4 Argon: One Rewinds on Its Own. One Samples Every Second.](https://medium.com/kd-agentic/gpt-6-3-astra-vs-gemini-4-argon-one-rewinds-on-its-own-one-samples-every-second-2b628a988019?source=rss------artificial_intelligence-5)**
-> 🔹 **[Communication Part 5: Gen Z emoji communication represents a shift from predominantly verbal…](https://medium.com/@celestine10/communication-part-5-gen-z-emoji-communication-represents-a-shift-from-predominantly-verbal-1573c193be48?source=rss------artificial_intelligence-5)**
-> 🔹 **[Choosing a Free AI Meeting Notetaker for Work: A No-Surprises Checklist](https://medium.com/@contact.smartcreatorhub/choosing-a-free-ai-meeting-notetaker-for-work-a-no-surprises-checklist-69280ca5b43d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Mengenal Peran Kecerdasan Buatan dalam Perkembangan Teknologi Modern](https://medium.com/@wawasan_digitalid/mengenal-peran-kecerdasan-buatan-dalam-perkembangan-teknologi-modern-26ce8314c061?source=rss------artificial_intelligence-5)**
+> 🔹 **[15 facts about ASML that sound like science fiction &lpar;but are true&rpar;](https://n-biedrzycki.medium.com/15-facts-about-asml-that-sound-like-science-fiction-but-are-true-613861f37945?source=rss------artificial_intelligence-5)**
+> 🔹 **[A Free, Private Coding Assistant in VS Code: Continue + Ollama &lpar;2026&rpar;](https://alt.ctrlmag.com/a-free-private-coding-assistant-in-vs-code-continue-ollama-2026-d6056a8c2a25?source=rss------artificial_intelligence-5)**
+> 🔹 **[Free Offline Text-to-Speech With Piper: Turn Any Text Into Natural Audio &lpar;2026&rpar;](https://alt.ctrlmag.com/free-offline-text-to-speech-with-piper-turn-any-text-into-natural-audio-2026-a31250df20c0?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your company was sold. What does AI tell people now?](https://medium.com/@sairam_39576/your-company-was-sold-what-does-ai-tell-people-now-f40bba947ca6?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI Says Traffic Is Up. Mine Went From 62 to 80 a Week. Then I Split the Number](https://medium.com/@nichishacho/your-ai-says-traffic-is-up-mine-went-from-62-to-80-a-week-then-i-split-the-number-fc0fa8c86325?source=rss------artificial_intelligence-5)**
+> 🔹 **[Congress Passes Bipartisan AI Chip Crackdown to Block China From Advanced US Chips](https://medium.com/@usnewstop/congress-passes-bipartisan-ai-chip-crackdown-to-block-china-from-advanced-us-chips-fd85750e9234?source=rss------artificial_intelligence-5)**
+> 🔹 **[How an autonomous racing drone works: gates, geometry and a 13.7-second lap](https://medium.com/@samsundar989/how-an-autonomous-racing-drone-works-gates-geometry-and-a-13-7-second-lap-dab1f29c1611?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
