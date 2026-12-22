@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[From Search Rankings to AI Citations: Auditing Your Site with geo-seo-codex](https://levelup.gitconnected.com/from-search-rankings-to-ai-citations-auditing-your-site-with-geo-seo-codex-60a2c696d092?source=rss----5517fd7b58a6---4)**
-> 🔹 **[Screenshot This: My AI Predictions for 2027 &lpar;I’ll Grade Them Next December&rpar;](https://medium.com/@getimg_ai/screenshot-this-my-ai-predictions-for-2027-ill-grade-them-next-december-0fa8cc0026d2?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Built InvoiceFlow The Hard Part Was Knowing When Not to Post.](https://medium.com/@sansika.kodi_86236/i-built-invoiceflow-the-hard-part-was-knowing-when-not-to-post-a97bf3b41075?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Built ForgePilot, a Coding Assistant That Refuses to Run Dangerous Commands](https://medium.com/@aryanmouli.ch/i-built-forgepilot-a-coding-assistant-that-refuses-to-run-dangerous-commands-37a98543bd41?source=rss------artificial_intelligence-5)**
-> 🔹 **[Google Search AI Blocked: EFF’s Just the Links Technical Breakdown](https://medium.com/@claudecraftai/google-search-ai-blocked-effs-just-the-links-technical-breakdown-d2ee56adebcf?source=rss------artificial_intelligence-5)**
-> 🔹 **[Audio Toolbox: What’s Still Worth Learning in Apple’s Oldest Audio Framework](https://levelup.gitconnected.com/audio-toolbox-whats-still-worth-learning-in-apple-s-oldest-audio-framework-ba22060c14c1?source=rss----5517fd7b58a6---4)**
-> 🔹 **[Forget DeepSeek OCR: Unlimited-SVG 10x Better](https://levelup.gitconnected.com/forget-deepseek-ocr-unlimited-svg-10x-better-ab8e2691f67e?source=rss----5517fd7b58a6---4)**
-> 🔹 **[Every Client Crash Was a Database Write](https://levelup.gitconnected.com/every-client-crash-was-a-database-write-f396055b5ac0?source=rss----5517fd7b58a6---4)**
+> 🔹 **[How to Make Money With AI Video: From Mini Dramas to Upwork Clients](https://medium.com/shadows-in-the-library/how-to-make-money-with-ai-video-from-mini-dramas-to-upwork-clients-4163264d0b7f?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Tool Review #43 — scGPT In-Depth Review: Features, Pros &amp; Cons, and Practical Use Cases](https://medium.com/@piona_log/ai-tool-review-43-scgpt-in-depth-review-features-pros-cons-and-practical-use-cases-3e554a53addd?source=rss------artificial_intelligence-5)**
+> 🔹 **[Et tu, Memory?](https://medium.com/@nexhowledumampo/et-tu-memory-7383e8a1c525?source=rss------artificial_intelligence-5)**
+> 🔹 **[Is Nvidia Fading and Anthropic Rising? The Numbers Behind AI Leadership in 2027](https://medium.com/@seungwoni570/is-nvidia-fading-and-anthropic-rising-the-numbers-behind-ai-leadership-in-2027-77b4788c746d?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Changed 17 Lines for a Two-Line Bug. One Sentence Cut the Bloat 40%](https://medium.com/@lghaske/the-ai-changed-17-lines-for-a-two-line-bug-one-sentence-cut-the-bloat-40-139410918365?source=rss------artificial_intelligence-5)**
+> 🔹 **[10 Spring Security Concepts Every Java Developer Should Know](https://medium.com/@yornsopheaktra/10-spring-security-concepts-every-java-developer-should-know-21e280c5bb2c?source=rss------backend_development-5)**
+> 🔹 **[10 Underrated Developer Tools That Can Save You Hours of Work](https://medium.com/@sunil17bbmp/10-underrated-developer-tools-that-can-save-you-hours-of-work-d742698937a3?source=rss------artificial_intelligence-5)**
+> 🔹 **[The “Quick One” Email: 5 Replies for Clients Who Want Free Extra Work](https://medium.com/@thepracticalyeti/the-quick-one-email-5-replies-for-clients-who-want-free-extra-work-5c6e6e1bc471?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
