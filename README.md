@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[How Artificial Intelligence Will Transform Businesses in Qatar by 2030](https://medium.com/@fahizacreate/how-artificial-intelligence-will-transform-businesses-in-qatar-by-2030-a16389f17cf8?source=rss------artificial_intelligence-5)**
-> 🔹 **[How Much Does It Cost to Hire AI Developers in 2027?](https://medium.com/@kundansinghamma/how-much-does-it-cost-to-hire-ai-developers-in-2027-d4866cefd80e?source=rss------artificial_intelligence-5)**
-> 🔹 **[CLAUDE OPUS 5.6 VS SONNET 5.6](https://ai.plainenglish.io/claude-opus-5-6-vs-sonnet-5-6-1dd34b5c0788?source=rss------artificial_intelligence-5)**
-> 🔹 **[How AI Agents Are Quietly Changing Everyday Work](https://medium.com/@bsym888/how-ai-agents-are-quietly-changing-everyday-work-dbd57fe90b3d?source=rss------artificial_intelligence-5)**
-> 🔹 **[The 15-Minute Creator System I Would Build First](https://medium.com/@ajirichest/the-15-minute-creator-system-i-would-build-first-3f580b76afbd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Databases After AI: The Old One Just Kept Getting New Jobs](https://medium.com/@karanssoni2002/databases-after-ai-the-old-one-just-kept-getting-new-jobs-0e140317da0b?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Build a Complete Freelance Business Using ChatGPT, Canva and Automation Tools](https://medium.com/@BunnyBhutta/how-to-build-a-complete-freelance-business-using-chatgpt-canva-and-automation-tools-22bf8180f826?source=rss------artificial_intelligence-5)**
-> 🔹 **[Day 5/30 AI Dashboard](https://utilizor.medium.com/day-5-30-ai-dashboard-fa1b7e3ac6d4?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why AI Memory Still Breaks Between Sessions — and How QGO Built Native 1.58-Bit](https://medium.com/@qgolabs/why-ai-memory-still-breaks-between-sessions-and-how-qgo-built-native-1-58-bit-f4562903831c?source=rss------artificial_intelligence-5)**
+> 🔹 **[Can You Dictate an Entire Business Email With Claude Quick Write?](https://medium.com/@aitoolssimplifiedhq/can-you-dictate-an-entire-business-email-with-claude-quick-write-d6e805d5ba74?source=rss------artificial_intelligence-5)**
+> 🔹 **[Muse, Instinct and Dot can’t talk to each other? I made it happen in one evening](https://erezcarmel.medium.com/muse-instinct-and-dot-cant-talk-to-each-other-i-made-it-happen-in-one-evening-f9b748477f03?source=rss------artificial_intelligence-5)**
+> 🔹 **[The 3-Page Rule for Entering 2027 With a Calmer Brain](https://medium.com/@risiodesk/the-3-page-rule-for-entering-2027-with-a-calmer-brain-0fb1e6100c1f?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Turn Any Job Posting Into a Tailored Resume in 10 Minutes With AI](https://medium.com/@semiclone82/how-to-turn-any-job-posting-into-a-tailored-resume-in-10-minutes-with-ai-39bbf42e8960?source=rss------artificial_intelligence-5)**
+> 🔹 **[Did Jesus Ever Claim to Be God? A Conversation Between a Human and an AI](https://medium.com/@Zarafsha/did-jesus-ever-claim-to-be-god-a-conversation-between-a-human-and-an-ai-0b3063dd08c4?source=rss------artificial_intelligence-5)**
+> 🔹 **[At What Point Do We Stop Thinking for Ourselves?](https://medium.com/@lucidthreshold/at-what-point-do-we-stop-thinking-for-ourselves-8f7f3ec282a3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Dynamic Perception and Identity Preservation](https://medium.com/@MxBv/dynamic-perception-and-identity-preservation-c5b2c2aa52a4?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
