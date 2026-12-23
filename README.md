@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Mengenal Peran Kecerdasan Buatan dalam Perkembangan Teknologi Modern](https://medium.com/@wawasan_digitalid/mengenal-peran-kecerdasan-buatan-dalam-perkembangan-teknologi-modern-26ce8314c061?source=rss------artificial_intelligence-5)**
-> 🔹 **[15 facts about ASML that sound like science fiction &lpar;but are true&rpar;](https://n-biedrzycki.medium.com/15-facts-about-asml-that-sound-like-science-fiction-but-are-true-613861f37945?source=rss------artificial_intelligence-5)**
-> 🔹 **[A Free, Private Coding Assistant in VS Code: Continue + Ollama &lpar;2026&rpar;](https://alt.ctrlmag.com/a-free-private-coding-assistant-in-vs-code-continue-ollama-2026-d6056a8c2a25?source=rss------artificial_intelligence-5)**
-> 🔹 **[Free Offline Text-to-Speech With Piper: Turn Any Text Into Natural Audio &lpar;2026&rpar;](https://alt.ctrlmag.com/free-offline-text-to-speech-with-piper-turn-any-text-into-natural-audio-2026-a31250df20c0?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your company was sold. What does AI tell people now?](https://medium.com/@sairam_39576/your-company-was-sold-what-does-ai-tell-people-now-f40bba947ca6?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your AI Says Traffic Is Up. Mine Went From 62 to 80 a Week. Then I Split the Number](https://medium.com/@nichishacho/your-ai-says-traffic-is-up-mine-went-from-62-to-80-a-week-then-i-split-the-number-fc0fa8c86325?source=rss------artificial_intelligence-5)**
-> 🔹 **[Congress Passes Bipartisan AI Chip Crackdown to Block China From Advanced US Chips](https://medium.com/@usnewstop/congress-passes-bipartisan-ai-chip-crackdown-to-block-china-from-advanced-us-chips-fd85750e9234?source=rss------artificial_intelligence-5)**
-> 🔹 **[How an autonomous racing drone works: gates, geometry and a 13.7-second lap](https://medium.com/@samsundar989/how-an-autonomous-racing-drone-works-gates-geometry-and-a-13-7-second-lap-dab1f29c1611?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Automation Statistics 2026: ROI, Adoption, and Real Cost Savings](https://medium.com/@vrchauhan_58556/ai-automation-statistics-2026-roi-adoption-and-real-cost-savings-aafa4963e3b1?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Customer Said “We Have Clean Data.” Here’s What We Found.](https://medium.com/@sasmita016/the-customer-said-we-have-clean-data-heres-what-we-found-6e30265cbc43?source=rss------artificial_intelligence-5)**
+> 🔹 **[a high school senior’s thoughts on artificial intelligence](https://medium.com/@pluto89/a-high-school-seniors-thoughts-on-artificial-intelligence-cc188258ada2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Gen AI + Agentic AI Course in Electronic City, Bangalore — Christmas Mega Offer 2026](https://medium.com/@gokulemexo/gen-ai-agentic-ai-course-in-electronic-city-bangalore-christmas-mega-offer-2026-51b7b8a276a9?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Is Changing the Future of Work: What Everyone Needs to Know](https://medium.com/@hmosharrof129/ai-is-changing-the-future-of-work-what-everyone-needs-to-know-3ebd7be511f6?source=rss------artificial_intelligence-5)**
+> 🔹 **[Teaching Machines to Remember: The Journey from RNNs to LSTMs, GRUs, and Attention](https://medium.com/@pranova2508/teaching-machines-to-remember-the-journey-from-rnns-to-lstms-grus-and-attention-86699e3d485a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Who Gets to Know](https://medium.com/@ritwik.raj.saxena/who-gets-to-know-4376ddc66a7f?source=rss------artificial_intelligence-5)**
+> 🔹 **[In 2027, Your Customers Will Ask AI Who to Buy From. Will It Say Your Name?](https://medium.com/segun-ecom-studio/in-2027-your-customers-will-ask-ai-who-to-buy-from-will-it-say-your-name-ceb65d1198fa?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
