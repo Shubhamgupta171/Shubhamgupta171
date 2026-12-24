@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Why AI Memory Still Breaks Between Sessions — and How QGO Built Native 1.58-Bit](https://medium.com/@qgolabs/why-ai-memory-still-breaks-between-sessions-and-how-qgo-built-native-1-58-bit-f4562903831c?source=rss------artificial_intelligence-5)**
-> 🔹 **[Can You Dictate an Entire Business Email With Claude Quick Write?](https://medium.com/@aitoolssimplifiedhq/can-you-dictate-an-entire-business-email-with-claude-quick-write-d6e805d5ba74?source=rss------artificial_intelligence-5)**
-> 🔹 **[Muse, Instinct and Dot can’t talk to each other? I made it happen in one evening](https://erezcarmel.medium.com/muse-instinct-and-dot-cant-talk-to-each-other-i-made-it-happen-in-one-evening-f9b748477f03?source=rss------artificial_intelligence-5)**
-> 🔹 **[The 3-Page Rule for Entering 2027 With a Calmer Brain](https://medium.com/@risiodesk/the-3-page-rule-for-entering-2027-with-a-calmer-brain-0fb1e6100c1f?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Turn Any Job Posting Into a Tailored Resume in 10 Minutes With AI](https://medium.com/@semiclone82/how-to-turn-any-job-posting-into-a-tailored-resume-in-10-minutes-with-ai-39bbf42e8960?source=rss------artificial_intelligence-5)**
-> 🔹 **[Did Jesus Ever Claim to Be God? A Conversation Between a Human and an AI](https://medium.com/@Zarafsha/did-jesus-ever-claim-to-be-god-a-conversation-between-a-human-and-an-ai-0b3063dd08c4?source=rss------artificial_intelligence-5)**
-> 🔹 **[At What Point Do We Stop Thinking for Ourselves?](https://medium.com/@lucidthreshold/at-what-point-do-we-stop-thinking-for-ourselves-8f7f3ec282a3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Dynamic Perception and Identity Preservation](https://medium.com/@MxBv/dynamic-perception-and-identity-preservation-c5b2c2aa52a4?source=rss------artificial_intelligence-5)**
+> 🔹 **[Nvidia Dory2.0: Compute Becomes a Per-Request Decision](https://alt.ctrlmag.com/nvidia-dory2-0-compute-becomes-a-per-request-decision-1702ea51b1b8?source=rss------artificial_intelligence-5)**
+> 🔹 **[Understanding the Complete Databricks Data and AI Architecture](https://medium.com/@btgroup107/understanding-the-complete-databricks-data-and-ai-architecture-4b86c440a693?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Seeing One Complete Affiliate Path Beats Reading Ten More Strategy Guides](https://medium.com/@clintherman/why-seeing-one-complete-affiliate-path-beats-reading-ten-more-strategy-guides-d6114ef7e49f?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Hidden Tax Slowing Your Engineering Team Down Is Often Missing Design Infrastructure](https://whareezdesign.medium.com/the-hidden-tax-slowing-your-engineering-team-down-is-often-missing-design-infrastructure-6f6a54453818?source=rss------system_design-5)**
+> 🔹 **[Khaleeji Arabic Voice AI: Why Dialect Makes or Breaks It](https://mail2chatif.medium.com/khaleeji-arabic-voice-ai-why-dialect-makes-or-breaks-it-7b3d4d248c01?source=rss------artificial_intelligence-5)**
+> 🔹 **[Zero data retention in an AI gateway: why a promise is not proof](https://systemdesignacademy.medium.com/zero-data-retention-in-an-ai-gateway-why-a-promise-is-not-proof-55fd6f4dd11d?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Lead Generation for B2B: What to Automate First](https://medium.com/@manjeet_83654/ai-lead-generation-for-b2b-what-to-automate-first-07a5ddd12a37?source=rss------artificial_intelligence-5)**
+> 🔹 **[35 Billion Parameters, 3 Billion at a Time: Mixture-of-Experts Explained](https://medium.com/the-academic/35-billion-parameters-3-billion-at-a-time-mixture-of-experts-explained-43162c0ae4ab?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
