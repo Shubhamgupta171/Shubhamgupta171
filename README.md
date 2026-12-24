@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[The first hiring exam for Brazil’s data protection agency covers AI agent security](https://medium.com/@caiocv18/the-first-hiring-exam-for-brazils-data-protection-agency-covers-ai-agent-security-016bcaaee52d?source=rss------artificial_intelligence-5)**
-> 🔹 **[The “Human + AI” Format: How to Build Transparent Analysis and Share Your Voice in the Age of…](https://medium.com/@mchernomaz_92617/the-human-ai-format-how-to-build-transparent-analysis-and-share-your-voice-in-the-age-of-74aa74dc1084?source=rss------artificial_intelligence-5)**
-> 🔹 **[What would your AI score if it did nothing?](https://medium.com/@ashutosh_veriprajna/ai-evaluation-metrics-refusals-llm-judge-8b63bd6e00c8?source=rss------artificial_intelligence-5)**
-> 🔹 **[Independent AI testing comes down to who made each choice, and when](https://medium.com/@ashutosh_veriprajna/independent-ai-audit-test-choices-timing-b1be1289c25c?source=rss------artificial_intelligence-5)**
-> 🔹 **[When AI Finds Vulnerabilities Faster Than Humans Can Fix Them: Inside Anthropic’s OSS Scanner](https://medium.com/@akilatamilselvan28/when-ai-finds-vulnerabilities-faster-than-humans-can-fix-them-inside-anthropics-oss-scanner-3d7ca7ffb6c1?source=rss------artificial_intelligence-5)**
-> 🔹 **[Before an AI pilot goes live, find the values your team didn’t choose](https://medium.com/@ashutosh_veriprajna/ai-pilot-to-production-limits-a39e5dec4c63?source=rss------artificial_intelligence-5)**
-> 🔹 **[Can Artificial Intelligence Become a Helpful Tool for Learning German?](https://medium.com/@patruschewa1434/can-artificial-intelligence-become-a-helpful-tool-for-learning-german-5e4029a426b4?source=rss------artificial_intelligence-5)**
-> 🔹 **[Six 2026 Long Reads Worth Four Hours of Holiday Listening](https://outloudai.medium.com/six-2026-long-reads-worth-four-hours-of-holiday-listening-ff05abddddcb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Top 30 RAG Pipeline Engineering and Enterprise AI Architecture Interview Questions and Answers...](https://skphd.medium.com/top-30-rag-pipeline-engineering-and-enterprise-ai-architecture-interview-questions-and-answers-for-310c0b25f5fe?source=rss------artificial_intelligence-5)**
+> 🔹 **[Anyone Can Build an App Now. Who Will Keep It Running?](https://logansivanasen.medium.com/anyone-can-build-an-app-now-who-will-keep-it-running-13af20872e86?source=rss------artificial_intelligence-5)**
+> 🔹 **[Has Humanity Already Made Its Last Invention?](https://medium.com/skillstuff/has-humanity-already-made-its-last-invention-fd9d7de9ae5b?source=rss------artificial_intelligence-5)**
+> 🔹 **[XM Gold Spread: How Much You Pay on Each Account and When It Widens](https://medium.com/@goldxclub1/xm-gold-spread-how-much-you-pay-on-each-account-and-when-it-widens-38cf74d784d1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Switching Long Claude Code Sessions at 300K Tokens: A Handover Note, an Address Book, and a Too...](https://medium.com/@nichishacho/switching-long-claude-code-sessions-at-300k-tokens-a-handover-note-an-address-book-and-a-tool-4035a563e742?source=rss------artificial_intelligence-5)**
+> 🔹 **[Ray-Ban Meta: guía completa desde cero](https://medium.com/@optikailab/ray-ban-meta-gu%C3%ADa-completa-desde-cero-785c63380e1f?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Application Was Healthy. Your Business Was Running on Yesterday’s Data.](https://medium.com/@theturtlecode/your-application-was-healthy-your-business-was-running-on-yesterdays-data-d11b5b1f1c0d?source=rss------system_design-5)**
+> 🔹 **[Checkers Chase Tools. Chess Builds a Brand.](https://medium.com/@bkeown2386/checkers-chase-tools-chess-builds-a-brand-f1984a44523e?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
