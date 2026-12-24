@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Nvidia Dory2.0: Compute Becomes a Per-Request Decision](https://alt.ctrlmag.com/nvidia-dory2-0-compute-becomes-a-per-request-decision-1702ea51b1b8?source=rss------artificial_intelligence-5)**
-> 🔹 **[Understanding the Complete Databricks Data and AI Architecture](https://medium.com/@btgroup107/understanding-the-complete-databricks-data-and-ai-architecture-4b86c440a693?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Seeing One Complete Affiliate Path Beats Reading Ten More Strategy Guides](https://medium.com/@clintherman/why-seeing-one-complete-affiliate-path-beats-reading-ten-more-strategy-guides-d6114ef7e49f?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Hidden Tax Slowing Your Engineering Team Down Is Often Missing Design Infrastructure](https://whareezdesign.medium.com/the-hidden-tax-slowing-your-engineering-team-down-is-often-missing-design-infrastructure-6f6a54453818?source=rss------system_design-5)**
-> 🔹 **[Khaleeji Arabic Voice AI: Why Dialect Makes or Breaks It](https://mail2chatif.medium.com/khaleeji-arabic-voice-ai-why-dialect-makes-or-breaks-it-7b3d4d248c01?source=rss------artificial_intelligence-5)**
-> 🔹 **[Zero data retention in an AI gateway: why a promise is not proof](https://systemdesignacademy.medium.com/zero-data-retention-in-an-ai-gateway-why-a-promise-is-not-proof-55fd6f4dd11d?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Lead Generation for B2B: What to Automate First](https://medium.com/@manjeet_83654/ai-lead-generation-for-b2b-what-to-automate-first-07a5ddd12a37?source=rss------artificial_intelligence-5)**
-> 🔹 **[35 Billion Parameters, 3 Billion at a Time: Mixture-of-Experts Explained](https://medium.com/the-academic/35-billion-parameters-3-billion-at-a-time-mixture-of-experts-explained-43162c0ae4ab?source=rss------artificial_intelligence-5)**
+> 🔹 **[The first hiring exam for Brazil’s data protection agency covers AI agent security](https://medium.com/@caiocv18/the-first-hiring-exam-for-brazils-data-protection-agency-covers-ai-agent-security-016bcaaee52d?source=rss------artificial_intelligence-5)**
+> 🔹 **[The “Human + AI” Format: How to Build Transparent Analysis and Share Your Voice in the Age of…](https://medium.com/@mchernomaz_92617/the-human-ai-format-how-to-build-transparent-analysis-and-share-your-voice-in-the-age-of-74aa74dc1084?source=rss------artificial_intelligence-5)**
+> 🔹 **[What would your AI score if it did nothing?](https://medium.com/@ashutosh_veriprajna/ai-evaluation-metrics-refusals-llm-judge-8b63bd6e00c8?source=rss------artificial_intelligence-5)**
+> 🔹 **[Independent AI testing comes down to who made each choice, and when](https://medium.com/@ashutosh_veriprajna/independent-ai-audit-test-choices-timing-b1be1289c25c?source=rss------artificial_intelligence-5)**
+> 🔹 **[When AI Finds Vulnerabilities Faster Than Humans Can Fix Them: Inside Anthropic’s OSS Scanner](https://medium.com/@akilatamilselvan28/when-ai-finds-vulnerabilities-faster-than-humans-can-fix-them-inside-anthropics-oss-scanner-3d7ca7ffb6c1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Before an AI pilot goes live, find the values your team didn’t choose](https://medium.com/@ashutosh_veriprajna/ai-pilot-to-production-limits-a39e5dec4c63?source=rss------artificial_intelligence-5)**
+> 🔹 **[Can Artificial Intelligence Become a Helpful Tool for Learning German?](https://medium.com/@patruschewa1434/can-artificial-intelligence-become-a-helpful-tool-for-learning-german-5e4029a426b4?source=rss------artificial_intelligence-5)**
+> 🔹 **[Six 2026 Long Reads Worth Four Hours of Holiday Listening](https://outloudai.medium.com/six-2026-long-reads-worth-four-hours-of-holiday-listening-ff05abddddcb?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
