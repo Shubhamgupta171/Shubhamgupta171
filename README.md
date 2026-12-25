@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Top 30 RAG Pipeline Engineering and Enterprise AI Architecture Interview Questions and Answers...](https://skphd.medium.com/top-30-rag-pipeline-engineering-and-enterprise-ai-architecture-interview-questions-and-answers-for-310c0b25f5fe?source=rss------artificial_intelligence-5)**
-> 🔹 **[Anyone Can Build an App Now. Who Will Keep It Running?](https://logansivanasen.medium.com/anyone-can-build-an-app-now-who-will-keep-it-running-13af20872e86?source=rss------artificial_intelligence-5)**
-> 🔹 **[Has Humanity Already Made Its Last Invention?](https://medium.com/skillstuff/has-humanity-already-made-its-last-invention-fd9d7de9ae5b?source=rss------artificial_intelligence-5)**
-> 🔹 **[XM Gold Spread: How Much You Pay on Each Account and When It Widens](https://medium.com/@goldxclub1/xm-gold-spread-how-much-you-pay-on-each-account-and-when-it-widens-38cf74d784d1?source=rss------artificial_intelligence-5)**
-> 🔹 **[Switching Long Claude Code Sessions at 300K Tokens: A Handover Note, an Address Book, and a Too...](https://medium.com/@nichishacho/switching-long-claude-code-sessions-at-300k-tokens-a-handover-note-an-address-book-and-a-tool-4035a563e742?source=rss------artificial_intelligence-5)**
-> 🔹 **[Ray-Ban Meta: guía completa desde cero](https://medium.com/@optikailab/ray-ban-meta-gu%C3%ADa-completa-desde-cero-785c63380e1f?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your Application Was Healthy. Your Business Was Running on Yesterday’s Data.](https://medium.com/@theturtlecode/your-application-was-healthy-your-business-was-running-on-yesterdays-data-d11b5b1f1c0d?source=rss------system_design-5)**
-> 🔹 **[Checkers Chase Tools. Chess Builds a Brand.](https://medium.com/@bkeown2386/checkers-chase-tools-chess-builds-a-brand-f1984a44523e?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Do Companies Want AI Agents in Every Job Now?](https://medium.com/@tamed921112/why-do-companies-want-ai-agents-in-every-job-now-bf756c2ae577?source=rss------artificial_intelligence-5)**
+> 🔹 **[THE GREAT RESET: Apakah Kita Sedang Menyaksikan Transisi Sistemik Peradaban?](https://medium.com/@AryHH/the-great-reset-apakah-kita-sedang-menyaksikan-transisi-sistemik-peradaban-c77302eb6e52?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Multilingual Dataset Coverage Is More Than Translation](https://thordata.medium.com/why-multilingual-dataset-coverage-is-more-than-translation-34036893be1d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Logistic Regression: Why Is It Used for Classification?](https://medium.com/@its.shoryabisht/logistic-regression-why-is-it-used-for-classification-72b0b3cfdb2f?source=rss------artificial_intelligence-5)**
+> 🔹 **[In 2037, One Company Rents Its AI. Its Rival Gets Paid for It.](https://tju2009.medium.com/in-2037-one-company-rents-its-ai-its-rival-gets-paid-for-it-0c7ffdd32460?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI in Cybersecurity for Small Business: Email, Devices and Identity](https://medium.com/@fixthecode1/ai-in-cybersecurity-for-small-business-email-devices-and-identity-eab0f7709c28?source=rss------artificial_intelligence-5)**
+> 🔹 **[Decision LLMs: When a Model Should Decide — and When It Shouldn’t](https://medium.com/practical-llm-systems/decision-llms-when-a-model-should-decide-and-when-it-shouldnt-fea783070840?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Is Making a Mess of Science. It’s Also Finding the Mess.](https://unclezoom.medium.com/ai-is-making-a-mess-of-science-its-also-finding-the-mess-57f5cc2fe8a2?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
