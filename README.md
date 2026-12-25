@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Why Do Companies Want AI Agents in Every Job Now?](https://medium.com/@tamed921112/why-do-companies-want-ai-agents-in-every-job-now-bf756c2ae577?source=rss------artificial_intelligence-5)**
-> 🔹 **[THE GREAT RESET: Apakah Kita Sedang Menyaksikan Transisi Sistemik Peradaban?](https://medium.com/@AryHH/the-great-reset-apakah-kita-sedang-menyaksikan-transisi-sistemik-peradaban-c77302eb6e52?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Multilingual Dataset Coverage Is More Than Translation](https://thordata.medium.com/why-multilingual-dataset-coverage-is-more-than-translation-34036893be1d?source=rss------artificial_intelligence-5)**
-> 🔹 **[Logistic Regression: Why Is It Used for Classification?](https://medium.com/@its.shoryabisht/logistic-regression-why-is-it-used-for-classification-72b0b3cfdb2f?source=rss------artificial_intelligence-5)**
-> 🔹 **[In 2037, One Company Rents Its AI. Its Rival Gets Paid for It.](https://tju2009.medium.com/in-2037-one-company-rents-its-ai-its-rival-gets-paid-for-it-0c7ffdd32460?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI in Cybersecurity for Small Business: Email, Devices and Identity](https://medium.com/@fixthecode1/ai-in-cybersecurity-for-small-business-email-devices-and-identity-eab0f7709c28?source=rss------artificial_intelligence-5)**
-> 🔹 **[Decision LLMs: When a Model Should Decide — and When It Shouldn’t](https://medium.com/practical-llm-systems/decision-llms-when-a-model-should-decide-and-when-it-shouldnt-fea783070840?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Is Making a Mess of Science. It’s Also Finding the Mess.](https://unclezoom.medium.com/ai-is-making-a-mess-of-science-its-also-finding-the-mess-57f5cc2fe8a2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Beyond TTL: Engineering Reliable Cache Invalidation Without Stale Reads](https://medium.com/@vigneshwiki07/beyond-ttl-engineering-reliable-cache-invalidation-without-stale-reads-d23243b54cc1?source=rss------backend_development-5)**
+> 🔹 **[Eight questions to ask before you give an assistant your company’s data](https://medium.com/@actaa_ai/eight-questions-to-ask-before-you-give-an-assistant-your-companys-data-dbcca1c08dc6?source=rss------artificial_intelligence-5)**
+> 🔹 **[The 3% of Prompts That Developers Refuse Is Where They Say What They Want.](https://medium.com/@roanmonteiro/the-3-of-prompts-that-developers-refuse-is-where-they-say-what-they-want-52377938df72?source=rss------artificial_intelligence-5)**
+> 🔹 **[“Goodbye My Notes”: What OpenAI’s EIM1 Did With Its Last Twelve Minutes](https://medium.com/@thepollhardyos/goodbye-my-notes-what-openais-eim1-did-with-its-last-twelve-minutes-78e407778281?source=rss------artificial_intelligence-5)**
+> 🔹 **[Muse Glimmer 1.5 vs Qwen4–35B-A3B: How to Run Both Locally, and Which One Finishes First](https://medium.com/@roanmonteiro/muse-glimmer-1-5-vs-qwen4-35b-a3b-how-to-run-both-locally-and-which-one-finishes-first-d2082479517d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Real-World AI Engineering Interview Questions, Part 2 &lpar;Hallucinations, Privacy, Cost &amp; Outages&rpar;](https://medium.com/@shravani14100/real-world-ai-engineering-interview-questions-part-2-hallucinations-privacy-cost-outages-49fae2d212dd?source=rss------artificial_intelligence-5)**
+> 🔹 **[Chaski, Step by Step: Every Mode of an Event Broker for AI Agents](https://medium.com/@roanmonteiro/chaski-step-by-step-every-mode-of-an-event-broker-for-ai-agents-a16386f5d488?source=rss------artificial_intelligence-5)**
+> 🔹 **[Build a Browser Game That Makes Money From Scratch &lpar;With 8 AI Prompts&rpar;](https://medium.com/@Vibing-With-The-Universe/build-a-browser-game-that-makes-money-from-scratch-with-8-ai-prompts-5c4c0e3e3a86?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
