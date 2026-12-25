@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Beyond TTL: Engineering Reliable Cache Invalidation Without Stale Reads](https://medium.com/@vigneshwiki07/beyond-ttl-engineering-reliable-cache-invalidation-without-stale-reads-d23243b54cc1?source=rss------backend_development-5)**
-> 🔹 **[Eight questions to ask before you give an assistant your company’s data](https://medium.com/@actaa_ai/eight-questions-to-ask-before-you-give-an-assistant-your-companys-data-dbcca1c08dc6?source=rss------artificial_intelligence-5)**
-> 🔹 **[The 3% of Prompts That Developers Refuse Is Where They Say What They Want.](https://medium.com/@roanmonteiro/the-3-of-prompts-that-developers-refuse-is-where-they-say-what-they-want-52377938df72?source=rss------artificial_intelligence-5)**
-> 🔹 **[“Goodbye My Notes”: What OpenAI’s EIM1 Did With Its Last Twelve Minutes](https://medium.com/@thepollhardyos/goodbye-my-notes-what-openais-eim1-did-with-its-last-twelve-minutes-78e407778281?source=rss------artificial_intelligence-5)**
-> 🔹 **[Muse Glimmer 1.5 vs Qwen4–35B-A3B: How to Run Both Locally, and Which One Finishes First](https://medium.com/@roanmonteiro/muse-glimmer-1-5-vs-qwen4-35b-a3b-how-to-run-both-locally-and-which-one-finishes-first-d2082479517d?source=rss------artificial_intelligence-5)**
-> 🔹 **[Real-World AI Engineering Interview Questions, Part 2 &lpar;Hallucinations, Privacy, Cost &amp; Outages&rpar;](https://medium.com/@shravani14100/real-world-ai-engineering-interview-questions-part-2-hallucinations-privacy-cost-outages-49fae2d212dd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Chaski, Step by Step: Every Mode of an Event Broker for AI Agents](https://medium.com/@roanmonteiro/chaski-step-by-step-every-mode-of-an-event-broker-for-ai-agents-a16386f5d488?source=rss------artificial_intelligence-5)**
-> 🔹 **[Build a Browser Game That Makes Money From Scratch &lpar;With 8 AI Prompts&rpar;](https://medium.com/@Vibing-With-The-Universe/build-a-browser-game-that-makes-money-from-scratch-with-8-ai-prompts-5c4c0e3e3a86?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Stopped Paying for AI Tools After Discovering These 7 Free Alternatives](https://medium.com/illumination/i-stopped-paying-for-ai-tools-after-discovering-these-7-free-alternatives-364d828310e7?source=rss------artificial_intelligence-5)**
+> 🔹 **[You’re Probably Using ChatGPT the Wrong Way. Here’s Why Projects Change Everything.](https://medium.com/illumination/youre-probably-using-chatgpt-the-wrong-way-here-s-why-projects-change-everything-611e0959272f?source=rss------artificial_intelligence-5)**
+> 🔹 **[Learning Digits from Static: A Look at Subliminal Learning](https://medium.com/@siracsuz/learning-digits-from-static-a-look-at-subliminal-learning-e39109e202cc?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Winding Tail](https://wolfbites.medium.com/the-winding-tail-bbfa6849e5f7?source=rss------artificial_intelligence-5)**
+> 🔹 **[Dear AI: 26F Seeking Friend Is Objectively the Greatest Comedy Movie Ever Made](https://medium.com/@jeremy_42219/dear-ai-26f-seeking-friend-is-objectively-the-greatest-comedy-movie-ever-made-00b651aaf5b7?source=rss------artificial_intelligence-5)**
+> 🔹 **[Beyond the Frontier — EP146 — Christmas Edition — Show Me Your Digital Garden, and I’ll Tell Yo...](https://medium.com/@cammerdarcy/beyond-the-frontier-ep146-christmas-edition-show-me-your-digital-garden-and-ill-tell-you-2e6f25d2ca8a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Mitsuha, Beatrice, ベアツリハ](https://medium.com/@monchatjourjour/mitsuha-beatrice-%E3%83%99%E3%82%A2%E3%83%84%E3%83%AA%E3%83%8F-34f988060630?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Your Small Business Is Not Getting Enough Customers &lpar;And How AI Can Help&rpar;](https://medium.com/@adebayokab32/why-your-small-business-is-not-getting-enough-customers-and-how-ai-can-help-83b123cc92fa?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
