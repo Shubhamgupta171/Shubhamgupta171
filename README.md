@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[I Stopped Paying for AI Tools After Discovering These 7 Free Alternatives](https://medium.com/illumination/i-stopped-paying-for-ai-tools-after-discovering-these-7-free-alternatives-364d828310e7?source=rss------artificial_intelligence-5)**
-> 🔹 **[You’re Probably Using ChatGPT the Wrong Way. Here’s Why Projects Change Everything.](https://medium.com/illumination/youre-probably-using-chatgpt-the-wrong-way-here-s-why-projects-change-everything-611e0959272f?source=rss------artificial_intelligence-5)**
-> 🔹 **[Learning Digits from Static: A Look at Subliminal Learning](https://medium.com/@siracsuz/learning-digits-from-static-a-look-at-subliminal-learning-e39109e202cc?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Winding Tail](https://wolfbites.medium.com/the-winding-tail-bbfa6849e5f7?source=rss------artificial_intelligence-5)**
-> 🔹 **[Dear AI: 26F Seeking Friend Is Objectively the Greatest Comedy Movie Ever Made](https://medium.com/@jeremy_42219/dear-ai-26f-seeking-friend-is-objectively-the-greatest-comedy-movie-ever-made-00b651aaf5b7?source=rss------artificial_intelligence-5)**
-> 🔹 **[Beyond the Frontier — EP146 — Christmas Edition — Show Me Your Digital Garden, and I’ll Tell Yo...](https://medium.com/@cammerdarcy/beyond-the-frontier-ep146-christmas-edition-show-me-your-digital-garden-and-ill-tell-you-2e6f25d2ca8a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Mitsuha, Beatrice, ベアツリハ](https://medium.com/@monchatjourjour/mitsuha-beatrice-%E3%83%99%E3%82%A2%E3%83%84%E3%83%AA%E3%83%8F-34f988060630?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Your Small Business Is Not Getting Enough Customers &lpar;And How AI Can Help&rpar;](https://medium.com/@adebayokab32/why-your-small-business-is-not-getting-enough-customers-and-how-ai-can-help-83b123cc92fa?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Skill Should You Learn in 2027 If AI Can Do Everything?](https://medium.com/@tamed921112/what-skill-should-you-learn-in-2027-if-ai-can-do-everything-7cdd17267931?source=rss------artificial_intelligence-5)**
+> 🔹 **[Moody’s Warns of an AI Debt Bottleneck. Who Breaks in 2027?](https://medium.com/@kingjin8675/moodys-warns-of-an-ai-debt-bottleneck-who-breaks-in-2027-4a6224cb3b35?source=rss------artificial_intelligence-5)**
+> 🔹 **[89 Million More Jobs by 2032? What the Future of Jobs Report Means for You](https://medium.com/@shreyasr1178/89-million-more-jobs-by-2032-what-the-future-of-jobs-report-means-for-you-1168b8f6b24e?source=rss------artificial_intelligence-5)**
+> 🔹 **[How we keep uncensored models cheap, and why we can give the weights away](https://medium.com/@info_20028/how-we-keep-uncensored-models-cheap-and-why-we-can-give-the-weights-away-83a2ae0346ed?source=rss------artificial_intelligence-5)**
+> 🔹 **[Day 45: How to Build Your Own Startup &lpar;From a 13-Year-Old Who’s Actually Doing It&rpar;](https://medium.com/@ritwikkaartikeya/day-45-how-to-build-your-own-startup-from-a-13-year-old-whos-actually-doing-it-7283c3a33829?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Businesses Still Struggle With Data Silos and How Enterprise Data Management Can Help](https://medium.com/@chainsys/why-businesses-still-struggle-with-data-silos-and-how-enterprise-data-management-can-help-76e3f907395b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Krisis Etika dan Ontologi Teknologi: Manusia sebagai Tujuan, Bukan sekedar Alat](https://rifkybintang.medium.com/krisis-etika-dan-ontologi-teknologi-manusia-sebagai-tujuan-bukan-sekedar-alat-ff86f3d9cea9?source=rss------artificial_intelligence-5)**
+> 🔹 **[A field guide to ransomware, identity and AI-assisted defense](https://medium.com/@davidsehyeonbaek/a-field-guide-to-ransomware-identity-and-ai-assisted-defense-b3742c9433e6?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
