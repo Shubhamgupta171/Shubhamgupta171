@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[93% of Vietnam’s SMEs Use an AI Tool. 56% of Surveyed Firms Want No AI. Fund the Rung, Not the...](https://medium.com/@duandigi/93-of-vietnams-smes-use-an-ai-tool-56-of-surveyed-firms-want-no-ai-fund-the-rung-not-the-headl-3a6761e7f7ed?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Uncomfortable Question AI Keeps Asking Us Back](https://medium.com/@akinloluabdulmuqeet/the-uncomfortable-question-ai-keeps-asking-us-back-c75ddf715c46?source=rss------artificial_intelligence-5)**
-> 🔹 **[Best Higgsfield AI Alternative: A Buyer’s Checklist for Creators](https://maximustour.medium.com/best-higgsfield-ai-alternative-a-buyers-checklist-for-creators-9fb27f2b1348?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to choose an AI math tutor for grades 7–9: answers are not lessons](https://medium.com/@gaussclass/how-to-choose-an-ai-math-tutor-for-grades-7-9-answers-are-not-lessons-b88ea08dd4e2?source=rss------artificial_intelligence-5)**
-> 🔹 **[Inside a Cart Recommender System That Knows the Gap](https://medium.com/@ankitkkothawade/inside-a-cart-recommender-system-that-knows-the-gap-858c4c66b3fb?source=rss------artificial_intelligence-5)**
-> 🔹 **[Queue in Postgres: when you don’t need Redis or RabbitMQ](https://medium.com/@vicentethallys/queue-in-postgres-when-you-dont-need-redis-or-rabbitmq-0bd315e5afb3?source=rss------backend_development-5)**
-> 🔹 **[Steps To Leverage Technology For Greater Business Returns](https://medium.com/@jjdspence/steps-to-leverage-technology-for-greater-business-returns-d8ea1ce4dd06?source=rss------artificial_intelligence-5)**
-> 🔹 **[’       …](https://alphaprimer.medium.com/-78f2e67eb034?source=rss------artificial_intelligence-5)**
+> 🔹 **[Plausible Agent Output Is Not Finished Work](https://medium.com/@glanzz/plausible-agent-output-is-not-finished-work-12e7f0437bba?source=rss------artificial_intelligence-5)**
+> 🔹 **[Meet Léa: a private AI confidante for mood, love and journaling &lpar;18+&rpar;](https://medium.com/@theleaapp/meet-l%C3%A9a-a-private-ai-confidante-for-mood-love-and-journaling-18-ec14d1489a56?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Google Analytics Traffic Jumped. Here’s How to Tell If It Was Real People](https://medium.com/@ZoyaVasquez/your-google-analytics-traffic-jumped-heres-how-to-tell-if-it-was-real-people-cdf2754312d7?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Built a $19 Alternative to Monthly YouTube Title Tools](https://medium.com/@rahamatalibuilds/i-built-a-19-alternative-to-monthly-youtube-title-tools-7ff7f5e52888?source=rss------artificial_intelligence-5)**
+> 🔹 **[Don’t Let AI Do Your Child’s Thinking. Try These 7 Prompts Instead](https://medium.com/@syedfarazahmad/dont-let-ai-do-your-child-s-thinking-try-these-7-prompts-instead-4a39db451c12?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Isn’t My Marketing Agency Bringing in Consistent Leads Anymore?](https://medium.com/@tech_82941/why-isnt-my-marketing-agency-bringing-in-consistent-leads-anymore-bf4ab0af797b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Everyone Is Worried About AI Taking Their Jobs. I’m Worried About Something Much More Frighteni...](https://medium.com/bouncin-and-behavin-blogs/everyone-is-worried-about-ai-taking-their-jobs-im-worried-about-something-much-more-frightening-94e9fc09c416?source=rss------artificial_intelligence-5)**
+> 🔹 **[Humanity is Still in its Adolescent Phase](https://medium.com/@claudiudbmedias/humanity-is-still-in-its-adolescent-phase-f2ef0b700335?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
