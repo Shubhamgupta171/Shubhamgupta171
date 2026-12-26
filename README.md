@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[What Skill Should You Learn in 2027 If AI Can Do Everything?](https://medium.com/@tamed921112/what-skill-should-you-learn-in-2027-if-ai-can-do-everything-7cdd17267931?source=rss------artificial_intelligence-5)**
-> 🔹 **[Moody’s Warns of an AI Debt Bottleneck. Who Breaks in 2027?](https://medium.com/@kingjin8675/moodys-warns-of-an-ai-debt-bottleneck-who-breaks-in-2027-4a6224cb3b35?source=rss------artificial_intelligence-5)**
-> 🔹 **[89 Million More Jobs by 2032? What the Future of Jobs Report Means for You](https://medium.com/@shreyasr1178/89-million-more-jobs-by-2032-what-the-future-of-jobs-report-means-for-you-1168b8f6b24e?source=rss------artificial_intelligence-5)**
-> 🔹 **[How we keep uncensored models cheap, and why we can give the weights away](https://medium.com/@info_20028/how-we-keep-uncensored-models-cheap-and-why-we-can-give-the-weights-away-83a2ae0346ed?source=rss------artificial_intelligence-5)**
-> 🔹 **[Day 45: How to Build Your Own Startup &lpar;From a 13-Year-Old Who’s Actually Doing It&rpar;](https://medium.com/@ritwikkaartikeya/day-45-how-to-build-your-own-startup-from-a-13-year-old-whos-actually-doing-it-7283c3a33829?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Businesses Still Struggle With Data Silos and How Enterprise Data Management Can Help](https://medium.com/@chainsys/why-businesses-still-struggle-with-data-silos-and-how-enterprise-data-management-can-help-76e3f907395b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Krisis Etika dan Ontologi Teknologi: Manusia sebagai Tujuan, Bukan sekedar Alat](https://rifkybintang.medium.com/krisis-etika-dan-ontologi-teknologi-manusia-sebagai-tujuan-bukan-sekedar-alat-ff86f3d9cea9?source=rss------artificial_intelligence-5)**
-> 🔹 **[A field guide to ransomware, identity and AI-assisted defense](https://medium.com/@davidsehyeonbaek/a-field-guide-to-ransomware-identity-and-ai-assisted-defense-b3742c9433e6?source=rss------artificial_intelligence-5)**
+> 🔹 **[93% of Vietnam’s SMEs Use an AI Tool. 56% of Surveyed Firms Want No AI. Fund the Rung, Not the...](https://medium.com/@duandigi/93-of-vietnams-smes-use-an-ai-tool-56-of-surveyed-firms-want-no-ai-fund-the-rung-not-the-headl-3a6761e7f7ed?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Uncomfortable Question AI Keeps Asking Us Back](https://medium.com/@akinloluabdulmuqeet/the-uncomfortable-question-ai-keeps-asking-us-back-c75ddf715c46?source=rss------artificial_intelligence-5)**
+> 🔹 **[Best Higgsfield AI Alternative: A Buyer’s Checklist for Creators](https://maximustour.medium.com/best-higgsfield-ai-alternative-a-buyers-checklist-for-creators-9fb27f2b1348?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to choose an AI math tutor for grades 7–9: answers are not lessons](https://medium.com/@gaussclass/how-to-choose-an-ai-math-tutor-for-grades-7-9-answers-are-not-lessons-b88ea08dd4e2?source=rss------artificial_intelligence-5)**
+> 🔹 **[Inside a Cart Recommender System That Knows the Gap](https://medium.com/@ankitkkothawade/inside-a-cart-recommender-system-that-knows-the-gap-858c4c66b3fb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Queue in Postgres: when you don’t need Redis or RabbitMQ](https://medium.com/@vicentethallys/queue-in-postgres-when-you-dont-need-redis-or-rabbitmq-0bd315e5afb3?source=rss------backend_development-5)**
+> 🔹 **[Steps To Leverage Technology For Greater Business Returns](https://medium.com/@jjdspence/steps-to-leverage-technology-for-greater-business-returns-d8ea1ce4dd06?source=rss------artificial_intelligence-5)**
+> 🔹 **[’       …](https://alphaprimer.medium.com/-78f2e67eb034?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
