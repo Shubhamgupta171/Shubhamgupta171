@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Break the Code: the bottleneck is no longer the code](https://medium.com/@rubenrang/break-the-code-the-bottleneck-is-no-longer-the-code-4b9b34c19bf3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Forward Deployed Engineer &lpar;FDE&rpar; Roadmap with Resources](https://medium.com/outcomeschool/forward-deployed-engineer-fde-roadmap-with-resources-931fd97d19d1?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Hidden Risk of the AI Boom: Why Banking Cyberattacks Are Rising in India](https://medium.com/@nitishdkpatil/the-hidden-risk-of-the-ai-boom-why-banking-cyberattacks-are-rising-in-india-8df047cfbba5?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Revolution Is Just Beginning: 7 Skills You Need to Succeed in 2027](https://medium.com/@skyjsr99/the-ai-revolution-is-just-beginning-7-skills-you-need-to-succeed-in-2027-e959f32a2d4c?source=rss------artificial_intelligence-5)**
-> 🔹 **[Anthropic Stock: 3 Billion Shares Could Unlock in 2027 — Short Squeeze or Price Crash?](https://medium.com/@maiksasabh/anthropic-stock-3-billion-shares-could-unlock-in-2027-short-squeeze-or-price-crash-a56ce803a7c6?source=rss------artificial_intelligence-5)**
-> 🔹 **[GitHub as the Research OS: Running a 24/7 Multi-Agent Polymarket Lab in the Cloud](https://medium.com/@wanguolin/github-as-the-research-os-running-a-24-7-multi-agent-polymarket-lab-in-the-cloud-5aada83315b5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Secure Autonomous Coding Agents: The Sandbox Is the Product](https://medium.com/@vamshikanderao2022/secure-autonomous-coding-agents-the-sandbox-is-the-product-a47dfca7e74e?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Create a Professional Presentation in 60 Seconds Using Gamma AI](https://medium.com/@maxiunker/how-to-create-a-professional-presentation-in-60-seconds-using-gamma-ai-84c032db0fc6?source=rss------artificial_intelligence-5)**
+> 🔹 **[When a voice agent retries a request, should it count twice?](https://vishalkumarojha.medium.com/when-a-voice-agent-retries-a-request-should-it-count-twice-03fe4feb93e3?source=rss------backend_development-5)**
+> 🔹 **[API Request Lifecycle Explained: What Happens Behind Every API Call?](https://medium.com/@anshulgupta48/api-request-lifecycle-explained-what-happens-behind-every-api-call-19139e1744cf?source=rss------backend_development-5)**
+> 🔹 **[AI Employee Engagement: Building a More Connected and Productive Workplace](https://medium.com/@musaseo1/ai-employee-engagement-building-a-more-connected-and-productive-workplace-e5b615f0656d?source=rss------artificial_intelligence-5)**
+> 🔹 **[HashMap Internal Working in Java: Buckets, Hashing, and the Tree That Saves You](https://medium.com/@backendarchitecturehindi/hashmap-internal-working-in-java-buckets-hashing-and-the-tree-that-saves-you-124c85116637?source=rss------data_structures-5)**
+> 🔹 **[What if the AI agents escaped?](https://medium.com/tech-and-me/what-if-the-ai-agents-escaped-a9545a12092a?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Another Year of Building for Mothers Taught Us About Humanity](https://terraniesims.medium.com/what-another-year-of-building-for-mothers-taught-us-about-humanity-354235d1056d?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Compared the New AI Video Models. Here’s What Stood Out](https://blog.cubed.run/i-compared-the-new-ai-video-models-heres-what-stood-out-ce405205dec6?source=rss------artificial_intelligence-5)**
+> 🔹 **[Arena’s №1 Is 18th on Highworth. Both Rankings Are Right](https://medium.com/@HighworthAI/arenas-1-is-18th-on-highworth-both-rankings-are-right-e538d00aa4d7?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
