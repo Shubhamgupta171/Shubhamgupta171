@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Plausible Agent Output Is Not Finished Work](https://medium.com/@glanzz/plausible-agent-output-is-not-finished-work-12e7f0437bba?source=rss------artificial_intelligence-5)**
-> 🔹 **[Meet Léa: a private AI confidante for mood, love and journaling &lpar;18+&rpar;](https://medium.com/@theleaapp/meet-l%C3%A9a-a-private-ai-confidante-for-mood-love-and-journaling-18-ec14d1489a56?source=rss------artificial_intelligence-5)**
-> 🔹 **[Your Google Analytics Traffic Jumped. Here’s How to Tell If It Was Real People](https://medium.com/@ZoyaVasquez/your-google-analytics-traffic-jumped-heres-how-to-tell-if-it-was-real-people-cdf2754312d7?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Built a $19 Alternative to Monthly YouTube Title Tools](https://medium.com/@rahamatalibuilds/i-built-a-19-alternative-to-monthly-youtube-title-tools-7ff7f5e52888?source=rss------artificial_intelligence-5)**
-> 🔹 **[Don’t Let AI Do Your Child’s Thinking. Try These 7 Prompts Instead](https://medium.com/@syedfarazahmad/dont-let-ai-do-your-child-s-thinking-try-these-7-prompts-instead-4a39db451c12?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Isn’t My Marketing Agency Bringing in Consistent Leads Anymore?](https://medium.com/@tech_82941/why-isnt-my-marketing-agency-bringing-in-consistent-leads-anymore-bf4ab0af797b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Everyone Is Worried About AI Taking Their Jobs. I’m Worried About Something Much More Frighteni...](https://medium.com/bouncin-and-behavin-blogs/everyone-is-worried-about-ai-taking-their-jobs-im-worried-about-something-much-more-frightening-94e9fc09c416?source=rss------artificial_intelligence-5)**
-> 🔹 **[Humanity is Still in its Adolescent Phase](https://medium.com/@claudiudbmedias/humanity-is-still-in-its-adolescent-phase-f2ef0b700335?source=rss------artificial_intelligence-5)**
+> 🔹 **[Break the Code: the bottleneck is no longer the code](https://medium.com/@rubenrang/break-the-code-the-bottleneck-is-no-longer-the-code-4b9b34c19bf3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Forward Deployed Engineer &lpar;FDE&rpar; Roadmap with Resources](https://medium.com/outcomeschool/forward-deployed-engineer-fde-roadmap-with-resources-931fd97d19d1?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Hidden Risk of the AI Boom: Why Banking Cyberattacks Are Rising in India](https://medium.com/@nitishdkpatil/the-hidden-risk-of-the-ai-boom-why-banking-cyberattacks-are-rising-in-india-8df047cfbba5?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Revolution Is Just Beginning: 7 Skills You Need to Succeed in 2027](https://medium.com/@skyjsr99/the-ai-revolution-is-just-beginning-7-skills-you-need-to-succeed-in-2027-e959f32a2d4c?source=rss------artificial_intelligence-5)**
+> 🔹 **[Anthropic Stock: 3 Billion Shares Could Unlock in 2027 — Short Squeeze or Price Crash?](https://medium.com/@maiksasabh/anthropic-stock-3-billion-shares-could-unlock-in-2027-short-squeeze-or-price-crash-a56ce803a7c6?source=rss------artificial_intelligence-5)**
+> 🔹 **[GitHub as the Research OS: Running a 24/7 Multi-Agent Polymarket Lab in the Cloud](https://medium.com/@wanguolin/github-as-the-research-os-running-a-24-7-multi-agent-polymarket-lab-in-the-cloud-5aada83315b5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Secure Autonomous Coding Agents: The Sandbox Is the Product](https://medium.com/@vamshikanderao2022/secure-autonomous-coding-agents-the-sandbox-is-the-product-a47dfca7e74e?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Create a Professional Presentation in 60 Seconds Using Gamma AI](https://medium.com/@maxiunker/how-to-create-a-professional-presentation-in-60-seconds-using-gamma-ai-84c032db0fc6?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
