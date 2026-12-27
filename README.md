@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[When a voice agent retries a request, should it count twice?](https://vishalkumarojha.medium.com/when-a-voice-agent-retries-a-request-should-it-count-twice-03fe4feb93e3?source=rss------backend_development-5)**
-> 🔹 **[API Request Lifecycle Explained: What Happens Behind Every API Call?](https://medium.com/@anshulgupta48/api-request-lifecycle-explained-what-happens-behind-every-api-call-19139e1744cf?source=rss------backend_development-5)**
-> 🔹 **[AI Employee Engagement: Building a More Connected and Productive Workplace](https://medium.com/@musaseo1/ai-employee-engagement-building-a-more-connected-and-productive-workplace-e5b615f0656d?source=rss------artificial_intelligence-5)**
-> 🔹 **[HashMap Internal Working in Java: Buckets, Hashing, and the Tree That Saves You](https://medium.com/@backendarchitecturehindi/hashmap-internal-working-in-java-buckets-hashing-and-the-tree-that-saves-you-124c85116637?source=rss------data_structures-5)**
-> 🔹 **[What if the AI agents escaped?](https://medium.com/tech-and-me/what-if-the-ai-agents-escaped-a9545a12092a?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Another Year of Building for Mothers Taught Us About Humanity](https://terraniesims.medium.com/what-another-year-of-building-for-mothers-taught-us-about-humanity-354235d1056d?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Compared the New AI Video Models. Here’s What Stood Out](https://blog.cubed.run/i-compared-the-new-ai-video-models-heres-what-stood-out-ce405205dec6?source=rss------artificial_intelligence-5)**
-> 🔹 **[Arena’s №1 Is 18th on Highworth. Both Rankings Are Right](https://medium.com/@HighworthAI/arenas-1-is-18th-on-highworth-both-rankings-are-right-e538d00aa4d7?source=rss------artificial_intelligence-5)**
+> 🔹 **[MongoDB Schema and Indexing for MERN Apps: Model the Query, Not the Table](https://medium.com/@chandradevisetti/mongodb-schema-and-indexing-for-mern-apps-model-the-query-not-the-table-1d74b1a28f5a?source=rss------backend_development-5)**
+> 🔹 **[Kafka Consumer Lag and Rebalancing: Lag Is a Symptom, Not a Diagnosis](https://medium.com/@chandradevisetti/kafka-consumer-lag-and-rebalancing-lag-is-a-symptom-not-a-diagnosis-c59626c22480?source=rss------backend_development-5)**
+> 🔹 **[Graceful Shutdown and Kubernetes Probes: The Deploy Is Not Done When the New Pod Starts](https://medium.com/@chandradevisetti/graceful-shutdown-and-kubernetes-probes-the-deploy-is-not-done-when-the-new-pod-starts-1d12a594204a?source=rss------backend_development-5)**
+> 🔹 **[Frytu AI Hosted Agent Decision: Score Any Hosted Agent on 1 Page in 1 Evening](https://medium.com/@frytuai/frytu-ai-hosted-agent-decision-score-any-hosted-agent-on-1-page-in-1-evening-e0e12469c266?source=rss------artificial_intelligence-5)**
+> 🔹 **[System Design Mock Interview: A Full 45 Minute Transcript With Interviewer Notes](https://medium.com/engineering-playbook/system-design-mock-interview-transcript-25b9487ac69d?source=rss------backend_development-5)**
+> 🔹 **[I Built a 90-Day AI Content Engine for Small Businesses — Here Is the System](https://medium.com/@propheticmoonprintables/i-built-a-90-day-ai-content-engine-for-small-businesses-here-is-the-system-2757e6aafe91?source=rss------artificial_intelligence-5)**
+> 🔹 **[Sobre construir software e aprender a pensar como engenheira](https://medium.com/@laradiarra/sobre-construir-software-e-aprender-a-pensar-como-engenheira-e881e8ccf954?source=rss------artificial_intelligence-5)**
+> 🔹 **[Find AI Chatbot That Suits You &lpar;Video Edition&rpar;](https://medium.com/@smoothzonn/find-ai-chatbot-that-suits-you-video-edition-bf9c60354f87?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
