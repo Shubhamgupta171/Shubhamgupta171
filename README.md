@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[MongoDB Schema and Indexing for MERN Apps: Model the Query, Not the Table](https://medium.com/@chandradevisetti/mongodb-schema-and-indexing-for-mern-apps-model-the-query-not-the-table-1d74b1a28f5a?source=rss------backend_development-5)**
-> 🔹 **[Kafka Consumer Lag and Rebalancing: Lag Is a Symptom, Not a Diagnosis](https://medium.com/@chandradevisetti/kafka-consumer-lag-and-rebalancing-lag-is-a-symptom-not-a-diagnosis-c59626c22480?source=rss------backend_development-5)**
-> 🔹 **[Graceful Shutdown and Kubernetes Probes: The Deploy Is Not Done When the New Pod Starts](https://medium.com/@chandradevisetti/graceful-shutdown-and-kubernetes-probes-the-deploy-is-not-done-when-the-new-pod-starts-1d12a594204a?source=rss------backend_development-5)**
-> 🔹 **[Frytu AI Hosted Agent Decision: Score Any Hosted Agent on 1 Page in 1 Evening](https://medium.com/@frytuai/frytu-ai-hosted-agent-decision-score-any-hosted-agent-on-1-page-in-1-evening-e0e12469c266?source=rss------artificial_intelligence-5)**
-> 🔹 **[System Design Mock Interview: A Full 45 Minute Transcript With Interviewer Notes](https://medium.com/engineering-playbook/system-design-mock-interview-transcript-25b9487ac69d?source=rss------backend_development-5)**
-> 🔹 **[I Built a 90-Day AI Content Engine for Small Businesses — Here Is the System](https://medium.com/@propheticmoonprintables/i-built-a-90-day-ai-content-engine-for-small-businesses-here-is-the-system-2757e6aafe91?source=rss------artificial_intelligence-5)**
-> 🔹 **[Sobre construir software e aprender a pensar como engenheira](https://medium.com/@laradiarra/sobre-construir-software-e-aprender-a-pensar-como-engenheira-e881e8ccf954?source=rss------artificial_intelligence-5)**
-> 🔹 **[Find AI Chatbot That Suits You &lpar;Video Edition&rpar;](https://medium.com/@smoothzonn/find-ai-chatbot-that-suits-you-video-edition-bf9c60354f87?source=rss------artificial_intelligence-5)**
+> 🔹 **[How MediaTek Is Tackling Wi-Fi Interference in the Wi-Fi 8 Era](https://medium.com/@northmanjeremy/how-mediatek-is-tackling-wi-fi-interference-in-the-wi-fi-8-era-493aa83b70e3?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why client sites should be static: speed, ownership and handover](https://medium.com/@Vibenote/why-client-sites-should-be-static-speed-ownership-and-handover-81437d868c7d?source=rss------artificial_intelligence-5)**
+> 🔹 **[The hotel your AI assistant never showed you](https://medium.com/@thesulian/the-hotel-your-ai-assistant-never-showed-you-4688be80c5bd?source=rss------artificial_intelligence-5)**
+> 🔹 **[Faster Replication Made Clock Skew Lose More Writes. Logical Clocks Fixed Only Half of It](https://medium.com/engineering-playbook/lamport-vector-clock-hlc-lost-writes-cb0760fdbb85?source=rss------backend_development-5)**
+> 🔹 **[You’re AI Ready. Is Your Business?](https://medium.com/@marketing_40245/youre-ai-ready-is-your-business-3ddaa914e2d4?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Video Analytics for Retail | SureSolutions](https://medium.com/@suresolutions01/ai-video-analytics-for-retail-suresolutions-fc97340d8a45?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Understanding Your Body’s Response to Food Matters More Than Ever](https://medium.com/@anjalishukla97608/why-understanding-your-bodys-response-to-food-matters-more-than-ever-3284ac1c8cd5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Four Open Models, One Question: Does Bigger Still Win?](https://medium.com/@edwardchan_15242/four-open-models-one-question-does-bigger-still-win-5989cd24f2d2?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
