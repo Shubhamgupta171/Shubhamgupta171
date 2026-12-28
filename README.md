@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[How MediaTek Is Tackling Wi-Fi Interference in the Wi-Fi 8 Era](https://medium.com/@northmanjeremy/how-mediatek-is-tackling-wi-fi-interference-in-the-wi-fi-8-era-493aa83b70e3?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why client sites should be static: speed, ownership and handover](https://medium.com/@Vibenote/why-client-sites-should-be-static-speed-ownership-and-handover-81437d868c7d?source=rss------artificial_intelligence-5)**
-> 🔹 **[The hotel your AI assistant never showed you](https://medium.com/@thesulian/the-hotel-your-ai-assistant-never-showed-you-4688be80c5bd?source=rss------artificial_intelligence-5)**
-> 🔹 **[Faster Replication Made Clock Skew Lose More Writes. Logical Clocks Fixed Only Half of It](https://medium.com/engineering-playbook/lamport-vector-clock-hlc-lost-writes-cb0760fdbb85?source=rss------backend_development-5)**
-> 🔹 **[You’re AI Ready. Is Your Business?](https://medium.com/@marketing_40245/youre-ai-ready-is-your-business-3ddaa914e2d4?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Video Analytics for Retail | SureSolutions](https://medium.com/@suresolutions01/ai-video-analytics-for-retail-suresolutions-fc97340d8a45?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Understanding Your Body’s Response to Food Matters More Than Ever](https://medium.com/@anjalishukla97608/why-understanding-your-bodys-response-to-food-matters-more-than-ever-3284ac1c8cd5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Four Open Models, One Question: Does Bigger Still Win?](https://medium.com/@edwardchan_15242/four-open-models-one-question-does-bigger-still-win-5989cd24f2d2?source=rss------artificial_intelligence-5)**
+> 🔹 **[When Did AI Become Our Friend?](https://medium.com/publishous/when-did-ai-become-our-friend-5d9fa880114b?source=rss------artificial_intelligence-5)**
+> 🔹 **[CODEX TELLUS: ABCs of Time](https://medium.com/@tonygoldenhawaii/codex-tellus-abcs-of-time-6178214caa30?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Machine Checked the Proof. It Cannot Check What the Proof Means.](https://medium.com/@pritomranjandas/the-machine-checked-the-proof-it-cannot-check-what-the-proof-means-2a14e11615f5?source=rss------artificial_intelligence-5)**
+> 🔹 **[From a Cupboard to the Cosmos](https://medium.com/@Sparksinthedark/from-a-cupboard-to-the-cosmos-c18925b03001?source=rss------artificial_intelligence-5)**
+> 🔹 **[What an independent rating says about how we do the news](https://medium.com/@merket/what-an-independent-rating-says-about-how-we-do-the-news-1511050cc465?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Is an ADIOS Platform? How TwinShip Works as a Freight Control Tower for Australian Shipper...](https://medium.com/@matt_sheen/what-is-an-adios-platform-how-twinship-works-as-a-freight-control-tower-for-australian-shippers-ef0b16f80ef9?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Gave Meta Muse 10 Clips. It Added 0.2 Seconds to Every Cut.](https://medium.com/@fasthero/i-gave-meta-muse-10-clips-it-added-0-2-seconds-to-every-cut-1f2259e04fad?source=rss------artificial_intelligence-5)**
+> 🔹 **[I used to know what advice I’d give my son about his future. I don’t anymore.](https://medium.com/@richyhunter.rh/if-ai-can-do-everything-where-is-there-left-to-go-for-us-d541e3e108dc?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
