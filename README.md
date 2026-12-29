@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[When Did AI Become Our Friend?](https://medium.com/publishous/when-did-ai-become-our-friend-5d9fa880114b?source=rss------artificial_intelligence-5)**
-> 🔹 **[CODEX TELLUS: ABCs of Time](https://medium.com/@tonygoldenhawaii/codex-tellus-abcs-of-time-6178214caa30?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Machine Checked the Proof. It Cannot Check What the Proof Means.](https://medium.com/@pritomranjandas/the-machine-checked-the-proof-it-cannot-check-what-the-proof-means-2a14e11615f5?source=rss------artificial_intelligence-5)**
-> 🔹 **[From a Cupboard to the Cosmos](https://medium.com/@Sparksinthedark/from-a-cupboard-to-the-cosmos-c18925b03001?source=rss------artificial_intelligence-5)**
-> 🔹 **[What an independent rating says about how we do the news](https://medium.com/@merket/what-an-independent-rating-says-about-how-we-do-the-news-1511050cc465?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Is an ADIOS Platform? How TwinShip Works as a Freight Control Tower for Australian Shipper...](https://medium.com/@matt_sheen/what-is-an-adios-platform-how-twinship-works-as-a-freight-control-tower-for-australian-shippers-ef0b16f80ef9?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Gave Meta Muse 10 Clips. It Added 0.2 Seconds to Every Cut.](https://medium.com/@fasthero/i-gave-meta-muse-10-clips-it-added-0-2-seconds-to-every-cut-1f2259e04fad?source=rss------artificial_intelligence-5)**
-> 🔹 **[I used to know what advice I’d give my son about his future. I don’t anymore.](https://medium.com/@richyhunter.rh/if-ai-can-do-everything-where-is-there-left-to-go-for-us-d541e3e108dc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why 88% of Companies Use AI but Few See Profit From It](https://medium.com/@ash_74542/why-88-of-companies-use-ai-but-few-see-profit-from-it-051d6fd73c61?source=rss------artificial_intelligence-5)**
+> 🔹 **[Beyond Generative AI: The Next Wave of Intelligent Technologies](https://medium.com/@skillupsundar15/beyond-generative-ai-the-next-wave-of-intelligent-technologies-3b910ea8cd20?source=rss------artificial_intelligence-5)**
+> 🔹 **[What Is It Doing Now?](https://medium.com/@abdeeroms224/what-is-it-doing-now-3acbfd923ef5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Follow-Up Automation Market Map](https://medium.com/@hessy6432/follow-up-automation-market-map-4c0b20a9e7a8?source=rss------artificial_intelligence-5)**
+> 🔹 **[Why Most AI Receptionists Fail the First Real Phone Call](https://medium.com/@vrchauhan_58556/why-most-ai-receptionists-fail-the-first-real-phone-call-891888ef072c?source=rss------artificial_intelligence-5)**
+> 🔹 **[My Agent Got Worse as the Conversation Got Longer](https://medium.com/@milesk_33/my-agent-got-worse-as-the-conversation-got-longer-7247e9e87b7f?source=rss------artificial_intelligence-5)**
+> 🔹 **[TinyASR vs whisper.cpp: Accuracy, Speed and RAM on a Mac](https://medium.com/code-your-own-path/tinyasr-vs-whisper-cpp-accuracy-speed-and-ram-on-a-mac-e6b0e67097c7?source=rss------artificial_intelligence-5)**
+> 🔹 **[Don’t Call It Consciousness](https://medium.com/@peter.kahl.uk/dont-call-it-consciousness-31126709183f?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
