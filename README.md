@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Why 88% of Companies Use AI but Few See Profit From It](https://medium.com/@ash_74542/why-88-of-companies-use-ai-but-few-see-profit-from-it-051d6fd73c61?source=rss------artificial_intelligence-5)**
-> 🔹 **[Beyond Generative AI: The Next Wave of Intelligent Technologies](https://medium.com/@skillupsundar15/beyond-generative-ai-the-next-wave-of-intelligent-technologies-3b910ea8cd20?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Is It Doing Now?](https://medium.com/@abdeeroms224/what-is-it-doing-now-3acbfd923ef5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Follow-Up Automation Market Map](https://medium.com/@hessy6432/follow-up-automation-market-map-4c0b20a9e7a8?source=rss------artificial_intelligence-5)**
-> 🔹 **[Why Most AI Receptionists Fail the First Real Phone Call](https://medium.com/@vrchauhan_58556/why-most-ai-receptionists-fail-the-first-real-phone-call-891888ef072c?source=rss------artificial_intelligence-5)**
-> 🔹 **[My Agent Got Worse as the Conversation Got Longer](https://medium.com/@milesk_33/my-agent-got-worse-as-the-conversation-got-longer-7247e9e87b7f?source=rss------artificial_intelligence-5)**
-> 🔹 **[TinyASR vs whisper.cpp: Accuracy, Speed and RAM on a Mac](https://medium.com/code-your-own-path/tinyasr-vs-whisper-cpp-accuracy-speed-and-ram-on-a-mac-e6b0e67097c7?source=rss------artificial_intelligence-5)**
-> 🔹 **[Don’t Call It Consciousness](https://medium.com/@peter.kahl.uk/dont-call-it-consciousness-31126709183f?source=rss------artificial_intelligence-5)**
+> 🔹 **[45 Microservices Interview Questions Where a 1% Slow Call Became 39% of Slow Requests](https://medium.com/engineering-playbook/microservices-interview-questions-answers-82b78e67c125?source=rss------backend_development-5)**
+> 🔹 **[Design a Notification System: Retries Sent 5,438 Duplicate Messages Out of 100,000](https://medium.com/engineering-playbook/notification-system-design-interview-95462adea410?source=rss------backend_development-5)**
+> 🔹 **[The SQL Query Worked. LiteLLM Still Returned HTTP 500.](https://medium.com/@omar-ashraf/the-sql-query-worked-litellm-still-returned-http-500-dfb540219094?source=rss------artificial_intelligence-5)**
+> 🔹 **[Yapay Zekâ Çağında Ödeme Sistemlerinin Geleceği](https://medium.com/@manolyaozden/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-%C3%B6deme-sistemlerinin-gelece%C4%9Fi-919e5475cd5a?source=rss------system_design-5)**
+> 🔹 **[Yapay Zekâ Çağında Ödeme Sistemlerinin Geleceği](https://medium.com/@manolyaozden/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-%C3%B6deme-sistemlerinin-gelece%C4%9Fi-919e5475cd5a?source=rss------artificial_intelligence-5)**
+> 🔹 **[SAP-RPT-1 Retires on December 31. Test This Before You Switch](https://medium.com/@bkuturoglu1/sap-rpt-1-retires-on-december-31-test-this-before-you-switch-a1b1664f4f04?source=rss------artificial_intelligence-5)**
+> 🔹 **[40 Java Collections Interview Questions Where One Loop Took 3.5 Seconds Instead of 1 ms](https://medium.com/engineering-playbook/java-collections-interview-questions-answers-5d5b492893d2?source=rss------data_structures-5)**
+> 🔹 **[40 REST API Interview Questions Where Page 2 Showed 5 Items From Page 1](https://medium.com/engineering-playbook/rest-api-interview-questions-answers-cfd02ae75efc?source=rss------backend_development-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
