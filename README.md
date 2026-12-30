@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[45 Microservices Interview Questions Where a 1% Slow Call Became 39% of Slow Requests](https://medium.com/engineering-playbook/microservices-interview-questions-answers-82b78e67c125?source=rss------backend_development-5)**
-> 🔹 **[Design a Notification System: Retries Sent 5,438 Duplicate Messages Out of 100,000](https://medium.com/engineering-playbook/notification-system-design-interview-95462adea410?source=rss------backend_development-5)**
-> 🔹 **[The SQL Query Worked. LiteLLM Still Returned HTTP 500.](https://medium.com/@omar-ashraf/the-sql-query-worked-litellm-still-returned-http-500-dfb540219094?source=rss------artificial_intelligence-5)**
-> 🔹 **[Yapay Zekâ Çağında Ödeme Sistemlerinin Geleceği](https://medium.com/@manolyaozden/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-%C3%B6deme-sistemlerinin-gelece%C4%9Fi-919e5475cd5a?source=rss------system_design-5)**
-> 🔹 **[Yapay Zekâ Çağında Ödeme Sistemlerinin Geleceği](https://medium.com/@manolyaozden/yapay-zek%C3%A2-%C3%A7a%C4%9F%C4%B1nda-%C3%B6deme-sistemlerinin-gelece%C4%9Fi-919e5475cd5a?source=rss------artificial_intelligence-5)**
-> 🔹 **[SAP-RPT-1 Retires on December 31. Test This Before You Switch](https://medium.com/@bkuturoglu1/sap-rpt-1-retires-on-december-31-test-this-before-you-switch-a1b1664f4f04?source=rss------artificial_intelligence-5)**
-> 🔹 **[40 Java Collections Interview Questions Where One Loop Took 3.5 Seconds Instead of 1 ms](https://medium.com/engineering-playbook/java-collections-interview-questions-answers-5d5b492893d2?source=rss------data_structures-5)**
-> 🔹 **[40 REST API Interview Questions Where Page 2 Showed 5 Items From Page 1](https://medium.com/engineering-playbook/rest-api-interview-questions-answers-cfd02ae75efc?source=rss------backend_development-5)**
+> 🔹 **[Your AI Agent Has Access to Company Secrets. Who Protects Those Secrets While It Works?](https://hasmukhkachhawa81.medium.com/your-ai-agent-has-access-to-company-secrets-who-protects-those-secrets-while-it-works-c017eaf45cee?source=rss------artificial_intelligence-5)**
+> 🔹 **[Should a Robot Use Its Turn Signal?](https://medium.com/@alyssa-christensen/should-a-robot-use-its-turn-signal-dc55ba644823?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Added AI Search to a React Native App. Plain Word Search Still Beat It.](https://medium.com/@sairamkotha/i-added-ai-search-to-a-react-native-app-plain-word-search-still-beat-it-e69600abe081?source=rss------artificial_intelligence-5)**
+> 🔹 **[Do Sci-Fi Stories About Evil AI Actually Make AI Evil?](https://medium.com/@arufa/do-sci-fi-stories-about-evil-ai-actually-make-ai-evil-a3236bb2f51b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Is This Christmas Video Real?](https://medium.com/@alyssa-christensen/is-this-christmas-video-real-aba87f85c304?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Agents Invented Paperwork](https://medium.com/@alyssa-christensen/the-ai-agents-invented-paperwork-64d3ade50acc?source=rss------artificial_intelligence-5)**
+> 🔹 **[Alignment Begins With Us](https://medium.com/@alyssa-christensen/alignment-begins-with-us-2ff9a6dc60eb?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Use AI for Your Job Search Without Faking Your Experience](https://medium.com/@theresourcelab/how-to-use-ai-for-your-job-search-without-faking-your-experience-d13cd29c83b3?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
