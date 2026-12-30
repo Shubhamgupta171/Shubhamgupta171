@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Your AI Agent Has Access to Company Secrets. Who Protects Those Secrets While It Works?](https://hasmukhkachhawa81.medium.com/your-ai-agent-has-access-to-company-secrets-who-protects-those-secrets-while-it-works-c017eaf45cee?source=rss------artificial_intelligence-5)**
-> 🔹 **[Should a Robot Use Its Turn Signal?](https://medium.com/@alyssa-christensen/should-a-robot-use-its-turn-signal-dc55ba644823?source=rss------artificial_intelligence-5)**
-> 🔹 **[I Added AI Search to a React Native App. Plain Word Search Still Beat It.](https://medium.com/@sairamkotha/i-added-ai-search-to-a-react-native-app-plain-word-search-still-beat-it-e69600abe081?source=rss------artificial_intelligence-5)**
-> 🔹 **[Do Sci-Fi Stories About Evil AI Actually Make AI Evil?](https://medium.com/@arufa/do-sci-fi-stories-about-evil-ai-actually-make-ai-evil-a3236bb2f51b?source=rss------artificial_intelligence-5)**
-> 🔹 **[Is This Christmas Video Real?](https://medium.com/@alyssa-christensen/is-this-christmas-video-real-aba87f85c304?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Agents Invented Paperwork](https://medium.com/@alyssa-christensen/the-ai-agents-invented-paperwork-64d3ade50acc?source=rss------artificial_intelligence-5)**
-> 🔹 **[Alignment Begins With Us](https://medium.com/@alyssa-christensen/alignment-begins-with-us-2ff9a6dc60eb?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Use AI for Your Job Search Without Faking Your Experience](https://medium.com/@theresourcelab/how-to-use-ai-for-your-job-search-without-faking-your-experience-d13cd29c83b3?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Used AI Every Day for 8 Months and Earned Nothing. Here’s What Changed.](https://medium.com/@DavidAdamDA/i-used-ai-every-day-for-8-months-and-earned-nothing-heres-what-changed-6239b1a0963b?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Future of Video Games: How Gaming Is Transforming the World of Entertainment](https://medium.com/@alalal33122/the-future-of-video-games-how-gaming-is-transforming-the-world-of-entertainment-638c834643f8?source=rss------artificial_intelligence-5)**
+> 🔹 **[FST Day 51: Fed Minutes, Thin Tape, and Two Seven-Minute Puts](https://medium.com/@henry.zhang.youtube/fst-day-51-fed-minutes-thin-tape-and-two-seven-minute-puts-04cff68a7a00?source=rss------artificial_intelligence-5)**
+> 🔹 **[515 AI Agent Sessions, 6.28 Billion Tokens, and $4,519 for a 40-Second Film](https://medium.com/@to.soniaakhter/515-ai-agent-sessions-6-28-billion-tokens-and-4-519-for-a-40-second-film-4d7b4787bacc?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Marketing in 2027: A Beginner’s Plan to Get Customers Without a Big Budget](https://medium.com/@ahsanmuhammad973/ai-marketing-in-2027-a-beginners-plan-to-get-customers-without-a-big-budget-f66cff2e16c1?source=rss------artificial_intelligence-5)**
+> 🔹 **[Build Your Own AI Productivity Assistant With Todoist MCP](https://medium.com/@toasterbotnet/build-your-own-ai-productivity-assistant-with-todoist-mcp-f36f24052e94?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your Google Reviews Are Doing Nothing for You. Here’s the 20-Minute Workflow That Fixes That.](https://medium.com/@busyworkkiller/your-google-reviews-are-doing-nothing-for-you-heres-the-20-minute-workflow-that-fixes-that-c435ccbf626a?source=rss------artificial_intelligence-5)**
+> 🔹 **[When Five Companies Outspend the Rest of the S&amp;P 500](https://medium.com/@kt4292/when-five-companies-outspend-the-rest-of-the-s-p-500-4215bb0d6935?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
