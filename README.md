@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[AI Can Configure SAP MM. But Can It Design the Right Business Process?](https://medium.com/@kaurgurpreetsap/ai-can-configure-sap-mm-but-can-it-design-the-right-business-process-fdcf850b2c40?source=rss------artificial_intelligence-5)**
-> 🔹 **[NIST has deprecated P-256 and Ed25519.](https://systemdesignacademy.medium.com/nist-has-deprecated-p-256-and-ed25519-c5bae43d635e?source=rss------system_design-5)**
-> 🔹 **[NIST has deprecated P-256 and Ed25519.](https://systemdesignacademy.medium.com/nist-has-deprecated-p-256-and-ed25519-c5bae43d635e?source=rss------backend_development-5)**
-> 🔹 **[Strangers Ruined Your AI Photo? Remove Them](https://medium.com/@evolprompt/strangers-ruined-your-ai-photo-remove-them-dfa034171694?source=rss------artificial_intelligence-5)**
-> 🔹 **[Codex CLI: Budget the Extra Credits for Fast Mode](https://medium.com/@vivianwebb/codex-cli-budget-the-extra-credits-for-fast-mode-5f1a02fcf660?source=rss------artificial_intelligence-5)**
-> 🔹 **[When Less Becomes More: How Resource Scarcity Is Shaping the Future of AI](https://medium.com/@av03062010/when-less-becomes-more-how-resource-scarcity-is-shaping-the-future-of-ai-aba0b6a47859?source=rss------artificial_intelligence-5)**
-> 🔹 **[Government Doesn’t Need More AI. It Needs Better Reasons to Use It.](https://medium.com/@malenezi/government-doesnt-need-more-ai-it-needs-better-reasons-to-use-it-455bf32a6030?source=rss------artificial_intelligence-5)**
-> 🔹 **[What Uses Up Your Claude Limit Fastest? I Did the Math &lpar;2027&rpar;](https://medium.com/@ayitslevi/what-uses-up-your-claude-limit-fastest-i-did-the-math-2027-efd6b88f5e7d?source=rss------artificial_intelligence-5)**
+> 🔹 **[STAIR vs Traditional RAG: Why Chunking Fails on Long Documents](https://medium.com/@rummansiddiqui1990/stair-vs-traditional-rag-why-chunking-fails-on-long-documents-0e8a3831de56?source=rss------artificial_intelligence-5)**
+> 🔹 **[Who Stopped Hearing From You This Year? Run a Follow-Up Check](https://tabithajeannaylor.medium.com/who-stopped-hearing-from-you-this-year-run-a-follow-up-check-cf96d624f652?source=rss------artificial_intelligence-5)**
+> 🔹 **[Introducing The Nutria Programming Language](https://medium.com/dev-bits/introducing-the-nutria-programming-language-bb342745cfbd?source=rss------artificial_intelligence-5)**
+> 🔹 **[2026 en la IA: el año en que se cayó el telón de los monopolios &lpar;y 2027 pinta todavía mejor&rpar;](https://juantomas.medium.com/2026-en-la-ia-el-a%C3%B1o-en-que-se-cay%C3%B3-el-tel%C3%B3n-de-los-monopolios-y-2027-pinta-todav%C3%ADa-mejor-10baf54c92da?source=rss------artificial_intelligence-5)**
+> 🔹 **[NeuralEvolve: Evolving Small Neural Networks on a MacBook](https://medium.com/@v.aliyev2380/neuralevolve-evolving-small-neural-networks-on-a-macbook-af446798578b?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI Verification Tax: Design for Verification, Not Just Output](https://medium.com/@babakhoss/the-ai-verification-tax-design-for-verification-not-just-output-d8432abc48a8?source=rss------artificial_intelligence-5)**
+> 🔹 **[Assume the Agent Is Already Compromised](https://medium.com/@dave-patten/assume-the-agent-is-already-compromised-00604b7e6206?source=rss------artificial_intelligence-5)**
+> 🔹 **[What If AI Had Designed Computers From the Very Beginning?](https://medium.com/@rohitchakravorty251289/what-if-ai-had-designed-computers-from-the-very-beginning-cd0b31cd14a5?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
