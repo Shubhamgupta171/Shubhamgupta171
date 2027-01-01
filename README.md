@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Java File Handling Explained: Streams, Buffers, Readers, and Writers](https://medium.com/@backendarchitecturehindi/java-file-handling-explained-streams-buffers-readers-and-writers-bfe3b13a40af?source=rss------backend_development-5)**
-> 🔹 **[I Built 75 Tools So Accountants Stop Typing Numbers by Hand](https://medium.com/@ledgercoreai/i-built-75-tools-so-accountants-stop-typing-numbers-by-hand-67f1ecf664e3?source=rss------artificial_intelligence-5)**
-> 🔹 **[:](https://medium.com/@abdulalitp/-bf9702d17c68?source=rss------artificial_intelligence-5)**
-> 🔹 **[Practical SDD — Audit Before Adopting AI Agents: One Scope, Evidence and a Fix first or Proceed...](https://blog.practicalsdd.ai/practical-sdd-audit-before-adopting-ai-agents-one-scope-evidence-and-a-fix-first-or-proceed-cc05c2d0098c?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI said it was guessing. Then it knocked on the witch’s door.](https://medium.com/@aaron.fernandes.ml/the-ai-said-it-was-guessing-then-it-knocked-on-the-witchs-door-4c3aa9188199?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Social Media Schedulers in 2026: Buffer vs Hootsuite vs Later vs Metricool vs SocialBee &lpar;Wha...](https://medium.com/@gladrich77/ai-social-media-schedulers-in-2026-buffer-vs-hootsuite-vs-later-vs-metricool-vs-socialbee-what-5f9d48c99883?source=rss------artificial_intelligence-5)**
-> 🔹 **[OpenAI Skydive — I Think This Is Bigger Than People Realise](https://medium.com/realworld-ai-use-cases/openai-skydive-i-think-this-is-bigger-than-people-realise-6c6c61c64073?source=rss------artificial_intelligence-5)**
-> 🔹 **[Bot-Free AI Meeting Assistants: Streaming ASR Latency, Local Audio Capture, and Document-Ground...](https://medium.com/@TesseractAcade1/bot-free-ai-meeting-assistants-streaming-asr-latency-local-audio-capture-and-document-grounded-15b99935d633?source=rss------artificial_intelligence-5)**
+> 🔹 **[Your AI Agent Doesn’t Need a Better Prompt. It Needs a Harness.](https://medium.com/@tyagiayush46/your-ai-agent-doesnt-need-a-better-prompt-it-needs-a-harness-1fbb2adf5c2d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Clock](https://prabalaggarwal.medium.com/clock-bad43a4763d5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Into the Red](https://prabalaggarwal.medium.com/into-the-red-9931c30e2258?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Affiliate Programs That Pay You Every Month](https://medium.com/@md-omar-makki/ai-affiliate-programs-that-pay-you-every-month-a98cf4c10127?source=rss------artificial_intelligence-5)**
+> 🔹 **[17 Ways to Make Money With AI in 2027](https://medium.com/@mwapingaelia6/17-ways-to-make-money-with-ai-in-2027-fa89c04da605?source=rss------artificial_intelligence-5)**
+> 🔹 **[Vantage Point](https://prabalaggarwal.medium.com/vantage-point-3839dc25de71?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Altar in the Datacenter](https://medium.com/@magusmycelius/the-altar-in-the-datacenter-7b94e27804eb?source=rss------artificial_intelligence-5)**
+> 🔹 **[Stop Paying for Five Separate Tools to Deliver One Wedding: How SelCRM Unifies All 12 Wedding…](https://medium.com/@seyyahla/stop-paying-for-five-separate-tools-to-deliver-one-wedding-how-selcrm-unifies-all-12-wedding-fb6d28aef84d?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
