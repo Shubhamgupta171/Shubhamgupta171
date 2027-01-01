@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[STAIR vs Traditional RAG: Why Chunking Fails on Long Documents](https://medium.com/@rummansiddiqui1990/stair-vs-traditional-rag-why-chunking-fails-on-long-documents-0e8a3831de56?source=rss------artificial_intelligence-5)**
-> 🔹 **[Who Stopped Hearing From You This Year? Run a Follow-Up Check](https://tabithajeannaylor.medium.com/who-stopped-hearing-from-you-this-year-run-a-follow-up-check-cf96d624f652?source=rss------artificial_intelligence-5)**
-> 🔹 **[Introducing The Nutria Programming Language](https://medium.com/dev-bits/introducing-the-nutria-programming-language-bb342745cfbd?source=rss------artificial_intelligence-5)**
-> 🔹 **[2026 en la IA: el año en que se cayó el telón de los monopolios &lpar;y 2027 pinta todavía mejor&rpar;](https://juantomas.medium.com/2026-en-la-ia-el-a%C3%B1o-en-que-se-cay%C3%B3-el-tel%C3%B3n-de-los-monopolios-y-2027-pinta-todav%C3%ADa-mejor-10baf54c92da?source=rss------artificial_intelligence-5)**
-> 🔹 **[NeuralEvolve: Evolving Small Neural Networks on a MacBook](https://medium.com/@v.aliyev2380/neuralevolve-evolving-small-neural-networks-on-a-macbook-af446798578b?source=rss------artificial_intelligence-5)**
-> 🔹 **[The AI Verification Tax: Design for Verification, Not Just Output](https://medium.com/@babakhoss/the-ai-verification-tax-design-for-verification-not-just-output-d8432abc48a8?source=rss------artificial_intelligence-5)**
-> 🔹 **[Assume the Agent Is Already Compromised](https://medium.com/@dave-patten/assume-the-agent-is-already-compromised-00604b7e6206?source=rss------artificial_intelligence-5)**
-> 🔹 **[What If AI Had Designed Computers From the Very Beginning?](https://medium.com/@rohitchakravorty251289/what-if-ai-had-designed-computers-from-the-very-beginning-cd0b31cd14a5?source=rss------artificial_intelligence-5)**
+> 🔹 **[Java File Handling Explained: Streams, Buffers, Readers, and Writers](https://medium.com/@backendarchitecturehindi/java-file-handling-explained-streams-buffers-readers-and-writers-bfe3b13a40af?source=rss------backend_development-5)**
+> 🔹 **[I Built 75 Tools So Accountants Stop Typing Numbers by Hand](https://medium.com/@ledgercoreai/i-built-75-tools-so-accountants-stop-typing-numbers-by-hand-67f1ecf664e3?source=rss------artificial_intelligence-5)**
+> 🔹 **[:](https://medium.com/@abdulalitp/-bf9702d17c68?source=rss------artificial_intelligence-5)**
+> 🔹 **[Practical SDD — Audit Before Adopting AI Agents: One Scope, Evidence and a Fix first or Proceed...](https://blog.practicalsdd.ai/practical-sdd-audit-before-adopting-ai-agents-one-scope-evidence-and-a-fix-first-or-proceed-cc05c2d0098c?source=rss------artificial_intelligence-5)**
+> 🔹 **[The AI said it was guessing. Then it knocked on the witch’s door.](https://medium.com/@aaron.fernandes.ml/the-ai-said-it-was-guessing-then-it-knocked-on-the-witchs-door-4c3aa9188199?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Social Media Schedulers in 2026: Buffer vs Hootsuite vs Later vs Metricool vs SocialBee &lpar;Wha...](https://medium.com/@gladrich77/ai-social-media-schedulers-in-2026-buffer-vs-hootsuite-vs-later-vs-metricool-vs-socialbee-what-5f9d48c99883?source=rss------artificial_intelligence-5)**
+> 🔹 **[OpenAI Skydive — I Think This Is Bigger Than People Realise](https://medium.com/realworld-ai-use-cases/openai-skydive-i-think-this-is-bigger-than-people-realise-6c6c61c64073?source=rss------artificial_intelligence-5)**
+> 🔹 **[Bot-Free AI Meeting Assistants: Streaming ASR Latency, Local Audio Capture, and Document-Ground...](https://medium.com/@TesseractAcade1/bot-free-ai-meeting-assistants-streaming-asr-latency-local-audio-capture-and-document-grounded-15b99935d633?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
