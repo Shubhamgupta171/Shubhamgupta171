@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[Your AI Agent Doesn’t Need a Better Prompt. It Needs a Harness.](https://medium.com/@tyagiayush46/your-ai-agent-doesnt-need-a-better-prompt-it-needs-a-harness-1fbb2adf5c2d?source=rss------artificial_intelligence-5)**
-> 🔹 **[Clock](https://prabalaggarwal.medium.com/clock-bad43a4763d5?source=rss------artificial_intelligence-5)**
-> 🔹 **[Into the Red](https://prabalaggarwal.medium.com/into-the-red-9931c30e2258?source=rss------artificial_intelligence-5)**
-> 🔹 **[AI Affiliate Programs That Pay You Every Month](https://medium.com/@md-omar-makki/ai-affiliate-programs-that-pay-you-every-month-a98cf4c10127?source=rss------artificial_intelligence-5)**
-> 🔹 **[17 Ways to Make Money With AI in 2027](https://medium.com/@mwapingaelia6/17-ways-to-make-money-with-ai-in-2027-fa89c04da605?source=rss------artificial_intelligence-5)**
-> 🔹 **[Vantage Point](https://prabalaggarwal.medium.com/vantage-point-3839dc25de71?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Altar in the Datacenter](https://medium.com/@magusmycelius/the-altar-in-the-datacenter-7b94e27804eb?source=rss------artificial_intelligence-5)**
-> 🔹 **[Stop Paying for Five Separate Tools to Deliver One Wedding: How SelCRM Unifies All 12 Wedding…](https://medium.com/@seyyahla/stop-paying-for-five-separate-tools-to-deliver-one-wedding-how-selcrm-unifies-all-12-wedding-fb6d28aef84d?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Ask Claude to Edit a Video. It Guessed Wrong for an Hour.](https://medium.com/@chaursiajatin7/i-ask-claude-to-edit-a-video-it-guessed-wrong-for-an-hour-4f4e86e810e1?source=rss------artificial_intelligence-5)**
+> 🔹 **[The FAA Just Became a Potential Shareholder in Its Own AI Vendor](https://medium.com/@jeremiahshadamoro/the-faa-just-became-a-potential-shareholder-in-its-own-ai-vendor-07a8191cdc4c?source=rss------artificial_intelligence-5)**
+> 🔹 **[Introduction to quantitative finance Part 39: In the age of AI, do CS guys always win over Pure...](https://medium.com/@celestine10/introduction-to-quantitative-finance-part-39-in-the-age-of-ai-do-cs-guys-always-win-over-pure-6e4f22074b3b?source=rss------artificial_intelligence-5)**
+> 🔹 **[They Used AI for 10 Minutes. Then It Vanished Without Warning](https://medium.com/unplix/they-used-ai-for-10-minutes-then-it-vanished-without-warning-24f82bb88c9a?source=rss------artificial_intelligence-5)**
+> 🔹 **[Stop Trying to Write the Perfect ChatGPT Prompt. Let It Ask You Questions.](https://medium.com/@oluffy801/stop-trying-to-write-the-perfect-chatgpt-prompt-let-it-ask-you-questions-dd1822b3583d?source=rss------artificial_intelligence-5)**
+> 🔹 **[The Illusion of Oversight](https://medium.com/write-a-catalyst/the-illusion-of-oversight-aee45cb2f4be?source=rss------artificial_intelligence-5)**
+> 🔹 **[How to Convert Text to Speech Free Online — No Sign-Up, MP3 Download](https://medium.com/@pitafiyasir1/how-to-convert-text-to-speech-free-online-no-sign-up-mp3-download-e0647ebe667a?source=rss------artificial_intelligence-5)**
+> 🔹 **[46 Pages Vanished From Google’s AI Answers. I Went Back to See How Many Returned](https://medium.com/@aaanchalbhatiaaa/46-pages-vanished-from-googles-ai-answers-i-went-back-to-see-how-many-returned-dd085f0d175d?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
