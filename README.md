@@ -34,14 +34,14 @@
 
 <!-- BLOG-POST-LIST:START -->
 
-> 🔹 **[I Ask Claude to Edit a Video. It Guessed Wrong for an Hour.](https://medium.com/@chaursiajatin7/i-ask-claude-to-edit-a-video-it-guessed-wrong-for-an-hour-4f4e86e810e1?source=rss------artificial_intelligence-5)**
-> 🔹 **[The FAA Just Became a Potential Shareholder in Its Own AI Vendor](https://medium.com/@jeremiahshadamoro/the-faa-just-became-a-potential-shareholder-in-its-own-ai-vendor-07a8191cdc4c?source=rss------artificial_intelligence-5)**
-> 🔹 **[Introduction to quantitative finance Part 39: In the age of AI, do CS guys always win over Pure...](https://medium.com/@celestine10/introduction-to-quantitative-finance-part-39-in-the-age-of-ai-do-cs-guys-always-win-over-pure-6e4f22074b3b?source=rss------artificial_intelligence-5)**
-> 🔹 **[They Used AI for 10 Minutes. Then It Vanished Without Warning](https://medium.com/unplix/they-used-ai-for-10-minutes-then-it-vanished-without-warning-24f82bb88c9a?source=rss------artificial_intelligence-5)**
-> 🔹 **[Stop Trying to Write the Perfect ChatGPT Prompt. Let It Ask You Questions.](https://medium.com/@oluffy801/stop-trying-to-write-the-perfect-chatgpt-prompt-let-it-ask-you-questions-dd1822b3583d?source=rss------artificial_intelligence-5)**
-> 🔹 **[The Illusion of Oversight](https://medium.com/write-a-catalyst/the-illusion-of-oversight-aee45cb2f4be?source=rss------artificial_intelligence-5)**
-> 🔹 **[How to Convert Text to Speech Free Online — No Sign-Up, MP3 Download](https://medium.com/@pitafiyasir1/how-to-convert-text-to-speech-free-online-no-sign-up-mp3-download-e0647ebe667a?source=rss------artificial_intelligence-5)**
-> 🔹 **[46 Pages Vanished From Google’s AI Answers. I Went Back to See How Many Returned](https://medium.com/@aaanchalbhatiaaa/46-pages-vanished-from-googles-ai-answers-i-went-back-to-see-how-many-returned-dd085f0d175d?source=rss------artificial_intelligence-5)**
+> 🔹 **[Pagination, Filtering and Sorting in Spring Boot — Before Your API Returns 100,000 Rows](https://medium.com/@Nithis_xoxo/pagination-filtering-and-sorting-in-spring-boot-before-your-api-returns-100-000-rows-4b4509f89cd6?source=rss------backend_development-5)**
+> 🔹 **[Atomic design in marketing: the parts are easy, the rules are hard](https://medium.com/design-bootcamp/atomic-design-in-marketing-the-parts-are-easy-the-rules-are-hard-5ad7b0de3d88?source=rss------system_design-5)**
+> 🔹 **[The designer who stayed](https://medium.com/design-bootcamp/the-designer-who-stayed-3260aa7c1610?source=rss------system_design-5)**
+> 🔹 **[Stop Following Old Data Roadmaps. Here Is the 2027 AI Data Engineer Plan](https://medium.com/@riteshgupta.ai/stop-following-old-data-roadmaps-here-is-the-2027-ai-data-engineer-plan-e4f404ac8738?source=rss------artificial_intelligence-5)**
+> 🔹 **[I Built a Faceless Shorts System With AI Agents — Here&#39;s the Exact Workflow](https://medium.com/@contentrewards.am/i-built-a-faceless-shorts-system-with-ai-agents-heres-the-exact-workflow-3a133a36f86b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Someone Offered $2 Million in Cash for My Startup. I Haven’t Said Yes.](https://neeraj-bansal.medium.com/startup-acquisition-offer-should-i-sell-c0d1e0c443d1?source=rss------artificial_intelligence-5)**
+> 🔹 **[AI Made Him the Fastest Developer on the Team. Then Nobody Could Fix His Code.](https://medium.com/javarevisited/ai-made-him-the-fastest-developer-on-the-team-then-nobody-could-fix-his-code-b05b7002ce0b?source=rss------artificial_intelligence-5)**
+> 🔹 **[Learning Is Just Being Wrong, Carefully](https://medium.com/@sathishdv/learning-is-just-being-wrong-carefully-f3749a8dfeaf?source=rss------artificial_intelligence-5)**
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
